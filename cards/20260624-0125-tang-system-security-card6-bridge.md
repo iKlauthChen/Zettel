@@ -3,8 +3,16 @@ id: 20260624-0125-tang-system-security-card6-bridge
 status: permanent
 created: 2026-06-24T15:54:54+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 唐世平, 2001, 安全, 20260622, 环境, ------, card1, 因素, ----------]
+tags: [唐世平, 安全, 环境, card1, 因素]
+links:
+  - {id: 20260624-0116, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0074, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0068, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0149, reason: "同题对照：桥接卡：杨思灵国际政治复合系统论的谱系定位"}
+  - {id: 20260624-0120, reason: "同题对照：国家安全环境系统理论——核心论题"}
+  - {id: 20260624-0170, reason: "回链：桥接卡：战略行为分析框架的谱系定位"}
 aliases: ["tang-system-security-card6-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：唐世平国家安全环境系统理论的谱系定位
@@ -59,3 +67,12 @@ aliases: ["tang-system-security-card6-bridge"]
 2. **系统理论的动态化**：2001年的理论偏静态（因素+相互作用），直到社会进化论才赋予时间维度。两者之间12年的间隔反映了从系统分析到演化分析的学术跨度。
 
 3. **政策转化的中间层**：唐世平指出"威胁分析的局限"（p.21），但没有给出替代威胁分析的具体方法。[[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security]]的Wmatrix语义域方法可能是向政策实践转化的桥梁。
+
+## 相关卡片
+
+- [[20260624-0116-tang-social-evolution-card1-core-thesis|国际政治的社会进化——从米尔斯海默的世界到杰维斯的世界]] — 正文内联引用，原句见正文
+- [[20260622-0074-tang-reputation-cult-international-conflict|唐世平 (2005/2023)]] — 正文内联引用，原句见正文
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 正文内联引用，原句见正文
+- [[20260624-0149-yang-complex-system-card7-bridge|桥接卡：杨思灵国际政治复合系统论的谱系定位]] — 同题对照：桥接卡：杨思灵国际政治复合系统论的谱系定位
+- [[20260624-0120-tang-system-security-card1-core-thesis|国家安全环境系统理论——核心论题]] — 同题对照：国家安全环境系统理论——核心论题
+- [[20260624-0170-zuo-tang-strategic-behavior-card5-bridge|桥接卡：战略行为分析框架的谱系定位]] — 回链：桥接卡：战略行为分析框架的谱系定位

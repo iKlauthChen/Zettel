@@ -3,8 +3,14 @@ id: 20260624-0131-tang-yongsheng-grand-strategy-card6-bridge
 status: permanent
 created: 2026-06-24T15:56:33+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 战略, 永胜, 安全, 2020, card1, 国家, 军事, 利德尔, --------]
+tags: [战略, 永胜, 安全, card1, 国家, 军事, 利德尔]
+links:
+  - {id: 20260624-0143, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0091, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0120, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0129, reason: "回链：军事思维创新：重心前移、非战争运用与海外行动"}
 aliases: ["tang-yongsheng-grand-strategy-card6-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：中国特色安全道路与理论谱系定位
@@ -76,3 +82,10 @@ aliases: ["tang-yongsheng-grand-strategy-card6-bridge"]
 | 互补关系 | 提供"应当如何做"的价值判断 | 提供"系统如何运作"的分析工具 |
 
 这一张力恰恰是"理论→政策"转化中的关键环节——分析系统观提供判断基础，实践系统观提供行动依据。
+
+## 相关卡片
+
+- [[20260624-0143-yang-complex-system-card1-core-thesis|国际政治复合系统论核心论题]] — 正文内联引用，原句见正文
+- [[20260624-0091-qin-strategic-uncertainty-card1-core-thesis|战略不确定性与安全困境生成机制]] — 正文内联引用，原句见正文
+- [[20260624-0120-tang-system-security-card1-core-thesis|国家安全环境系统理论]] — 正文内联引用，原句见正文
+- [[20260624-0129-tang-yongsheng-grand-strategy-card4-military-innovation|军事思维创新：重心前移、非战争运用与海外行动]] — 回链：军事思维创新：重心前移、非战争运用与海外行动

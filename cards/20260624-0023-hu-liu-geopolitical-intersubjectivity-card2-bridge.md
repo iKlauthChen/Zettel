@@ -3,8 +3,15 @@ id: 20260624-0023-hu-liu-geopolitical-intersubjectivity-card2-bridge
 status: permanent
 created: 2026-06-24T16:14:54+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 间性, 主体, 胡志丁, 他者, ------, 战略, 卡组, ----------, card1]
+tags: [间性, 主体, 胡志丁, 他者, 战略, 卡组, card1]
+links:
+  - {id: 20260624-0147, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0091, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0166, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0022, reason: "同题对照：论地缘战略的主体间性——核心论题"}
+  - {id: 20260624-0158, reason: "同题对照：桥接卡：区域化与安全化悖论的谱系定位"}
 aliases: ["hu-liu-geopolitical-intersubjectivity-card2-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：地缘战略主体间性的谱系定位
@@ -61,3 +68,11 @@ aliases: ["hu-liu-geopolitical-intersubjectivity-card2-bridge"]
 ## 核心启示
 
 胡志丁 & 刘卫东（2016）的"主体间性"框架可以与你记忆库中大量的IR理论/安全理论进行**深层对话**——它不仅是一个分析工具，更是一个**元理论视角**：任何看似"客观"的战略分析都隐含了特定的"自我-他者"预设。将这一预设显明化，往往能揭示战略分析的盲点。
+
+## 相关卡片
+
+- [[20260624-0147-yang-complex-system-card5-false-as-true|执假为真——国际政治复合系统中的虚假意象及其生产]] — 正文内联引用，原句见正文
+- [[20260624-0091-qin-strategic-uncertainty-card1-core-thesis|战略不确定性与安全困境生成机制]] — 正文内联引用，原句见正文
+- [[20260624-0166-zuo-tang-strategic-behavior-card1-core-thesis|理解战略行为——核心论题与四阶段框架]] — 正文内联引用，原句见正文
+- [[20260624-0022-hu-liu-geopolitical-intersubjectivity-card1-core-thesis|论地缘战略的主体间性——核心论题]] — 同题对照：论地缘战略的主体间性——核心论题
+- [[20260624-0158-zhang-regionalization-securitization-card2-bridge|桥接卡：区域化与安全化悖论的谱系定位]] — 同题对照：桥接卡：区域化与安全化悖论的谱系定位

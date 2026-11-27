@@ -4,7 +4,12 @@ status: seedling
 created: 2026-07-21T00:00:00+0800
 source: {ref: 'Brian Hart, Matthew P. Funaiole, David Peng, Jasper Verschuur, Bonny Lin, Leon Li, "Troubled Straits: Analyzing Trade Chokepoints in the South China Sea," CSIS Brief, July 2026', type: article}
 tags: [CSIS, 南海, 贸易咽喉点, 马六甲海峡, 台湾海峡, 供应链, 定量分析]
-links: [20260721-0017, 20260721-0018, 20260720-0002]
+aliases: ["Hart等CSIS报告"]
+links:
+  - {id: 20260721-0017, reason: "智慧港口四重战略价值——地理锁定效应限制了港口效率作为海权工具的效力范围"}
+  - {id: 20260721-0018, reason: "三层竞争框架——咽喉点地理优先级决定了哪些港口值得争夺"}
+  - {id: 20260721-0009, reason: "Luttwak的悖论逻辑——咽喉点依赖度的不对称可看作战略悖论在地理层面的表现：控制咽喉点的一方同时也被咽喉点锁定"}
+voice_passed: false
 ---
 
 # Hart等CSIS报告：南海咽喉点贸易流量估算——马六甲与台湾海峡各占全球海运贸易21%

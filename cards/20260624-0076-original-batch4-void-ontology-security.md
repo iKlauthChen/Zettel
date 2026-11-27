@@ -1,9 +1,14 @@
 ---
+source: {type: multiple, ref: "综合卡：original-batch4 批次合成，原卡未记单一出处"}
 tags: [original, 虚空, 安全, Zevnik, 非全, 体制, 吸引, 具象化, 组织, 改变]
+links:
+  - {id: 20260623-0021, reason: "Zevnik非全一元论"}
+aliases: ["虚空本体论与安全条件"]
 id: 20260624-0076-original-batch4-void-ontology-security
 status: permanent
 created: 2026-06-24T18:44:54+0800
 description: "虚空作为本体论的最终支撑——Zevnik\"正向虚空\"与安全可能性的条件"
+voice_passed: false
 ---
 # 虚空本体论与安全条件
 
@@ -43,3 +48,7 @@ Zevnik的核心动作：将本体论从"理论"转化为"政治实践"——不�
 **Why:** Zevnik的虚空本体论是安全分析中可以与赵鼎新的道家时间（覆盖性法则）并列的"弱本体论"——它为安全体制的变革可能性提供了条件，但不否定安全体制在当前条件下的实在性。
 
 **How to apply:** 安全分析中除了问"威胁是什么"（经验层）、"为什么这个是威胁"（建构层）外，还可以问"安全能够完全实现吗"（本体论层）——答案一定是"不能"，因为虚空的本体论结构不允许"全"。这个"不能"不是弱点，而是分析安全话语运作的杠杆：安全体制如何系统性地掩盖它的"非全"。与[[20260623-0021-zevnik-lacan-deleuze-world-politics-ingest]]（Zevnik非全一元论）交叉——非全与剩余安全的关系：剩余安全是非全的结果，因为全永远无法完成，总有剩余。
+
+## 相关卡片
+
+- [[20260623-0021-zevnik-lacan-deleuze-world-politics-ingest|5 张原子卡，覆盖 Zevnik 拉康-德勒兹折叠重构政治主体全貌]] — Zevnik非全一元论

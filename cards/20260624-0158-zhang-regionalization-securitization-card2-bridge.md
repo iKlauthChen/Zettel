@@ -3,8 +3,17 @@ id: 20260624-0158-zhang-regionalization-securitization-card2-bridge
 status: permanent
 created: 2026-06-24T16:20:32+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 区域化, 张景全, 安全, 卡组, ------, 叠加, card1, core, thesis]
+tags: [区域化, 张景全, 安全, 卡组, 叠加, card1, core, thesis]
+links:
+  - {id: 20260622-0081, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0143, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0058, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0023, reason: "回链：桥接卡：地缘战略主体间性的谱系定位"}
+  - {id: 20260624-0079, reason: "回链：Olancho案例：空间缠结与韧性"}
+  - {id: 20260624-0103, reason: "回链：桥接卡：国际安全哲理范式的谱系定位"}
+  - {id: 20260624-0149, reason: "回链：桥接卡：杨思灵国际政治复合系统论的谱系定位"}
 aliases: ["zhang-regionalization-securitization-card2-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：区域化与安全化悖论的谱系定位
@@ -48,3 +57,13 @@ aliases: ["zhang-regionalization-securitization-card2-bridge"]
 - 张景全：**区域化这一动态过程如何改变安全环境**——两对概念+四机制
 
 两者结合，可以回答：当区域化这一"自变量"进入安全环境系统后，系统会发生什么变化？答案：不一定改善，在一定时期内可能恶化。
+
+## 相关卡片
+
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 正文内联引用，原句见正文
+- [[20260624-0143-yang-complex-system-card1-core-thesis|国际政治复合系统论核心论题]] — 正文内联引用，原句见正文
+- [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security|方菁 & 郭继荣 (2021)]] — 正文内联引用，原句见正文
+- [[20260624-0023-hu-liu-geopolitical-intersubjectivity-card2-bridge|桥接卡：地缘战略主体间性的谱系定位]] — 回链：桥接卡：地缘战略主体间性的谱系定位
+- [[20260624-0079-original-olancho-case-card|Olancho案例：空间缠结与韧性]] — 回链：Olancho案例：空间缠结与韧性
+- [[20260624-0103-shi-security-philosophical-paradigms-card2-bridge|桥接卡：国际安全哲理范式的谱系定位]] — 回链：桥接卡：国际安全哲理范式的谱系定位
+- [[20260624-0149-yang-complex-system-card7-bridge|桥接卡：杨思灵国际政治复合系统论的谱系定位]] — 回链：桥接卡：杨思灵国际政治复合系统论的谱系定位

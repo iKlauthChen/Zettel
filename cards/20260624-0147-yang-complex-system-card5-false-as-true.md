@@ -1,9 +1,15 @@
 ---
+source: {type: article, ref: "杨思灵《国际政治复合系统论》，第20—21页", page: "20–21"}
 tags: [yang, 执假, 意象, 复合, 行为, 虚假, IP, 客观, 认知, 局限]
+links:
+  - {id: 20260622-0080, reason: "安全感与错误知觉"}
+  - {id: 20260622-0058, reason: "隐喻图景与反恐情报"}
+aliases: ["执假为真——国际政治复合系统中的虚假意象及其生产"]
 id: 20260624-0147-yang-complex-system-card5-false-as-true
 status: permanent
 created: 2026-06-24T15:45:47+0800
 description: "杨思灵\"执假为真\"概念——国际政治复合系统中虚假意象的生产与三种来源"
+voice_passed: false
 ---
 # "执假为真"——国际政治复合系统中的虚假意象及其生产
 
@@ -51,3 +57,8 @@ description: "杨思灵\"执假为真\"概念——国际政治复合系统中�
 **Why:** "执假为真"概念提供了IP系统中认知偏差的结构性解释——不是单纯的心理错误，而是系统本身的复合性使得虚假意象得以生产、流通并产生实际战略效果。
 
 **How to apply:** 在安全研究中，识别对手的"执假为真"——区分哪些是客观局限（可通过信息透明缓解）哪些是主观故意（反映了深层权力动机）；与[[20260622-0080-zhang-security-sense-neglected-dimension]]（安全感与错误知觉）、[[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security]]（隐喻图景与反恐情报）交叉——隐喻是"执假为真"的语义生产工具。
+
+## 相关卡片
+
+- [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 安全感与错误知觉
+- [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security|方菁 & 郭继荣 (2021)]] — 隐喻图景与反恐情报

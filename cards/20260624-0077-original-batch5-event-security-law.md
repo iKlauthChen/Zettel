@@ -1,9 +1,16 @@
 ---
-tags: [original, 析取, 安全, 事件, 德勒, 可能性, 综合, 改变, 安全事件, 法律]
+source: {type: multiple, ref: "综合卡：original-batch5 批次合成，原卡未记单一出处"}
+tags: [original, 析取, 安全, 事件, 德勒兹, 可能性, 综合, 改变, 安全事件, 法律]
+links:
+  - {id: 20260623-0019, reason: "Shores析取综合/不共可能性"}
+  - {id: 20260622-0055, reason: "时间晶体"}
+  - {id: 20260624-0080, reason: "回链：原始库未提炼笔记——IR/安全桥接索引"}
+aliases: ["事件、法律与安全条件的转换"]
 id: 20260624-0077-original-batch5-event-security-law
 status: permanent
 created: 2026-06-24T18:46:37+0800
 description: 事件作为安全条件的转换——COVID19作为德勒兹式事件/法律作为本体论操作/析取综合的IR应用
+voice_passed: false
 ---
 # 事件、法律与安全条件的转换
 
@@ -35,3 +42,9 @@ COVID-19不是单纯的生物危机，它扰乱了习惯模式并打开了新的
 **Why:** 事件本体论+法律本体论+析取综合构成了原始库中最后一条概念链——将安全从"状态"（安全/不安全）升级为"条件转换"（安全事件改变了安全本身的条件）。
 
 **How to apply:** 安全分析的焦点应从"事件造成的损失"转向"事件改变了哪些可能性条件"——因为后者的变化决定了未来安全策略的选择空间。与[[20260623-0019-shores-logic-deleuze-ingest]]（Shores析取综合/不共可能性）直接对接——析取综合是德勒兹逻辑的核心操作，本卡将其扩展到安全理论传统之间的关系。与[[20260622-0055-cisney-power-false-time-truth]]（时间晶体）——安全事件作为时间晶体的条件：过去的条件在事件中被重组为新的可能性。
+
+## 相关卡片
+
+- [[20260623-0019-shores-logic-deleuze-ingest|9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌]] — Shores析取综合/不共可能性
+- [[20260622-0055-cisney-power-false-time-truth|Cisney]] — 时间晶体
+- [[20260624-0080-original-remaining-bridge-index|原始库未提炼笔记——IR/安全桥接索引]] — 回链：原始库未提炼笔记——IR/安全桥接索引

@@ -2,10 +2,17 @@
 name: tang-social-evolution-card5-implications-bridge
 id: 20260624-0123-tang-social-evolution-card5-implications-bridge
 created: 2026-06-24T15:42:24+0800
-tags: [social-evolution, bridge, Tang, evolution, IR]
+source: {type: multiple, ref: "综合卡：旧格式桥接卡 批次合成，原卡未记单一出处"}
+tags: [social-evolution, bridge, tang, evolution, IR]
+links:
+  - {id: 20260624-0108, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0077, reason: "吴冠军量子政治学"}
+  - {id: 20260624-0038, reason: "正文内联引用，原句见正文"}
+aliases: ["tang social evolution card5 implications b"]
 metadata: 
   node_type: memory
   originSessionId: 6c07cc0a-f306-4c03-9ebc-fa7bec582917
+voice_passed: false
 ---
 
 ------|-----------|
@@ -48,3 +55,9 @@ metadata:
 **How to apply**: 在安全研究中，此文的"时代性"概念提供了对"威胁感知"的宏观历史理解——在进攻性现实主义世界中，威胁感知是生存性的（生或死）；在防御性现实主义世界中，威胁感知是管理性的（如何管理竞争而不消灭对方）。这一区分有助于理解为什么中国和美国对"威胁"的定义差异可能如此之大——可能来自于对当前世界性质的误判。
 
 **跨簇链接**: [[20260622-0074-tang-reputation-cult-international-conflict]]、[[20260624-0013-tang-idea-action-outcome-card3-methodology-implications]]、[[20260624-0108-song-complexity-science-card5-bridge]]、[[20260622-0077-wu-quantum-turn-political-science]]、[[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept]]
+
+## 相关卡片
+
+- [[20260624-0108-song-complexity-science-card5-bridge|song-complexity-science-card5-bridge]] — 正文内联引用，原句见正文
+- [[20260622-0077-wu-quantum-turn-political-science|吴冠军 (2024)]] — 吴冠军量子政治学
+- [[20260624-0038-liu-ge-extended-immediate-deterrence-card6-bridge|liu-ge-extended-immediate-deterrence-car]] — 正文内联引用，原句见正文

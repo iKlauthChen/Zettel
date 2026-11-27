@@ -2,10 +2,17 @@
 name: tan-cas-theory-card4-bridge
 id: 20260624-0114-tan-cas-theory-card4-bridge
 created: 2026-06-24T15:39:38+0800
-tags: [complex-adaptive-systems, bridge, Tan, CAS, emergence, complexity]
+source: {type: multiple, ref: "综合卡：旧格式桥接卡 批次合成，原卡未记单一出处"}
+tags: [complex-adaptive-systems, bridge, tan, CAS, emergence, complexity]
+links:
+  - {id: 20260623-0015, reason: "Bonta & Protevi：德勒兹地缘哲学"}
+  - {id: 20260624-0048, reason: "复杂空间地理学"}
+  - {id: 20260624-0108, reason: "正文内联引用，原句见正文"}
+aliases: ["tan cas theory card4 bridge"]
 metadata: 
   node_type: memory
   originSessionId: 6c07cc0a-f306-4c03-9ebc-fa7bec582917
+voice_passed: false
 ---
 
 ---|--------------|--------------|
@@ -55,3 +62,9 @@ CAS的多智能体建模仿真为复杂空间地理学的"空间作为涌现产�
 **How to apply**: CAS七要素（聚集/非线性/流/多样性/标识/内部模型/构筑块）可作为分析国际体系的概念工具——特别适合解释多主体在无中央权威条件下的秩序涌现。SWARM仿真平台可应用于冲突动力学、军备竞赛和联盟形成的模拟研究。
 
 **跨簇链接**: [[20260624-0108-song-complexity-science-card5-bridge]]、[[20260623-0015-bonta-protevi-geophilosophy-ingest-2]]、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]、[[20260622-0077-wu-quantum-turn-political-science]]、[[20260623-0019-shores-logic-deleuze-ingest]]
+
+## 相关卡片
+
+- [[20260623-0015-bonta-protevi-geophilosophy-ingest-2|4 张原子卡]] — Bonta & Protevi：德勒兹地缘哲学
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 复杂空间地理学
+- [[20260624-0108-song-complexity-science-card5-bridge|song-complexity-science-card5-bridge]] — 正文内联引用，原句见正文

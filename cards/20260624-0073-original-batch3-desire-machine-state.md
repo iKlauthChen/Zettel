@@ -1,9 +1,15 @@
 ---
-tags: [original, 欲望, 安全, 体制, 德勒, 国家, 威胁, 北约, 持久性, 消失]
+source: {type: multiple, ref: "综合卡：original-batch3 批次合成，原卡未记单一出处"}
+tags: [original, 欲望, 安全, 体制, 德勒兹, 国家, 威胁, 北约, 持久性, 消失]
+links:
+  - {id: 20260623-0021, reason: "Zevnik非全一元论"}
+  - {id: 20260622-0080, reason: "安全感"}
+aliases: ["国家、欲望与安全体制的欲望逻辑"]
 id: 20260624-0073-original-batch3-desire-machine-state
 status: permanent
 created: 2026-06-24T18:40:58+0800
 description: 国家既是压迫机器又是欲望的对象——德勒兹的欲望政治学如何解释安全体制的持久性
+voice_passed: false
 ---
 # 国家、欲望与安全体制的欲望逻辑
 
@@ -37,3 +43,8 @@ description: 国家既是压迫机器又是欲望的对象——德勒兹的欲�
 **Why:** "国家是欲望的客体"这一命题提供了解释安全体制持久性的新机制——不是权力逻辑（现实主义），不是规范逻辑（建构主义），而是**欲望逻辑**。
 
 **How to apply:** 当观察到一个安全体制在威胁消失后仍持续时，追问：这个体制已经变成了谁的欲望对象？它在哪些人的欲望投资中获得了自我持存的能量？与[[20260623-0021-zevnik-lacan-deleuze-world-politics-ingest]]（Zevnik非全一元论）交叉——"非全"（not-all）结构使安全永远无法"全"（完全实现），安全体制因此永远有欲望的空间。与[[20260622-0080-zhang-security-sense-neglected-dimension]]（安全感）对话——张清敏讨论安全感的主观性，德勒兹提供了一个"欲望"维度的补充：安全不仅是被感知的，也是被欲望驱动的。
+
+## 相关卡片
+
+- [[20260623-0021-zevnik-lacan-deleuze-world-politics-ingest|5 张原子卡，覆盖 Zevnik 拉康-德勒兹折叠重构政治主体全貌]] — Zevnik非全一元论
+- [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 安全感

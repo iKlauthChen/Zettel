@@ -3,8 +3,16 @@ id: 20260624-0032-jiang-land-sea-strategy-card3-bridge
 status: permanent
 created: 2026-06-24T16:16:21+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 姜鹏, 海陆, 海权, 战略, card1, 立志, ------, 陆权, ----------]
+tags: [姜鹏, 海陆, 海权, 战略, card1, 立志, 陆权]
+links:
+  - {id: 20260624-0086, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0081, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0094, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0031, reason: "回链：海权作为'决定性战略砝码'"}
+  - {id: 20260624-0101, reason: "回链：桥接卡：陆海复合型国家研究的谱系奠基"}
+  - {id: 20260624-0142, reason: "回链：桥接卡：战略时间论的理论定位"}
 aliases: ["jiang-land-sea-strategy-card3-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：海陆复合型大国战略选择的谱系定位
@@ -76,3 +84,12 @@ aliases: ["jiang-land-sea-strategy-card3-bridge"]
 2. **核武器的改变**：姜鹏全文几乎没有讨论核武器对海陆竞争的影响。在核威慑时代，"海上生命线迷思"可能部分被核恐怖平衡所取代。
 
 3. **从海权到"五维"**：姜鹏提到的"海陆空天网"五维互动（p.29）是一个重要提醒——但全文分析仍然集中在传统海陆二维。未来的陆海复合型研究可能需要扩展到太空和网络领域。
+
+## 相关卡片
+
+- [[20260624-0086-qin-land-maritime-card1-core-thesis|陆海复合型国家战略转型]] — 正文内联引用，原句见正文
+- [[20260624-0081-qin-dynamic-mechanism-card1-core-thesis|战略转型的动力机制——新古典现实主义因果模型]] — 正文内联引用，原句见正文
+- [[20260624-0094-qin-strategic-uncertainty-card4-uncertainty-paradox|战略不确定性悖论]] — 正文内联引用，原句见正文
+- [[20260624-0031-jiang-land-sea-strategy-card2-alliance-mechanism|海权作为"决定性战略砝码"]] — 回链：海权作为'决定性战略砝码'
+- [[20260624-0101-shao-shi-land-maritime-card2-bridge|桥接卡：陆海复合型国家研究的谱系奠基]] — 回链：桥接卡：陆海复合型国家研究的谱系奠基
+- [[20260624-0142-xu-time-strategic-goal-card4-bridge|桥接卡：战略时间论的理论定位]] — 回链：桥接卡：战略时间论的理论定位

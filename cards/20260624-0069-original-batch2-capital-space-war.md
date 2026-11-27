@@ -1,9 +1,16 @@
 ---
+source: {type: multiple, ref: "综合卡：original-batch2 批次合成，原卡未记单一出处"}
 tags: [original, 资本主义, 地图, 理性化, 地缘, time, 积累, 修复, complex, 后现代主义]
+links:
+  - {id: 20260624-0105, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0163, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0148, reason: "杨思灵论生产力一般性要素"}
+aliases: ["资本主义、空间与战争"]
 id: 20260624-0069-original-batch2-capital-space-war
 status: permanent
 created: 2026-06-24T18:38:22+0800
 description: 资本主义、空间与战争——时空压缩/空间修复/地图理性化如何构成现代战争的地缘经济基础
+voice_passed: false
 ---
 # 资本主义、空间与战争
 
@@ -30,3 +37,9 @@ description: 资本主义、空间与战争——时空压缩/空间修复/地�
 **Why:** 资本主义的空间逻辑提供了理解当代大国经济竞争（中美贸易战/技术脱钩/供应链重组）的地缘经济基础——这不仅仅是被战略话语建构的，也有资本积累的物质基础。
 
 **How to apply:** 分析大国经济对抗时，追踪资本的"空间修复"方向——资本正在向哪里流动？新积累前沿在哪里？存量资本的结构性过剩如何转化为地缘政治的对抗能量？与[[20260624-0148-yang-complex-system-card6-productive-forces]]（杨思灵论生产力一般性要素）交叉——生产力不仅是生产能力，也是空间重组的能力。
+
+## 相关卡片
+
+- [[20260624-0105-song-complexity-science-card2-complex-systems|复杂系统的定义与六项基本特征]] — 正文内联引用，原句见正文
+- [[20260624-0163-zhao-time-temporality-card4-daoist-time|道家时间——强弱转换法则]] — 正文内联引用，原句见正文
+- [[20260624-0148-yang-complex-system-card6-productive-forces|生产力——国际政治复合系统演进的一般性要素]] — 杨思灵论生产力一般性要素

@@ -1,9 +1,14 @@
 ---
+source: {type: multiple, ref: "综合卡：original-batch2 批次合成，原卡未记单一出处"}
 tags: [original, 本体, 安全, 叙事, 进路, Steele, 虚空, 一致性, 信任, 认同]
+links:
+  - {id: 20260622-0079, reason: "人格基础"}
+aliases: ["本体安全理论的三条进路"]
 id: 20260624-0071-original-batch2-ontological-security
 status: permanent
 created: 2026-06-24T18:38:03+0800
 description: 本体安全理论三端——Steele国家自我叙事/李格琴吉登斯原初框架/薛丽战略叙事操作化
+voice_passed: false
 ---
 # 本体安全理论的三条进路
 
@@ -39,3 +44,7 @@ Steele区分**羞愧**（shame）和**内疚**（guilt）：羞愧是内在的�
 **Why:** 本体安全理论连接了三层框架：Steele在"自我认同"层，李格琴在"基本信任/存在焦虑"层，薛丽在"叙事操作"层。三层之间的张力——特别是"基本信任 vs 虚空本体论"的对峙——是跨域连接的枢纽。
 
 **How to apply:** 分析任何国家的安全政策变化时，追踪其战略叙事（情境/角色/情节）的变化——叙事的不连续性往往是政策转向的先兆，比物质能力的变化更早发出信号。与[[20260622-0079-yin-liu-national-security-personality-foundations]]（人格基础）交叉，人格在个体层、本体安全在集体层——两条进路在同一因果链（信念→认同→行为）上运作。
+
+## 相关卡片
+
+- [[20260622-0079-yin-liu-national-security-personality-foundations|尹继武 & 刘颖哲 (2025)]] — 人格基础

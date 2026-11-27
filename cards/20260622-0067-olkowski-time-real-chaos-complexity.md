@@ -1,9 +1,16 @@
 ---
+source: {type: article, ref: "Olkowski, Dorothea E. \"Time is Real.\""}
 tags: [olkowski, 时间, 直觉, deleuze, ingest, 杨立华, 论证, 实在论, 可能性, 差异化]
+links:
+  - {id: 20260621-0016, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0069, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0066, reason: "正文内联引用，原句见正文"}
+aliases: ["Olkowski"]
 id: 20260622-0067-olkowski-time-real-chaos-complexity
 status: permanent
 created: 2026-06-22T16:34:26+0800
 description: Olkowski——时间真实：从混沌到复杂性，Deleuze-Bergson-Peirce 的实在论时间观
+voice_passed: false
 ---
 **Dorothea E. Olkowski "Time is Real"** 对抗牛顿式"时间幻觉论"（块宇宙、决定论、时间可逆），论证时间真实且创造性的本体论地位。
 
@@ -23,3 +30,9 @@ description: Olkowski——时间真实：从混沌到复杂性，Deleuze-Bergso
 **跨簇链接**:
 - 时间作为"实在的创造过程" = 时间不是空洞形式而是差异的本体论生产。这与[[20260622-0066-nedoh-zevnik-lacan-deleuze-disjunctive-synthesis]]中 Zupančič 论"裂缝"（fêlure）可互通：裂缝不是对存在的损毁而是存在的差异化生产。两论共享一个结构——"真实"不是静止的给与，而是不断差异化的纯粹运动。
 - 这一时间实在论立场与[[20260622-0078-yang-objective-world-transcending-subjectivism]]杨立华从经验世界推证客观世界的路径构成对照：Olkowski 从柏格森-皮尔士出发论证时间的形而上学实在性，杨立华从"经验的不确定性→变化的普遍性"出发——两者始点不同（直观 vs 经验分析）但都拒绝将时间归约为先天形式或主观范畴。
+
+## 相关卡片
+
+- [[20260621-0016-deleuze-geophilosophy-ingest|Bonta & Protevi (2004) Deleuze and Geoph]] — 正文内联引用，原句见正文
+- [[20260622-0069-reid-war-machine-ingest|Reid(2003) Deleuze's War Machine]] — 正文内联引用，原句见正文
+- [[20260622-0066-nedoh-zevnik-lacan-deleuze-disjunctive-synthesis|Nedoh & Zevnik]] — 正文内联引用，原句见正文

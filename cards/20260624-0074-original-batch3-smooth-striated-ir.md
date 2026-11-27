@@ -1,9 +1,18 @@
 ---
+source: {type: multiple, ref: "综合卡：original-batch3 批次合成，原卡未记单一出处"}
 tags: [original, 纹理, 平滑, 网络空间, 机器, 操作, 不是, 翻译, 主权, 网络]
+links:
+  - {id: 20260624-0022, reason: "主体间性"}
+  - {id: 20260623-0018, reason: "Saldanha空间化四进路"}
+  - {id: 20260624-0138, reason: "战争机器"}
+  - {id: 20261020-0001, reason: "本文拒绝把平滑读成解放，可校正本卡把海洋列为平滑空间的 IR 映射"}
+  - {id: 20261022-0003, reason: "刀战把\"不可能完全纹理化\"改写为成本：26% 测绘、不足 25 艘修理船、以月计的搜索"}
+aliases: ["平滑空间 vs 纹理空间"]
 id: 20260624-0074-original-batch3-smooth-striated-ir
 status: permanent
 created: 2026-06-24T18:41:17+0800
 description: 平滑与纹理空间的在IR中的映射——海洋/网络/灰色地带作为平滑空间，领土/边界/制度作为纹理空间
+voice_passed: false
 ---
 # 平滑空间 vs 纹理空间：德勒兹的混合不能在国际关系中的映射
 
@@ -46,5 +55,8 @@ description: 平滑与纹理空间的在IR中的映射——海洋/网络/灰色
 
 ## 相关卡片
 
+- [[20260624-0022-hu-liu-geopolitical-intersubjectivity-card1-core-thesis|论地缘战略的主体间性]] — 主体间性
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — Saldanha空间化四进路
+- [[20260624-0138-war-machine-bridge-surplus-security|战争机器桥接卡——DG战争机器 vs 安全研究的战争机器]] — 战争机器
 - [[20261020-0001-wet-ontology-four-critiques-ocean-as-ground|湿本体论的四重修正]] — 本文拒绝把平滑读成解放，可校正本卡把海洋列为平滑空间的 IR 映射
 - [[20261022-0003-seabed-cable-striated-enclave-smooth-sea|电缆是平滑空间里的纹理化飞地]] — 刀战把"不可能完全纹理化"改写为成本：26% 测绘、不足 25 艘修理船、以月计的搜索

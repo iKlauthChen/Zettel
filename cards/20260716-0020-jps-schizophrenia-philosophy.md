@@ -4,12 +4,11 @@ status: permanent
 created: 2026-07-16T16:40:00+0800
 source: {type: article, ref: "『哲学研究』第43卷第3号 (2025?): 255–295. 精神分裂症症状背后的哲学分析."}
 tags: [精神分裂, 哲学, 日文]
-links: []
 links:
   - {id: 20260623-1413, reason: "精神分裂作为过程而非疾病——同主题哲学卡"}
   - {id: 20260620-1584, reason: "最强的欲望是对欲望本身的欲望——精神分裂分析的欲望论基础"}
-voice_passed: true
-aliases: ["jps 43-03-255 精神分裂哲学"]
+voice_passed: false
+aliases: ["jps-schizophrenia-philosophy"]
 ---
 
 ## 论题展开

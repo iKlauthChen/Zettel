@@ -1,9 +1,14 @@
 ---
-tags: [marklund, Kjell, 地缘, 权力, 当代, 竞争性, ----------, 地理, 想象, 意志]
+source: {type: article, ref: "Carl Marklund, \"The Return of Geopolitics in the Era of Soft Power: Rereading Rudolf Kjellén on Geopolitical Imaginary and Competitive Identity,\" *Geopolitics* 20:2 (2015), pp. 248–266."}
+tags: [marklund, Kjell, 地缘, 权力, 当代, 竞争性, 地理, 想象, 意志]
+links:
+  - {id: 20260624-0024, reason: "正文内联引用，原句见正文"}
+aliases: ["重读Kjellén：地缘政治的回归与软权力时代"]
 id: 20260624-0056-marklund-kjellen-geopolitics-soft-power-card1-core
 status: permanent
 created: 2026-06-24T16:24:07+0800
 description: Marklund2015重读Kjellén——地缘政治想象/竞争性身份/软权力的硬核
+voice_passed: false
 ---
 # 重读Kjellén：地缘政治的回归与软权力时代
 
@@ -83,3 +88,7 @@ Kjellén提出了一个系统的"竞争性身份"概念，与当代国家品牌�
 **Why:** 本文的独特价值在于：它用Kjellén这位"地缘政治学之父"自己的文本，揭示了地缘政治与软权力之间的内在联系——不是对立，而是**工具性统一**。这对当代"软权力vs硬权力"的二分法构成了根本性的挑战。
 
 **How to apply:** 在分析小国/中等国家的战略时，不仅要看其物质权力资源，还要看其地缘政治想象和竞争性身份策略。软权力不能脱离硬权力基础来理解，反之亦然。与[[20260624-0024-hu-lu-critical-geopolitics-card1-core|link]]交叉——Kjellén的"彼得大帝遗嘱"案例（虚构比事实更强大）与胡志丁的"执假为真"（虚假意象产生实际战略效果）共享同一个哲学洞察。
+
+## 相关卡片
+
+- [[20260624-0024-hu-lu-critical-geopolitics-card1-core|基于批判地缘政治学解读经典地缘政治理论]] — 正文内联引用，原句见正文

@@ -3,8 +3,15 @@ id: 20260624-0149-yang-complex-system-card7-bridge
 status: permanent
 created: 2026-06-24T15:46:12+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 杨思灵, 20260622, 复合, ------, card1, security, 系统论, 安全, 卡组]
+tags: [杨思灵, 复合, card1, security, 系统论, 安全, 卡组]
+links:
+  - {id: 20260624-0104, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0109, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0039, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0125, reason: "回链：桥接卡：唐世平国家安全环境系统理论的谱系定位"}
+  - {id: 20260624-0158, reason: "同题对照：桥接卡：区域化与安全化悖论的谱系定位"}
 aliases: ["yang-complex-system-card7-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：杨思灵国际政治复合系统论的谱系定位
@@ -59,3 +66,11 @@ aliases: ["yang-complex-system-card7-bridge"]
 2. **与战争机器桥接**：[[20260624-0138-war-machine-bridge-surplus-security]]中"剩余安全"概念可为杨思灵的"动力要素系统"提供新的动力类型——在合作/竞争/冲突/战争之外，"占有"（appropriation）作为第五种动力。
 
 3. **叠加态安全**：杨思灵的"复合"与[[20260622-0077-wu-quantum-turn-political-science]]的"叠加态"共享同一本体论直觉——IP系统的状态不是确定的"结构决定单元"而是多重可能性的并存。
+
+## 相关卡片
+
+- [[20260624-0104-song-complexity-science-card1-definitions|复杂性的概念辨析——从日常用语到科学定义]] — 正文内联引用，原句见正文
+- [[20260624-0109-tan-cas-theory-card1-basics|复杂适应系统（CAS）理论]] — 正文内联引用，原句见正文
+- [[20260624-0039-liu-micro-events-card1-theory|混沌系统与随机性微观事件]] — 正文内联引用，原句见正文
+- [[20260624-0125-tang-system-security-card6-bridge|桥接卡：唐世平国家安全环境系统理论的谱系定位]] — 回链：桥接卡：唐世平国家安全环境系统理论的谱系定位
+- [[20260624-0158-zhang-regionalization-securitization-card2-bridge|桥接卡：区域化与安全化悖论的谱系定位]] — 同题对照：桥接卡：区域化与安全化悖论的谱系定位

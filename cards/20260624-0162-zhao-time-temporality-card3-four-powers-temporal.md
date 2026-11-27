@@ -1,9 +1,14 @@
 ---
+source: {type: article, ref: "赵鼎新《时间、时间性与智慧》，第8—12页", page: "8–12"}
 tags: [zhao, 权力, 意识形态, 竞争, 时间性, 军事, 四种, 积累性, 工具理性, 合法性]
+links:
+  - {id: 20260623-0018, reason: "Saldanha空间化四大进路"}
+aliases: ["四种竞争性权力的不同时间性"]
 id: 20260624-0162-zhao-time-temporality-card3-four-powers-temporal
 status: permanent
 created: 2026-06-24T15:57:35+0800
 description: 赵鼎新2019四种竞争性权力及其不同时间性——经济/军事/意识形态/政治
+voice_passed: false
 ---
 # 四种竞争性权力的不同时间性
 
@@ -80,3 +85,7 @@ description: 赵鼎新2019四种竞争性权力及其不同时间性——经济
 **Why:** "四种竞争→四种时间性"的框架是赵鼎新时间本体论的理论核心——它不同于哲学思辨的时间观（奥古斯丁/康德/海德格尔/德勒兹），而是从**社会权力的物质和制度性质出发推导时间性**。这是一种非常独特的社会学时间本体论。
 
 **How to apply:** 分析任何历史时间段时，识别当时哪种竞争占据主导——经济/军事/意识形态/政治——据此判断该时期的主导时间性（积累/多样/停滞/急促？）。与[[20260623-0018-saldanha-space-after-deleuze-ingest]]（Saldanha空间化四大进路）交叉——赵鼎新的四种权力类型与Saldanha的四个空间化概念（Earth/Flows/Places/Maps）形成跨领域的平行框架：都是四元分析，都从物质性出发。
+
+## 相关卡片
+
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — Saldanha空间化四大进路

@@ -1,8 +1,16 @@
 ---
+source: {type: multiple, ref: "综合卡：original-batch4 批次合成，原卡未记单一出处"}
 tags: [original, 安全, 剩余, 体制, 话语, 桥接, 主体, 永远, 跨域, 驱动力]
+links:
+  - {id: 20260624-0138, reason: "战争机器→剩余安全"}
+  - {id: 20260623-0021, reason: "Zevnik非全"}
+  - {id: 20260704-0001, reason: "虚空安全到剩余安全的理论取舍"}
+  - {id: 20260711-0001, reason: "剩余的政治经济学谱系源头"}
+aliases: ["剩余作为跨域理论模型"]
 id: 20260624-0075-original-batch4-surplus-security
 status: permanent
 created: 2026-06-24T18:44:40+0800
+voice_passed: false
 ---
 # "剩余"作为跨域理论模型：从剩余价值到剩余安全
 
@@ -47,5 +55,7 @@ created: 2026-06-24T18:44:40+0800
 
 ## 相关卡片
 
+- [[20260624-0138-war-machine-bridge-surplus-security|战争机器桥接卡——DG战争机器 vs 安全研究的战争机器]] — 战争机器→剩余安全
+- [[20260623-0021-zevnik-lacan-deleuze-world-politics-ingest|5 张原子卡，覆盖 Zevnik 拉康-德勒兹折叠重构政治主体全貌]] — Zevnik非全
 - [[20260704-0001-Zevnik未走之路从虚空安全到剩余安全的理论取舍与互补|Zevnik未走之路]] — 虚空安全到剩余安全的理论取舍
 - [[20260711-0001-bataille-depense-surplus-security|巴塔耶耗费与剩余安全]] — 剩余的政治经济学谱系源头

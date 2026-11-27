@@ -3,8 +3,15 @@ id: 20260624-0103-shi-security-philosophical-paradigms-card2-bridge
 status: permanent
 created: 2026-06-24T16:31:07+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 安全, 殷弘, ------, 卡组, 唐世平, 隐喻, 传统, 革命主义, ----------]
+tags: [安全, 殷弘, 卡组, 唐世平, 隐喻, 传统, 革命主义]
+links:
+  - {id: 20260622-0081, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0080, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0120, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0158, reason: "同题对照：桥接卡：区域化与安全化悖论的谱系定位"}
+  - {id: 20260624-0102, reason: "同题对照：国际安全的基本哲理范式"}
 aliases: ["shi-security-philosophical-paradigms-card2-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：国际安全哲理范式的谱系定位
@@ -54,3 +61,11 @@ aliases: ["shi-security-philosophical-paradigms-card2-bridge"]
 > 在国际关系的理论研究乃至一般考察中，哲理化有助于发现和理解国际事态的最深层要素和本质联系，使人比较容易避免"在眼前的不断变动中追随时髦"。（p.177）
 
 这一方法论立场与你卡组中的方法论卡组（叶成城唐世平2019案例选择、唐世平2018三类客体）形成有意义的张力——时殷弘主张的"经典方法"（哲学/思想史/文本解读）与唐世平主张的"社会科学方法"（因果机制/过程追踪/比较案例）不是谁对谁错的问题，而是适合不同研究问题。时殷弘的方法适合回答"安全概念是如何被定义的？"；唐世平的方法适合回答"什么因素导致安全环境改变？"
+
+## 相关卡片
+
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 正文内联引用，原句见正文
+- [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 正文内联引用，原句见正文
+- [[20260624-0120-tang-system-security-card1-core-thesis|国家安全环境系统理论]] — 正文内联引用，原句见正文
+- [[20260624-0158-zhang-regionalization-securitization-card2-bridge|桥接卡：区域化与安全化悖论的谱系定位]] — 同题对照：桥接卡：区域化与安全化悖论的谱系定位
+- [[20260624-0102-shi-security-philosophical-paradigms-card1-core|国际安全的基本哲理范式]] — 同题对照：国际安全的基本哲理范式

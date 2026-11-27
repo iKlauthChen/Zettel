@@ -3,8 +3,15 @@ id: 20260624-0142-xu-time-strategic-goal-card4-bridge
 status: permanent
 created: 2026-06-24T16:09:25+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 徐进, 时间, 战略, 维度, 卡组, 鼎新, 时空, ----------, ------]
+tags: [徐进, 时间, 战略, 维度, 卡组, 鼎新, 时空]
+links:
+  - {id: 20260624-0160, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0091, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0088, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0139, reason: "同题对照：时间维度与战略目标——核心论题"}
+  - {id: 20260624-0032, reason: "同题对照：桥接卡：海陆复合型大国战略选择的谱系定位"}
 aliases: ["xu-time-strategic-goal-card4-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：战略时间论的理论定位
@@ -59,3 +66,11 @@ aliases: ["xu-time-strategic-goal-card4-bridge"]
 2. **时间压缩 vs 不行动**：徐进讨论了时间压缩的危害，但"不行动"（即拉长时间或拒不行动）同样可能导致战略失败。时间维度的"过紧"与"过松"之间的平衡点在哪里？
 
 3. **个人 vs 制度因素**：徐进在结论中警告个人/小团体对时间设定的过度影响，但没有讨论什么样的制度设计可以制衡这种影响。
+
+## 相关卡片
+
+- [[20260624-0160-zhao-time-temporality-card1-core-thesis|时间、时间性与智慧——核心论题]] — 正文内联引用，原句见正文
+- [[20260624-0091-qin-strategic-uncertainty-card1-core-thesis|战略不确定性与安全困境生成机制]] — 正文内联引用，原句见正文
+- [[20260624-0088-qin-land-maritime-card3-germany-case|德意志第二帝国的战略转型失败]] — 正文内联引用，原句见正文
+- [[20260624-0139-xu-time-strategic-goal-card1-core-thesis|时间维度与战略目标——核心论题]] — 同题对照：时间维度与战略目标——核心论题
+- [[20260624-0032-jiang-land-sea-strategy-card3-bridge|桥接卡：海陆复合型大国战略选择的谱系定位]] — 同题对照：桥接卡：海陆复合型大国战略选择的谱系定位

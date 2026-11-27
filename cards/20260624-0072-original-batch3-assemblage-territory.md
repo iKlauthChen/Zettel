@@ -1,9 +1,16 @@
 ---
+source: {type: multiple, ref: "综合卡：original-batch3 批次合成，原卡未记单一出处"}
 tags: [original, 界域, 装置, 再辖域, 领土, 进路, 海洋, 解域化, 解域, 边界]
+links:
+  - {id: 20260623-0018, reason: "Saldanha空间化四大进路"}
+  - {id: 20260624-0088, reason: "德国战案例"}
+  - {id: 20261020-0001, reason: "本文的非线性时间与暂存整体，补本卡「界域是装置产物」的时间维度"}
+aliases: ["装置→界域→解域化：从德勒兹到地缘安全"]
 id: 20260624-0072-original-batch3-assemblage-territory
 status: permanent
 created: 2026-06-24T18:40:44+0800
 description: 装置-界域-解域化三概念链及其在IR/安全中的应用——领土不是前提而是装置活动的产物
+voice_passed: false
 ---
 # 装置→界域→解域化：从德勒兹到地缘安全
 
@@ -29,4 +36,6 @@ description: 装置-界域-解域化三概念链及其在IR/安全中的应用�
 
 ## 相关卡片
 
-- [[20261020-0001-wet-ontology-four-critiques-ocean-as-ground|湿本体论的四重修正]] — 本文的非线性时间与暂存整体，补本卡「界域是装置产物」的时间维度
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — Saldanha空间化四大进路
+- [[20260624-0088-qin-land-maritime-card3-germany-case|德意志第二帝国的战略转型失败]] — 德国战案例
+- [[20261020-0001-wet-ontology-four-critiques-ocean-as-ground|湿本体论的四重修正]] — 本文的非线性时间与暂存整体，补本卡“界域是装置产物”的时间维度

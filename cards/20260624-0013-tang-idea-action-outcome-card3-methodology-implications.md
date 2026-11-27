@@ -1,9 +1,14 @@
 ---
+source: {type: article, ref: "唐世平《观念、行动和结果》，第51—57页", page: "51–57"}
 tags: [tang, 结果, 行动, 方法, 机制, 方法论, 追踪, 特定, 因素, 因果]
+links:
+  - {id: 20260624-0150, reason: "基于机制的案例选择方法"}
+aliases: ["方法论启示"]
 id: 20260624-0013-tang-idea-action-outcome-card3-methodology-implications
 status: permanent
 created: 2026-06-24T16:17:43+0800
 description: 唐世平2018方法论启示——六种方法的三类客体效用评估
+voice_passed: false
 ---
 # 方法论启示
 
@@ -66,3 +71,7 @@ description: 唐世平2018方法论启示——六种方法的三类客体效用
 **Why:** 这篇文章的方法论讨论是所有社会科学方法争论中最具操作性的指南之一——它不像"定量vs定性"的二元对立，而是提供了一个**三维**（三类客体×六种方法）的评估矩阵。这一矩阵可以作为研究生选择研究方法、设计研究方案的基础工具。
 
 **How to apply:** 将你的研究问题映射到表3中——如果你的研究既涉及行动又涉及结果，你可能需要组合使用过程追踪和宏观比较方法。与[[20260624-0150-ye-tang-case-selection-card1-core-thesis]]（基于机制的案例选择方法）直接对接：MBCSM中的"过程追踪"正是本文评价最高的方法（深度过程追踪的小样本案例研究）。
+
+## 相关卡片
+
+- [[20260624-0150-ye-tang-case-selection-card1-core-thesis|基于因果机制的案例选择方法]] — 基于机制的案例选择方法

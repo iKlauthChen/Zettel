@@ -1,9 +1,15 @@
 ---
+source: {type: article, ref: "杨思灵《国际政治复合系统论》，第19—20页", page: "19–20"}
 tags: [yang, 生产力, 杨思灵, 一般性, 要素, 子系统, 复合, 先进性, 维度, 时空]
+links:
+  - {id: 20260622-0076, reason: "时空之维"}
+  - {id: 20260624-0116, reason: "唐世平社会进化论"}
+aliases: ["生产力——国际政治复合系统演进的一般性要素"]
 id: 20260624-0148-yang-complex-system-card6-productive-forces
 status: permanent
 created: 2026-06-24T15:45:53+0800
 description: 杨思灵论生产力作为IP复合系统演变的一般性要素——马克思主义维度
+voice_passed: false
 ---
 # 生产力——国际政治复合系统演进的一般性要素
 
@@ -39,3 +45,8 @@ description: 杨思灵论生产力作为IP复合系统演变的一般性要素�
 杨思灵此论与[[20260622-0076-wang-meng-time-space-world-politics-methodology]]（时空之维）中"马克思主义生产力决定论的方法论功能"有内在关联——王存刚从时空维度讨论生产力，杨思灵则从系统的复合性讨论生产力。二者互补：生产力在时空维度上是历史分期的依据，在复合系统维度上是贯穿四要素的一般性要素。
 
 与[[20260624-0116-tang-social-evolution-card1-core-thesis]]（唐世平社会进化论）也有深层共振：唐世平的"物质-精神统一"以物质力量为进化基底，杨思灵的生产力一般性要素则为这一基底在系统分析中提供了操作化切口。
+
+## 相关卡片
+
+- [[20260622-0076-wang-meng-time-space-world-politics-methodology|王存刚 & 孟凯强 (2025)]] — 时空之维
+- [[20260624-0116-tang-social-evolution-card1-core-thesis|国际政治的社会进化——从米尔斯海默的世界到杰维斯的世界]] — 唐世平社会进化论

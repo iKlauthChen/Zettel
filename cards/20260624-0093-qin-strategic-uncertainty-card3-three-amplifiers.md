@@ -1,9 +1,14 @@
 ---
+source: {type: article, ref: "秦立志《战略不确定性与安全困境的生成机制》，第83—84页", page: "83–84"}
 tags: [qin, 机制, 因果, 漏斗, 回音壁, 镜像, 困境, 对方, 三大, p.84]
+links:
+  - {id: 20260622-0079, reason: "人格基础"}
+aliases: ["威胁预期的三大放大机制"]
 id: 20260624-0093-qin-strategic-uncertainty-card3-three-amplifiers
 status: permanent
 created: 2026-06-24T15:47:40+0800
 description: 秦立志三大放大机制——因果漏斗/回音壁效应/镜像反应
+voice_passed: false
 ---
 # 威胁预期的三大放大机制
 
@@ -65,3 +70,7 @@ description: 秦立志三大放大机制——因果漏斗/回音壁效应/镜�
 **Why:** 三大放大机制解释了安全困境为何会"螺旋升级"——不是单一决策失误，而是系统性的认知和信息偏差在互动中自反馈强化。
 
 **How to apply:** 在安全分析中，定期"交叉审查"三个维度：是否过度聚焦对方军力而忽略了其意图复杂性（因果漏斗）？决策者周围是否存在信息同质化环境（回音壁）？己方是否将对方行动全部归为蓄意而将自己的归为情势（镜像）？与[[20260622-0079-yin-liu-national-security-personality-foundations]]（人格基础）中的"自我防御机制"交叉——放大机制在宏观互动层面发挥作用，人格在微观决策层面发挥作用。
+
+## 相关卡片
+
+- [[20260622-0079-yin-liu-national-security-personality-foundations|尹继武 & 刘颖哲 (2025)]] — 人格基础
