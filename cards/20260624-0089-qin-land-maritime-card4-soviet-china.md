@@ -1,9 +1,18 @@
 ---
 tags: [qin, 战略, 转型, 海权, 苏联, 挑战, 陆权, 战略决策, 陆海, 威胁]
+links:
+  - {id: 20260622-0060, reason: "灰色地带竞争"}
+  - {id: 20260701-0021, reason: "陆海复合型大国的地缘理论基础"}
+  - {id: 20260703-0005, reason: "陆海复合的当代异类案例"}
+  - {id: 20260624-0006, reason: "同色竞争/差色互补与秦立志的陆海转型互补"}
+  - {id: 20260624-0031, reason: "回链：海权作为'决定性战略砝码'"}
+aliases: ["苏联成功转型与中国面临的挑战"]
 id: 20260624-0089-qin-land-maritime-card4-soviet-china
 status: permanent
 created: 2026-06-24T16:04:38+0800
 description: 秦立志2016苏联（1962-1982）战略转型与中国面临五大挑战
+voice_passed: false
+source: {type: article, ref: "秦立志《历史上陆海复合型国家的战略转型及其对中国的启示》，《中国周边外交学刊》2016年第二辑（总第四辑），第41—49页。", page: "第41—49页"}
 ---
 # 苏联成功转型与中国面临的挑战
 
@@ -85,6 +94,8 @@ description: 秦立志2016苏联（1962-1982）战略转型与中国面临五大
 
 ## 相关卡片
 
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 灰色地带竞争
 - [[20260701-0021-spykman-peace-geography-rimland|Spykman：边缘地带]] — 陆海复合型大国的地缘理论基础
 - [[20260703-0005-hart2026-Australia-Oceania-straits|澳大利亚：南海依赖异类]] — 陆海复合的当代异类案例
 - [[20260624-0006-jiang-land-sea-strategy-card1-core-thesis|姜鹏：海陆复合大国的战略选择]] — 同色竞争/差色互补与秦立志的陆海转型互补
+- [[20260624-0031-jiang-land-sea-strategy-card2-alliance-mechanism|海权作为"决定性战略砝码"]] — 回链：海权作为'决定性战略砝码'

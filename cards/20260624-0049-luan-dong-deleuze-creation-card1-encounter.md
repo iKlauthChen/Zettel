@@ -1,9 +1,15 @@
 ---
-tags: [luan, 德勒, 栾栋, 哲学, 译名, 鼠牛, 高原, 庄子, 属相, 对话]
+tags: [luan, 德勒兹, 栾栋, 哲学, 译名, 鼠牛, 高原, 庄子, 属相, 对话]
+links:
+  - {id: 20260623-0018, reason: "高原/平滑空间"}
+  - {id: 20260622-0069, reason: "游牧学战争机器"}
+aliases: ["栾栋与德勒兹的巴黎会晤"]
 id: 20260624-0049-luan-dong-deleuze-creation-card1-encounter
 status: permanent
 created: 2026-06-24T14:58:03+0800
 description: 栾栋与德勒兹 1988 年巴黎会晤——概念人物、千高原译名、鼠牛交界的属相哲思
+source: {type: article, ref: "栾栋 (2006). 德勒兹及其哲学创造. *世界哲学*, (4), 16-23."}
+voice_passed: false
 ---
 # 栾栋与德勒兹的巴黎会晤——"概念人物"、译名争议与"鼠牛"哲学
 
@@ -54,3 +60,8 @@ description: 栾栋与德勒兹 1988 年巴黎会晤——概念人物、千高�
 **How to apply**: 用于论证德勒兹哲学与中国思想的"亲和性"并非事后投射，而是有原始对话依据；"千高原"译名的选择过程可作为概念翻译（translation as philosophical creation）的典型案例。
 
 **跨簇链接**: [[20260623-0018-saldanha-space-after-deleuze-ingest]]（高原/平滑空间）、[[20260622-0069-reid-war-machine-ingest]]（游牧学战争机器）
+
+## 相关卡片
+
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 高原/平滑空间
+- [[20260622-0069-reid-war-machine-ingest|Reid(2003) Deleuze's War Machine]] — 游牧学战争机器

@@ -3,8 +3,13 @@ id: 20260624-0019-chao-cho-signaling-sea-card6-conclusion-bridge
 status: permanent
 created: 2026-06-24T15:25:56+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 信号, 海上, 20260622, 威慑, deterrence, 传递, Chao, Cho, 克制]
+tags: [信号, 海上, 威慑, deterrence, 传递, chao, Cho, 克制]
+links:
+  - {id: 20260624-0038, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0060, reason: "灰色地带竞争"}
+  - {id: 20260624-0028, reason: "距离的暴政"}
 aliases: ["chao-cho-signaling-sea-card6-conclusion-bridge"]
+voice_passed: false
 ---
 
 # 研究议程与跨谱系桥接——将海洋维度引入安全研究
@@ -57,3 +62,9 @@ Hulme & Gartzke 关注**距离**对军事力量有效性的影响。Chao & Cho �
 **How to apply**: 作为将空间分析引入安全研究的桥梁——任何涉及海域的冲突分析（台海/南海/东海/朝鲜半岛）都应考虑"海洋信号是否被陆地起源的理论正确理解"这一问题。
 
 **跨簇链接**: [[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept]]、[[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation]]、[[20260622-0060-hu-bo-chen-grey-zone-strategy]]、[[20260624-0006-baldauff-heng-japan-dcas-card6-conclusion-bridge]]、[[20260622-0056-dibb-brabin-deterrence-denial-warning]]、[[20260622-0080-zhang-security-sense-neglected-dimension]]、[[20260623-0018-saldanha-space-after-deleuze-ingest]]
+
+## 相关卡片
+
+- [[20260624-0038-liu-ge-extended-immediate-deterrence-card6-bridge|liu-ge-extended-immediate-deterrence-car]] — 正文内联引用，原句见正文
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 灰色地带竞争
+- [[20260624-0028-hulme-gartzke-tyranny-distance-card3-empirical-validation|实证验证——距离是预测美国军事结果的最佳变量]] — 距离的暴政

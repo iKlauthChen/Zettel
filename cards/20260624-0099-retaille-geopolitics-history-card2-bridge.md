@@ -3,8 +3,13 @@ id: 20260624-0099-retaille-geopolitics-history-card2-bridge
 status: permanent
 created: 2026-06-24T16:32:38+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, Retaill, 地缘, 自我实现, 地缘政治学, ------, 模型, card1, 谱系, core]
+tags: [Retaill, 地缘, 自我实现, 地缘政治学, 模型, card1, 谱系, core]
+links:
+  - {id: 20260624-0024, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0056, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0102, reason: "正文内联引用，原句见正文"}
 aliases: ["retaille-geopolitics-history-card2-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：法国地缘政治学的谱系定位
@@ -49,3 +54,9 @@ Retaillé的版本融合了前三个——地缘政治模型既是一种**信念
 ## 编辑提示
 
 本文与Retaillé的法国学统（Yves Lacoste的《Herodote》期刊传统）在记忆库中的位置——胡志丁（2016、2021）是这一传统在中文语境下的继承者。Lacoste的"地缘政治=对空间的意识形态书写"→胡志丁的"主体间性地缘战略"→Retaillé的"模型家族+自我实现"——构成了一个完整的批判地缘政治学知识谱系。
+
+## 相关卡片
+
+- [[20260624-0024-hu-lu-critical-geopolitics-card1-core|基于批判地缘政治学解读经典地缘政治理论]] — 正文内联引用，原句见正文
+- [[20260624-0056-marklund-kjellen-geopolitics-soft-power-card1-core|重读Kjellén：地缘政治的回归与软权力时代]] — 正文内联引用，原句见正文
+- [[20260624-0102-shi-security-philosophical-paradigms-card1-core|国际安全的基本哲理范式]] — 正文内联引用，原句见正文

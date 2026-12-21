@@ -1,9 +1,16 @@
 ---
 tags: [zuo, 战略, 行为, 阶段, 失败, 评估, 决策层, p.185, p.188, 成败]
+links:
+  - {id: 20260624-0091, reason: "秦立志战略不确定性"}
+  - {id: 20260624-0168, reason: "回链：影响战略行为的国际因素与国内因素"}
+  - {id: 20260624-0169, reason: "回链：五专家实验：框架的效用验证"}
+aliases: ["理解战略行为——核心论题与四阶段框架"]
 id: 20260624-0166-zuo-tang-strategic-behavior-card1-core-thesis
 status: permanent
 created: 2026-06-24T16:01:45+0800
 description: 左希迎唐世平2012理解战略行为核心论题——四阶段分析框架与方法论批判
+voice_passed: false
+source: {type: article, ref: "左希迎、唐世平《理解战略行为：一个初步的分析框架》，《中国社会科学》2012年第11期，第178—196页。", page: "第178—196页"}
 ---
 # 理解战略行为——核心论题与四阶段框架
 
@@ -61,3 +68,9 @@ description: 左希迎唐世平2012理解战略行为核心论题——四阶段
 **Why:** 四阶段框架+成功/失败逻辑是本文最核心的方法论贡献——它将战略行为从"黑箱"打开为可分解的流程，使战略成败分析不再停留于笼统的"这个战略对了/错了"。
 
 **How to apply:** 分析任何国家战略行为时，按四阶段分别编码各阶段的成败，再组合判断总体成败——这比笼统地说"战略失败了"要精确得多。与[[20260624-0091-qin-strategic-uncertainty-card1-core-thesis]]（秦立志战略不确定性）交叉——秦立志的"战略不确定性→威胁预期→安全困境"因果链可以嵌入四阶段框架中的"战略评估"阶段。
+
+## 相关卡片
+
+- [[20260624-0091-qin-strategic-uncertainty-card1-core-thesis|战略不确定性与安全困境生成机制]] — 秦立志战略不确定性
+- [[20260624-0168-zuo-tang-strategic-behavior-card3-international-domestic-factors|影响战略行为的国际因素与国内因素]] — 回链：影响战略行为的国际因素与国内因素
+- [[20260624-0169-zuo-tang-strategic-behavior-card4-small-experiment|五专家实验：框架的效用验证]] — 回链：五专家实验：框架的效用验证

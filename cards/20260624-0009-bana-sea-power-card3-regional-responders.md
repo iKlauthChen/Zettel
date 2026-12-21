@@ -1,9 +1,15 @@
 ---
 tags: [bana, 航母, 日本, 亿澳元, 海军, 直升机, 出云, class, 亿美元, 两栖]
+links:
+  - {id: 20260624-0002, reason: "日本DCAs驱动力与海军扩军的同步逻辑"}
+  - {id: 20260624-0018, reason: "不同平台的信号含义"}
+aliases: ["区域响应者的海军扩张"]
 id: 20260624-0009-bana-sea-power-card3-regional-responders
 status: permanent
 created: 2026-06-24T15:28:23+0800
 description: 区域响应者——日本/印度/澳大利亚/韩国/泰国的航母计划与海军扩张
+source: {type: article, ref: "Bana, S. (2015). Sea Power: The Rise of the Aircraft Carrier in the Asia-Pacific. *World Affairs*, 178(3), 43-50."}
+voice_passed: false
 ---
 # 区域响应者的海军扩张——日本/印度/澳大利亚/韩国/泰国
 
@@ -64,3 +70,8 @@ description: 区域响应者——日本/印度/澳大利亚/韩国/泰国的航
 **How to apply**: 用于评估亚太海军军备竞赛的升级潜力。注意区分不同国家的航母能力——日本的"直升机驱逐舰"vs中国的"航母战斗群"具有完全不同的作战概念。但这本身也是一种信号传递：硬件本身（无论实际能力如何）已具备战略信号效应。
 
 **跨簇链接**: [[20260624-0002-baldauff-heng-japan-dcas-card2-motivations]]（日本DCAs驱动力与海军扩军的同步逻辑）、[[20260624-0018-chao-cho-signaling-sea-card5-platform-specific]]（不同平台的信号含义）
+
+## 相关卡片
+
+- [[20260624-0002-baldauff-heng-japan-dcas-card2-motivations|日本推动DCAs的四重驱动力]] — 日本DCAs驱动力与海军扩军的同步逻辑
+- [[20260624-0018-chao-cho-signaling-sea-card5-platform-specific|平台特定的信号逻辑与水下外交]] — 不同平台的信号含义

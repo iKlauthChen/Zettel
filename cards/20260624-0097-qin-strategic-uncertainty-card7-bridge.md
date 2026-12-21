@@ -3,8 +3,13 @@ id: 20260624-0097-qin-strategic-uncertainty-card7-bridge
 status: permanent
 created: 2026-06-24T15:48:20+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 立志, 不确定性, 因果, card1, 20260622, ------, 机制, liu, 悖论]
+tags: [立志, 不确定性, 因果, card1, 机制, liu, 悖论]
+links:
+  - {id: 20260624-0143, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0080, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0068, reason: "正文内联引用，原句见正文"}
 aliases: ["qin-strategic-uncertainty-card7-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：秦立志战略不确定性与安全困境的谱系定位
@@ -49,3 +54,9 @@ aliases: ["qin-strategic-uncertainty-card7-bridge"]
 1. **量化操作化**：秦立志的"三个指标+两种取向"可发展为"战略不确定性指数"，借鉴[[20260622-0068-qin-tan-geostrategy-ingest]]的二维坐标法
 2. **跨案例扩展**：英国案例的四种模式（对法/俄/德/美）可扩展至当代中国（对美/日/印/东盟）的比较
 3. **与"执假为真"对话**：[[20260624-0147-yang-complex-system-card5-false-as-true]]中杨思灵的"执假为真"三种来源（客观局限/主观故意/混合）可嵌入秦立志的三大放大机制——因果漏斗对应"客观局限"，镜像反应对应"主观故意"，回音壁效应对应"混合"
+
+## 相关卡片
+
+- [[20260624-0143-yang-complex-system-card1-core-thesis|国际政治复合系统论核心论题]] — 正文内联引用，原句见正文
+- [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 正文内联引用，原句见正文
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 正文内联引用，原句见正文

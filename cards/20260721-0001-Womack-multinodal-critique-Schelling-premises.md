@@ -31,5 +31,7 @@ Womack的核心贡献在于将Schelling的霸权前提条件暴露出来，而�
 
 ## 相关卡片
 
-- [[20260620-1501-装置创造界域而非只是占据空间|装置创造界域而非只是占据空间]]
-- [[20260721-0002-Womack-multinodal-era-characteristics|Womack多节点时代的特征]]
+- [[20260620-1501-装置创造界域而非只是占据空间|装置创造界域而非只是占据空间]] — 
+- [[20260721-0002-Womack-multinodal-era-characteristics|Womack多节点时代的特征]] — 
+- [[20260721-0003-Womack-command-credibility-vs-leadership|command credibility vs leadership]] — 命令信誉是Schelling强迫逻辑的信誉机制，与领导信誉的对比可对话
+- [[20260721-0004-Womack-Putin-coercive-trap|Womack Putin analysis]] — Putin案例是Schelling式强迫战略失败的典型经验呈现

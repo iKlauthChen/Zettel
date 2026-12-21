@@ -1,9 +1,15 @@
 ---
-tags: [sheldahl, 福柯, 德勒, 历史, 时间, 哲学, 路径, 不合时宜, 安全, 形式]
+tags: [sheldahl, 福柯, 德勒兹, 历史, 时间, 哲学, 路径, 不合时宜, 安全, 形式]
+links:
+  - {id: 20260622-0069, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0081, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0060, reason: "正文内联引用，原句见正文"}
+aliases: ["Sheldahl-Thomason"]
 id: 20260622-0070-sheldahl-thomason-deleuze-foucault-time
 status: permanent
 created: 2026-06-22T16:34:40+0800
 description: Sheldahl-Thomason——德勒兹与福柯：时间与不合时宜，新之生产的两种途径
+voice_passed: false
 ---
 **Strand Sheldahl-Thomason** 比较德勒兹和福柯的时间哲学。两人共享尼采的血统与对"新"的追求，但路径根本分歧。
 
@@ -34,3 +40,9 @@ description: Sheldahl-Thomason——德勒兹与福柯：时间与不合时宜�
 **跨簇链接**:
 - 福柯的不连续历史哲学为[[20260622-0081-zhu-ning-copenhagen-school-security]]中的"安全化"概念提供了隐性方法论基础：安全化理论将"安全"从客观状态重释为话语建构的、不连续的实践——与福柯"现在的历史"（诊断我们正在停止成为什么）同构。而德勒兹的时间总体化路径则与哥本哈根学派的"安全复合体"理论（地区性安全相互依存的系统分析）有结构上的亲和力。
 - 德勒兹"不合时宜"（让过去重新参与游戏）与[[20260622-0060-hu-bo-chen-grey-zone-strategy]]中灰色地带竞争的时间悖论相关：灰色地带之所以难以界定，正是因为它的时间性既不是传统的"战争时间"也不是"和平时间"，而是一种"不合时宜"的中间态——历史遗留争端（过去）在当前门槛以下冲突（现在）中持续"重新参与游戏"。
+
+## 相关卡片
+
+- [[20260622-0069-reid-war-machine-ingest|Reid(2003) Deleuze's War Machine]] — 正文内联引用，原句见正文
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 正文内联引用，原句见正文
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 正文内联引用，原句见正文

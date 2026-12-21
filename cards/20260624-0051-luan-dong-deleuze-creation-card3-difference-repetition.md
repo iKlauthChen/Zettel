@@ -1,9 +1,16 @@
 ---
-tags: [luan, 差异, 重复, 德勒, 强度, 同一性, repetition, 多样性, 同一, 三种]
+tags: [luan, 差异, 重复, 德勒兹, 强度, 同一性, repetition, 多样性, 同一, 三种]
+links:
+  - {id: 20260622-0071, reason: "时间三种综合的另一种解读"}
+  - {id: 20260623-0019, reason: "差异的逻辑"}
+  - {id: 20260622-0064, reason: "永恒回归与差异"}
+aliases: ["差异与重复——挑战两千年同一性的核心文本"]
 id: 20260624-0051-luan-dong-deleuze-creation-card3-difference-repetition
 status: permanent
 created: 2026-06-24T14:58:18+0800
 description: 差异与重复作为对西方两千年同一性哲学的挑战，时间三种综合与强度
+source: {type: article, ref: "栾栋 (2006). 德勒兹及其哲学创造. *世界哲学*, (4), 16-23."}
+voice_passed: false
 ---
 # 差异与重复——挑战两千年同一性的核心文本
 
@@ -75,3 +82,9 @@ description: 差异与重复作为对西方两千年同一性哲学的挑战，�
 **How to apply**: 用于说明德勒兹的"差异"不是德里达式的"延异"（以文本为中心），而是本体论的（以强度/生命/生成为中心）。两种差异理论的对读可揭示后结构主义内部的重要张力。
 
 **跨簇链接**: [[20260622-0071-smith-pure-form-time-three-syntheses]]（时间三种综合的另一种解读）、[[20260623-0019-shores-logic-deleuze-ingest]]（差异的逻辑）、[[20260622-0064-mollison-eternal-return-deleuze-nietzsche]]（永恒回归与差异）
+
+## 相关卡片
+
+- [[20260622-0071-smith-pure-form-time-three-syntheses|Daniel W. Smith]] — 时间三种综合的另一种解读
+- [[20260623-0019-shores-logic-deleuze-ingest|9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌]] — 差异的逻辑
+- [[20260622-0064-mollison-eternal-return-deleuze-nietzsche|Mollison]] — 永恒回归与差异

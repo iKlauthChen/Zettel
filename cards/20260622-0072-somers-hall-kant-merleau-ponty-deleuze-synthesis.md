@@ -1,9 +1,15 @@
 ---
-tags: [somers, 综合, 德勒, 非对称, 规定性, 强度, 模型, 庞蒂, 康德, 梅洛]
+tags: [somers, 综合, 德勒兹, 非对称, 规定性, 强度, 模型, 庞蒂, 康德, 梅洛]
+links:
+  - {id: 20260622-0068, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0071, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0078, reason: "正文内联引用，原句见正文"}
+aliases: ["Somers-Hall"]
 id: 20260622-0072-somers-hall-kant-merleau-ponty-deleuze-synthesis
 status: permanent
 created: 2026-06-22T16:35:00+0800
 description: Somers-Hall——康德、梅洛-庞蒂、德勒兹：对称综合 vs 非对称综合的经验构成
+voice_passed: false
 ---
 **Henry Somers-Hall** 论证康德经验构成理论中对综合的"判断模型"（对称综合）被梅洛-庞蒂和德勒兹以不同的非对称综合取代。
 
@@ -36,3 +42,9 @@ description: Somers-Hall——康德、梅洛-庞蒂、德勒兹：对称综合 
 **跨簇链接**:
 - 德勒兹的"胚胎模型"（非对称综合/强度→广延）与[[20260622-0078-yang-objective-world-transcending-subjectivism]]杨立华的"两一"结构构成控制论与本体论之间的张力：Somers-Hall 从现象学内部论证判断模型失败的必然性，而杨立华从中国哲学"气化流行"传统出发提供了一个无需断裂的、连续的阴阳式综合。两者都在寻找避开康德"离散瞬间综合"的替代路径，但各自继承了不同的形而上学承诺。
 - 该"非对称综合"机制与[[20260622-0066-nedoh-zevnik-lacan-deleuze-disjunctive-synthesis]]中 Collett 论"隐秘词"（esoteric word）的身体-语言析取综合共享结构：两者都处理不可通约层面之间的沟通机制——强度层与广延层（Somers-Hall）、身体深度与语言表面（Collett/Leclaire）。这是德勒兹思想中一个跨域运作的深层图式。
+
+## 相关卡片
+
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 正文内联引用，原句见正文
+- [[20260622-0071-smith-pure-form-time-three-syntheses|Daniel W. Smith]] — 正文内联引用，原句见正文
+- [[20260622-0078-yang-objective-world-transcending-subjectivism|杨立华 (2025)]] — 正文内联引用，原句见正文

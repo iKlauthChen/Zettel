@@ -1,9 +1,15 @@
 ---
 tags: [yang, 调适, 路径, 依赖, 禁忌, 霸权, 核武器, 复合, 战争, 出现]
+links:
+  - {id: 20260622-0056, reason: "预警时间与拒止威慑"}
+  - {id: 20260624-0145, reason: "回链：国际政治复合系统的五种路径依赖"}
+aliases: ["路径调适、核禁忌与复合系统变迁"]
 id: 20260624-0146-yang-complex-system-card4-path-adjustment-nuclear-taboo
 status: permanent
 created: 2026-06-24T15:45:39+0800
 description: 杨思灵路径调适与核禁忌——路径依赖的自我约束机制与大国博弈中的调整空间
+voice_passed: false
+source: {type: article, ref: "杨思灵《国际政治复合系统论：一种分析方法》，《南亚东南亚研究》2023年第3期，第16—17页。", page: "第16—17页"}
 ---
 # 路径调适、核禁忌与复合系统变迁
 
@@ -53,3 +59,8 @@ description: 杨思灵路径调适与核禁忌——路径依赖的自我约束�
 **Why:** 此卡提供了理解大国博弈中"极端"与"克制"交替出现的机制——不是意识形态波动，而是核禁忌下路径依赖的被迫调适。
 
 **How to apply:** 分析任何核大国间的战略对抗时，同时关注路径依赖的惯性力和核禁忌的约束力——两者的张力决定调适空间的边界。与[[20260622-0056-dibb-brabin-deterrence-denial-warning]]（预警时间与拒止威慑）交叉——预警时间坍缩会压缩调适空间。
+
+## 相关卡片
+
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 预警时间与拒止威慑
+- [[20260624-0145-yang-complex-system-card3-five-path-dependencies|国际政治复合系统的五种路径依赖]] — 回链：国际政治复合系统的五种路径依赖

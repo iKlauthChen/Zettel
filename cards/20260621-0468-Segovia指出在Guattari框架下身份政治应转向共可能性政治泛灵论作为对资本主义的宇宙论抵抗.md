@@ -4,10 +4,13 @@ status: permanent
 created: 2026-06-21T15:08:00+0800
 source: {type: book, ref: "Segovia (2024). Guattari Beyond Deleuze, Ch.5 §5.2: Identity Politics, Accelerationism, and Animism's Retro-futurist Allure"}
 tags: [guattari, identity-politics, accelerationism, animism, schizoanalysis, capitalism, politics]
+aliases: ["Guattari 的哲学在当前政治光谱中提供了一条超越身份政治和加速主义的第三条道"]
 links:
   - {id: 20260621-0010, reason: "Ch.5 §5.1 对思辨实在论和新唯物论的批判是本节的理论前置"}
   - {id: 20260621-0012, reason: "能动精神病学（enactive psychiatry）与本节能动政治学同属一个更大的'应用谱系'"}
   - {id: 20260621-0467, reason: "酒神结构主义的政治版本：结构-机器双重视角下的政治选择"}
+  - {id: 20260621-0466, reason: "House/Cosmos 雅努斯模型如何应用于当代政治选择"}
+  - {id: 20260621-0011, reason: "开放性作为间隔的积极逃逸路径"}
 voice_passed: true
 ---
 
@@ -34,5 +37,7 @@ Segovia 在本书最后一章的第二节中，将 Guattari 的哲学应用于�
 ## 相关卡片
 
 - [[20260621-0010-Guattari的哲学同时超越了思辨实在|link]] — Guattari 超越思辨实在论和新唯物论的中间路径
+- [[20260621-0012-Guattari的精神分裂分析应被重新理|Guattari 的精神分裂分析应被重新理解为能动精神病学（enactive p]] — 能动精神病学（enactive psychiatry）与本节能动政治学同属一个更大的'应用谱系'
+- [[20260621-0467-Guattari在结构主义和现象学之间走了一条中间道路即机器-结构主义|Guattari 在结构主义和现象学之间走了一条"酒神结构主义"的中间道路]] — 酒神结构主义的政治版本：结构-机器双重视角下的政治选择
 - [[20260621-0466-Guattari通过鸟鸣和求偶仪式分析论证领域的诞生是宇宙和居所的雅努斯两面|link]] — House/Cosmos 雅努斯模型如何应用于当代政治选择
 - [[20260621-0011-Guattari将开放性思考为间隔間ma|link]] — 开放性作为间隔的积极逃逸路径

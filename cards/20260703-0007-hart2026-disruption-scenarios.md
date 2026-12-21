@@ -46,3 +46,4 @@ CSIS 的场景清单虽然全面，但在排序和分析深度上存在偏重。
 - [[20260624-0041-liu-micro-events-card3-counterfactual-method|反事实方法]] — 五种场景中的每种都适合进行反事实推演——"如果X发生，贸易流会如何变化？"
 - [[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept|延伸/立即威慑理论概念]] — 台海冲突场景中威慑的可信度是阻止危机升级的关键变量
 - [[20260624-0017-chao-cho-signaling-sea-card4-limited-conflict|有限冲突理论]] — 灰色地带到热战的升级路径与本卡的场景分类互补
+- [[20260624-0036-liu-ge-extended-immediate-deterrence-card4-outcomes|效果评估与后续行动]] — 延伸威慑结果——封锁作为战争形态的四种可能性

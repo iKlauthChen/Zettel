@@ -1,9 +1,15 @@
 ---
 tags: [bana, 航母, 成本, 亿美元, 计划, 俄罗斯, 特级, 美国, 印度, 法国]
+links:
+  - {id: 20260624-0027, reason: "力量投射的成本维度"}
+  - {id: 20260622-0056, reason: "A2/AD对航母存活率的挑战"}
+aliases: ["航母的技术挑战与成本困境"]
 id: 20260624-0010-bana-sea-power-card4-technical-operational
 status: permanent
 created: 2026-06-24T15:28:34+0800
 description: 航母的技术与运营挑战——造价/维护/存活率与大国博弈的成本收益分析
+source: {type: article, ref: "Bana, S. (2015). Sea Power: The Rise of the Aircraft Carrier in the Asia-Pacific. *World Affairs*, 178(3), 43-50."}
+voice_passed: false
 ---
 # 航母的技术挑战与成本困境——即使是传统海上强国也在退缩
 
@@ -58,3 +64,8 @@ description: 航母的技术与运营挑战——造价/维护/存活率与大�
 **How to apply**: 在分析未来亚太海军力量平衡时，不仅要看"有多少艘航母"，还要看每艘的实际战备率（戴高乐号65%可用率）、实际成本承受力和工业基础。中国的三航母目标遇到的技术和成本障碍可能比公开计划更大。这为"中国威胁论"和"美国衰落论"都提供了修正。
 
 **跨簇链接**: [[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms]]（力量投射的成本维度）、[[20260622-0056-dibb-brabin-deterrence-denial-warning]]（A2/AD对航母存活率的挑战）
+
+## 相关卡片
+
+- [[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms|距离的暴政（Tyranny of Distance）]] — 力量投射的成本维度
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — A2/AD对航母存活率的挑战

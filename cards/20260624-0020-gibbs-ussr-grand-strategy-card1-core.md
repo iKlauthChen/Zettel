@@ -1,9 +1,16 @@
 ---
-tags: [gibbs, 苏联, 阿富汗, 战略, 入侵, 美国, 阿明, 扩张, 学派, 凯南]
+tags: [Gibbs, 苏联, 阿富汗, 战略, 入侵, 美国, 阿明, 扩张, 学派, 凯南]
+links:
+  - {id: 20260624-0021, reason: "回链：桥接卡：苏联大战略争论的谱系定位"}
+  - {id: 20260624-0022, reason: "同题对照：论地缘战略的主体间性——核心论题"}
+  - {id: 20260701-0005, reason: "同题对照：大战略与紧急战略——Popescu (2018)"}
+aliases: ["苏联有大战略吗？——重新解释阿富汗入侵"]
 id: 20260624-0020-gibbs-ussr-grand-strategy-card1-core
 status: permanent
 created: 2026-06-24T16:34:44+0800
 description: Gibbs1987苏联有大战略吗——以阿富汗入侵为案例，质疑大战略学派
+voice_passed: false
+source: {type: article, ref: "David Gibbs, 'Does the USSR Have a 'Grand Strategy'? Reinterpreting the Invasion of Afghanistan,' *Journal of Peace Research* 24:4 (Dec. 1987), pp. 365–379.", page: "pp. 365–379"}
 ---
 # 苏联有大战略吗？——重新解释阿富汗入侵
 
@@ -57,3 +64,9 @@ Gibbs用美国官方文件（包括伊朗革命中缴获的美国大使馆电报
 **Why:** 本文提供了冷战时期一场关键地缘事件（苏联入侵阿富汗）的**反大战略解读**——挑战了当时美国主流叙事（苏联有计划地扩张）。这不仅是一个历史案例，更是方法论上的示范：**用详细的来源（美国使馆电报）来检验宏大理论的预测**。Gibbs的结论——苏联入侵出于有限防御目标而非大战略——为后来学者对苏联防御性现实主义的解释提供了一个重要案例。
 
 **How to apply:** 在分析任何大国的"大战略"时，需要区分**修辞性大战略**（官方话语中宣称的）和**可观察到的行为模式**（实际决策的时间线证据）。Gibbs的方法——用细颗粒度的决策历史来检验宏大叙事——在当代同样适用（如分析中国的大战略、"一带一路"的战略意图等）。
+
+## 相关卡片
+
+- [[20260624-0021-gibbs-ussr-grand-strategy-card2-bridge|桥接卡：苏联大战略争论的谱系定位]] — 回链：桥接卡：苏联大战略争论的谱系定位
+- [[20260624-0022-hu-liu-geopolitical-intersubjectivity-card1-core-thesis|论地缘战略的主体间性——核心论题]] — 同题对照：论地缘战略的主体间性——核心论题
+- [[20260701-0005-popescu-grand-strategy-vs-emergent-strategy|大战略与紧急战略——Popescu (2018)]] — 同题对照：大战略与紧急战略——Popescu (2018)

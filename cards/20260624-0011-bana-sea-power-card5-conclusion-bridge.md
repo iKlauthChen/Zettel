@@ -3,8 +3,13 @@ id: 20260624-0011-bana-sea-power-card5-conclusion-bridge
 status: permanent
 created: 2026-06-24T15:29:01+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 航母, Bana, 威慑, 2015, card6, bridge, 信号, conclusion, 出云]
+tags: [航母, bana, 威慑, card6, bridge, 信号, conclusion, 出云]
+links:
+  - {id: 20260624-0019, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0038, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0006, reason: "正文内联引用，原句见正文"}
 aliases: ["bana-sea-power-card5-conclusion-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：亚太航母竞赛2015年截面与现有卡组的对接

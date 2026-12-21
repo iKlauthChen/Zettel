@@ -1,9 +1,16 @@
 ---
 tags: [liu, 流形, 维流形, 黎曼, 量块, 度量, 邻域, 维度, 几何, 拓扑]
+links:
+  - {id: 20260623-0018, reason: "空间化进路与多重性"}
+  - {id: 20260624-0048, reason: "空间观念的变革历史"}
+  - {id: 20260622-0063, reason: "多重性概念的另一条线索"}
+aliases: ["黎曼的 n 维流形：从哲学启发的描述性定义到空间统一"]
 id: 20260624-0044-liu-qu-manifold-evolution-card2-riemann
 status: permanent
 created: 2026-06-24T14:54:20+0800
 description: 黎曼1854演讲：n维流形描述性定义、连续/离散二分、量块与局部欧氏性萌芽
+source: {type: article, ref: "刘宇辉 & 曲安京 (2015). 流形概念的历史演变. *自然辩证法研究*, 31(5), 78-82."}
+voice_passed: false
 ---
 # 黎曼的 n 维流形：从哲学启发的描述性定义到空间统一
 
@@ -65,3 +72,9 @@ description: 黎曼1854演讲：n维流形描述性定义、连续/离散二分�
 **How to apply**: 链接到德勒兹"virtual manifold"或Saldanha空间化中的流量/地图进路——黎曼把空间看作可以附着不同度量的拓扑基础，类似德勒兹"虚拟"作为多重性的基底。可用来说明"空间不是先验容器，而是由邻域关系构成的延展量"的思想史转折。
 
 **跨簇链接**: [[20260623-0018-saldanha-space-after-deleuze-ingest]]（空间化进路与多重性）、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]（空间观念的变革历史）、[[20260622-0063-luzecky-smith-deleuze-time-intro]]（多重性概念的另一条线索）
+
+## 相关卡片
+
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 空间化进路与多重性
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 空间观念的变革历史
+- [[20260622-0063-luzecky-smith-deleuze-time-intro|Luzecky & Smith 编 Deleuze and Time 导论]] — 多重性概念的另一条线索

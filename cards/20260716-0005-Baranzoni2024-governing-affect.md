@@ -6,6 +6,9 @@ source: {type: article, ref: "Baranzoni, Sara. 'After Politics: Governing throug
 tags: [情感, 治理, 算法治理性, 平台化, 采掘主义, 症候学]
 links:
   - {id: 20260716-0034, reason: "崇高美学与全球安全——情感治理的崇高维度"}
+  - {id: 20260715-0007, reason: "灾变未来作为神经武器 = 信息战中本体论安全的工业化"}
+  - {id: 20260715-0020, reason: "情感采掘 ↔ 韧性的主体生产：都是通过调制情感治理"}
+  - {id: 20260713-0009, reason: "情感采掘中的幻象性维度：安全幻想的内置失败机制"}
 voice_passed: true
 aliases: ["Baranzoni 2024 governing through affect", "情感治理——灾变未来作为神经武器"]
 ---
@@ -24,7 +27,7 @@ Baranzoni 对"情感采掘"的分析为批判安全研究提供了一个直接�
 
 ## 相关卡片
 
+- [[20260716-0034-Austin-Leander2022-sublime-aesthetics|崇高美学与全球安全]] — 情感治理的崇高维度
 - [[20260715-0007-Bolton2021-targeting-ontological-security|Bolton的信息战]] — 灾变未来作为神经武器 = 信息战中本体论安全的工业化
 - [[20260715-0020-DunnCavelty2015-resilience|Dunn Cavelty的韧性]] — 情感采掘 ↔ 韧性的主体生产：都是通过调制情感治理
 - [[20260713-0009-Maher2023-free-market-fantasy|Maher的自由市场幻象]] — 情感采掘中的幻象性维度：安全幻想的内置失败机制
-- [[20260716-0034-Austin-Leander2022-sublime-aesthetics|崇高美学与全球安全]] — 情感治理的崇高维度

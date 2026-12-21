@@ -1,9 +1,15 @@
 ---
 tags: [tan, CAS, 个体, 适应性, 环境, 复杂性, 复杂, 演化, 交互, Holland]
+links:
+  - {id: 20260624-0104, reason: "复杂性的定义框架与CAS的关系"}
+  - {id: 20260624-0107, reason: "SFI/复杂性科学整体格局中的CAS定位"}
+aliases: ["复杂适应系统（CAS）理论"]
 id: 20260624-0109-tan-cas-theory-card1-basics
 status: permanent
 created: 2026-06-24T15:38:38+0800
 description: 复杂适应系统(CAS)理论核心——适应性主体/涌现/ECHO模型/SWARM仿真平台
+source: {type: article, ref: "谭跃进, 邓宏钟 (2001). 复杂适应系统理论及其应用研究. *系统工程*, 19(5), 1-6."}
+voice_passed: false
 ---
 # 复杂适应系统（CAS）理论——核心框架
 
@@ -48,3 +54,8 @@ Holland在遗传算法基础上建立了**"回声"（ECHO）模型**——用以
 **How to apply**: CAS理论可以直接应用于国际体系分析——国家作为"适应性主体"，在无中央政府的国际环境中根据局部信息学习、调整行为，通过交互涌现出国际体系层面的秩序（如均势、制度）。SWARM仿真平台可应用于冲突升级模拟、军备竞赛动力学建模等。
 
 **跨簇链接**: [[20260624-0104-song-complexity-science-card1-definitions]]（复杂性的定义框架与CAS的关系）、[[20260624-0107-song-complexity-science-card4-research-landscape]]（SFI/复杂性科学整体格局中的CAS定位）
+
+## 相关卡片
+
+- [[20260624-0104-song-complexity-science-card1-definitions|复杂性的概念辨析——从日常用语到科学定义]] — 复杂性的定义框架与CAS的关系
+- [[20260624-0107-song-complexity-science-card4-research-landscape|复杂性科学研究图景——国际前沿与国内发展]] — SFI/复杂性科学整体格局中的CAS定位

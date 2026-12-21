@@ -1,9 +1,15 @@
 ---
-tags: [wang, 情感, 心理学, 自然主义, -----------, 困境, 地缘, 第三人称, 认知, 方法]
+tags: [wang, 情感, 心理学, 自然主义, 困境, 地缘, 第三人称, 认知, 方法]
+links:
+  - {id: 20260622-0079, reason: "人格的心理机制与决策"}
+  - {id: 20260622-0058, reason: "情感作为隐喻基础"}
+aliases: ["政治心理学的情感研究"]
 id: 20260624-0133-wang-zhu-emotional-geopolitics-card2-psychology
 status: permanent
 created: 2026-06-24T15:04:23+0800
 description: 政治心理学的情感研究——前意识加工、自然主义困境及其与情感地缘政治的互补
+source: {type: article, ref: "王敏, 朱竑 (2023). 情感地缘政治与心理学交叉研究的地理学逻辑. *地理科学*, 43(8), 1423-1432."}
+voice_passed: false
 ---
 # 政治心理学的情感研究——前意识过程与自然主义困境
 
@@ -53,3 +59,8 @@ description: 政治心理学的情感研究——前意识加工、自然主义�
 **How to apply**: 用于安全研究中威胁感知与情感机制的分析——不能仅凭生理数据（瞳孔/皮肤电等）推断国家安全决策，需结合社会文化语境。对"自然主义"的批判也可链接到更广泛的神经科学批判（如Pykett的"脑文化"批判）。
 
 **跨簇链接**: [[20260622-0079-yin-liu-national-security-personality-foundations]]（人格的心理机制与决策）、[[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security]]（情感作为隐喻基础）
+
+## 相关卡片
+
+- [[20260622-0079-yin-liu-national-security-personality-foundations|尹继武 & 刘颖哲 (2025)]] — 人格的心理机制与决策
+- [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security|方菁 & 郭继荣 (2021)]] — 情感作为隐喻基础

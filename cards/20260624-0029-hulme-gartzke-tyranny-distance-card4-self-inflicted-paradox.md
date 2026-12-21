@@ -1,9 +1,19 @@
 ---
 tags: [hulme, 美国, 距离, 远方, 霸权, 意识形态, 战略, 衰减, 大国, 决策者]
+links:
+  - {id: 20260624-0037, reason: "台海危机中的距离变量"}
+  - {id: 20260622-0056, reason: "预警时间与拒止效率"}
+  - {id: 20260622-0068, reason: "地缘位势中的结构性非对称"}
+  - {id: 20260721-0008, reason: "自残悖论的实证侧"}
+  - {id: 20260624-0026, reason: "同题对照：美国军事绩效的衰减——数据证实'不再能赢战争'的直觉"}
+  - {id: 20260624-0028, reason: "同题对照：实证验证——距离是预测美国军事结果的最佳变量"}
+aliases: ["自我制造的困境——为什么美国明知距离有害仍持续远距离作战？"]
 id: 20260624-0029-hulme-gartzke-tyranny-distance-card4-self-inflicted-paradox
 status: permanent
 created: 2026-06-24T15:10:56+0800
 description: 自我制造的困境——明知距离有害为何仍持续远距离作战？理性主义解释的悖论与例外主义心态
+source: {type: article, ref: "Hulme, M. P., & Gartzke, E. (2021). The Tyranny of Distance: Assessing and Explaining the Apparent Decline in U.S. Military Performance. *International Studies Quarterly*, 65(2), 542-550."}
+voice_passed: false
 ---
 # 自我制造的困境——为什么美国明知距离有害仍持续远距离作战？
 
@@ -61,4 +71,9 @@ description: 自我制造的困境——明知距离有害为何仍持续远距�
 
 ## 相关卡片
 
+- [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan|历史案例验证与台海危机应用]] — 台海危机中的距离变量
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 预警时间与拒止效率
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 地缘位势中的结构性非对称
 - [[20260721-0008-Biddle-capability-IR-theory-critique|Biddle：物质优势批判]] — 自残悖论的实证侧
+- [[20260624-0026-hulme-gartzke-tyranny-distance-card1-decline-evidence|美国军事绩效的衰减——数据证实"不再能赢战争"的直觉]] — 同题对照：美国军事绩效的衰减——数据证实'不再能赢战争'的直觉
+- [[20260624-0028-hulme-gartzke-tyranny-distance-card3-empirical-validation|实证验证——距离是预测美国军事结果的最佳变量]] — 同题对照：实证验证——距离是预测美国军事结果的最佳变量

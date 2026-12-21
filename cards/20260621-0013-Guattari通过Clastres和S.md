@@ -4,9 +4,13 @@ status: permanent
 created: 2026-06-21T13:00:00+0800
 source: {type: book, ref: "Segovia, Guattari Beyond Deleuze, Ch.2"}
 tags: [guattari, territory, clastres, sebag, structuralism, ethnography]
+aliases: ["Guattari 通过 Clastres 和 Sebag 的民族志重新定义了领域"]
 links:
   - {id: 20260621-0005, reason: "领域(T)是四函项模型的终点——U的凝结所形成的habitable空间"}
   - {id: 20260621-0001, reason: "从解域化到existential Territories的转变是认知断裂在空间概念上的体现"}
+  - {id: 20260621-0007, reason: "从解域化到确定性的分期转型——从解域化到existential Territories的转变"}
+  - {id: 20260621-0012, reason: "精神分裂分析作为能动精神病学——协助主体建构habitable existential Territories"}
+  - {id: 20260621-0004, reason: "存在是一致性的调制——领域作为consistency在空间维度的凝结"}
 voice_passed: true
 ---
 
@@ -25,6 +29,7 @@ Segovia 第 2 章是对 Guattari 哲学中一个被忽略的维度的重要重�
 ## 相关卡片
 
 - [[20260621-0005-Guattari的四函项元模型FΦUT为|link]] — 四函项元模型——领域(T)是四函项模型的终点
+- [[20260621-0001-Guattari的思想在1980年前后发|Guattari 的思想在 1980 年前后发生了"认知断裂"]] — 从解域化到existential Territories的转变是认知断裂在空间概念上的体现
 - [[20260621-0007-Guattari的思想经历了从解域化主导|link]] — 从解域化到确定性的分期转型——从解域化到existential Territories的转变
 - [[20260621-0012-Guattari的精神分裂分析应被重新理|link]] — 精神分裂分析作为能动精神病学——协助主体建构habitable existential Territories
 - [[20260621-0004-Guattari定义存在为一致性的调制|link]] — 存在是一致性的调制——领域作为consistency在空间维度的凝结

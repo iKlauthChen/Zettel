@@ -7,6 +7,7 @@ tags: [杰维斯, 系统效应, 正反馈, 负反馈, 互动, 多米诺, 均势]
 links:
   - {id: 20260701-0001, reason: "同一本书第五章的结构边界——与核心机制互补"}
   - {id: 20260701-0020, reason: "唐世平与曾亚勇对系统效应理论的应用与扩展"}
+  - {id: 20261110-0003, reason: "后续卡：唐世平 2025 的四组效应对偶与本卡的反馈与互动类型同源，可对照其累积与阈值说法"}
 voice_passed: true
 aliases: ["杰维斯系统效应的核心机制", "反馈与互动类型"]
 ---
@@ -59,3 +60,4 @@ aliases: ["杰维斯系统效应的核心机制", "反馈与互动类型"]
 
 - [[20260701-0001-jervis-system-effects-structure-boundary|20260701-0001-jervis-system-effects-structure-boundary]] — 同一本书第五章的结构边界——与核心机制互补
 - [[20260701-0020-system-effects-application-framework|20260701-0020-system-effects-application-framework]] — 唐世平与曾亚勇对系统效应理论的应用与扩展
+- [[20261110-0003-social-power-cumulative-effects-harmful-niches|唐世平 2025：社会权力与有害生态位的持存]] — 后续卡：唐世平 2025 的四组效应对偶与本卡的反馈与互动类型同源，可对照其累积与阈值说法

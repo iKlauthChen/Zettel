@@ -3,8 +3,13 @@ id: 20260624-0153-ye-tang-case-selection-card4-bridge
 status: permanent
 created: 2026-06-24T16:13:19+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 案例, 唐世平, 方法论, 切卡, 负面, 机制, 叶成城, 卡组, MBCSM]
+tags: [案例, 唐世平, 方法论, 切卡, 负面, 机制, 叶成城, 卡组, MBCSM]
+links:
+  - {id: 20260624-0167, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0041, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0094, reason: "正文内联引用，原句见正文"}
 aliases: ["ye-tang-case-selection-card4-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：案例选择方法论的谱系定位
@@ -63,3 +68,9 @@ aliases: ["ye-tang-case-selection-card4-bridge"]
 > 对于"发现或检验机制"的目标来说，"选择性偏差"不仅是不能避免的，而且是必要的。（p.23）
 
 这句话可以改写为对切卡的方法论启示：**不是为了"覆盖所有相关文献"而随机切卡，而是为了"揭示不同机制"而有偏差地、有选择地切卡。**你的Zotero库本身就是一个经过有意"选择性偏差"的案例库，每次切卡都是对特定机制的深入挖掘而非对文献库的随机抽样。
+
+## 相关卡片
+
+- [[20260624-0167-zuo-tang-strategic-behavior-card2-methodology-critique|战略行为研究的六大方方法论问题]] — 正文内联引用，原句见正文
+- [[20260624-0041-liu-micro-events-card3-counterfactual-method|反事实假设的方法论——揭示随机性微观事件在IR中的因果意义]] — 正文内联引用，原句见正文
+- [[20260624-0094-qin-strategic-uncertainty-card4-uncertainty-paradox|战略不确定性悖论]] — 正文内联引用，原句见正文

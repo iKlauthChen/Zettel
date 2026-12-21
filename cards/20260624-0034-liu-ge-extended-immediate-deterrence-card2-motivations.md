@@ -1,9 +1,16 @@
 ---
 tags: [liu, 威慑, 防御, 盟友, 威望, 保护国, 动力, 延伸, 弱国, 即时]
+aliases: ["延伸—即时威慑的三大动力因素"]
+links:
+  - {id: 20261029-0006, reason: "后续卡：第一岛链的威慑动机落成具体节点与承载上限"}
+  - {id: 20260622-0060, reason: "灰色地带竞争中对威慑底线的试探——三大动力因素的经验背景"}
+  - {id: 20260622-0056, reason: "拒止威慑的军事态势与预警时间——三要素中的能力侧"}
 id: 20260624-0034-liu-ge-extended-immediate-deterrence-card2-motivations
 status: permanent
 created: 2026-06-24T15:05:53+0800
+source: {type: article, ref: "刘霖炜, 葛汉文. 延伸—即时威慑理论：历史案例与当下意义[J]. 世界经济与政治论坛, 2024(1): 43-64.", page: "43-64"}
 description: 发起延伸—即时威慑的三大动力——国家威望、政治经济联系、一般威慑期的军事态势
+voice_passed: false
 ---
 # 发起动力——为何国家愿意为盟友"下场"？
 
@@ -55,3 +62,9 @@ description: 发起延伸—即时威慑的三大动力——国家威望、政�
 **How to apply**: 用于评估美国在台海冲突中"保护台湾"的承诺可信度——(1)威望层面：放弃台湾对美国亚太领导地位的冲击有多大；(2)政治经济联系：台湾在全球半导体供应链中的核心地位；(3)军事态势：第一岛链美军部署与解放军的即时力量对比。
 
 **跨簇链接**: [[20260622-0074-tang-reputation-cult-international-conflict]]（声誉三要素与威慑承诺）、[[20260622-0060-hu-bo-chen-grey-zone-strategy]]（灰色地带竞争中对威慑底线的试探）、[[20260622-0056-dibb-brabin-deterrence-denial-warning]]（拒止威慑的军事态势与预警时间）
+
+## 相关卡片
+
+- [[20261029-0006-persistent-presence-batanes-edca-dual-use-ceiling|常态在场与巴丹]] — 后续卡：第一岛链的威慑动机落成具体节点与承载上限
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 灰色地带竞争中对威慑底线的试探——三大动力因素的经验背景
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 拒止威慑的军事态势与预警时间——三要素中的能力侧

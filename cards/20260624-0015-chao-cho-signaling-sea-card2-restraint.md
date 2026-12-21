@@ -1,9 +1,14 @@
 ---
 tags: [chao, 信号, 传递, 强制, 克制, 部署, 地面部队, 威胁, 目标, 危机]
+links:
+  - {id: 20260624-0035, reason: "信号传递与'坚定而灵活'策略"}
+aliases: ["海上信号传递的克制信号"]
 id: 20260624-0015-chao-cho-signaling-sea-card2-restraint
 status: permanent
 created: 2026-06-24T15:25:05+0800
 description: 海洋信号传递的优势——既有威慑又有克制保障的独特能力，强制保证比陆上更易实现
+source: {type: article, ref: "Chao, B. C., & Cho, H.-B. (2023). Security in the Asia-Pacific and signaling at sea. *International Relations of the Asia-Pacific*, 23(3), 511-539."}
+voice_passed: false
 ---
 # 海上信号传递的克制信号——既有实力展示又有克制保障
 
@@ -47,3 +52,7 @@ Gartzke & Lindsay (2020) 认为海上军事资产的**流动性**增加了误解
 **How to apply**: 用于分析美国在台海危机中的信号传递策略选择——派遣航母战斗群vs在日韩部署地面部队有不同的信号含义。派遣航母意味着"我要认真干预但不想打全面战争"；部署地面部队意味着"我准备长期作战"。
 
 **跨簇链接**: [[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation]]（信号传递与"坚定而灵活"策略）
+
+## 相关卡片
+
+- [[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation|实施过程——密集信号]] — 信号传递与'坚定而灵活'策略

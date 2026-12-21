@@ -1,9 +1,15 @@
 ---
 tags: [tan, Agent, 均衡, 仿真, 贸易, 价格, 资源, MRS, 整体, 局部]
+links:
+  - {id: 20260624-0106, reason: "复杂性科学的原理——宏观微观统一、确定性与随机性统一"}
+  - {id: 20260622-0077, reason: "与量子政治学共享对牛顿主义均衡观的批判"}
+aliases: ["多智能体仿真——均衡价格如何从局部交互中涌现"]
 id: 20260624-0111-tan-cas-theory-card3-emergence-simulation
 status: permanent
 created: 2026-06-24T15:38:58+0800
 description: 基于多智能体的整体建模仿真——均衡价格涌现的CAS实验验证
+source: {type: article, ref: "谭跃进, 邓宏钟 (2001). 复杂适应系统理论及其应用研究. *系统工程*, 19(5), 1-6."}
+voice_passed: false
 ---
 # 多智能体仿真——均衡价格如何从局部交互中涌现
 
@@ -86,3 +92,8 @@ description: 基于多智能体的整体建模仿真——均衡价格涌现的C
 SWARM等仿真平台可作为战略推演的工具。
 
 **跨簇链接**: [[20260624-0106-song-complexity-science-card3-complexity-science]]（复杂性科学的原理——宏观微观统一、确定性与随机性统一）、[[20260622-0077-wu-quantum-turn-political-science]]（与量子政治学共享对牛顿主义均衡观的批判）
+
+## 相关卡片
+
+- [[20260624-0106-song-complexity-science-card3-complexity-science|复杂性科学——定义、研究对象与基本原理]] — 复杂性科学的原理——宏观微观统一、确定性与随机性统一
+- [[20260622-0077-wu-quantum-turn-political-science|吴冠军 (2024)]] — 与量子政治学共享对牛顿主义均衡观的批判

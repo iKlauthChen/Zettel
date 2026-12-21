@@ -8,6 +8,7 @@ links:
   - {id: 20260714-0008, reason: "UCD论坛——本文是Rosenberg'IR作为独立学科'的后续延续"}
   - {id: 20260716-0042, reason: "Michel一个世界不够——IR多元世界方法论"}
   - {id: 20261103-0003, reason: "后续卡：安全产品的政治机制——覆盖要求他者配合，未同意的他者即构成剩余，正是本卡所说“跨社会互动的非对称剩余效应”"}
+  - {id: 20261209-0002, reason: "后续卡：Acharya 与 Buzan 把 UCD 从发展史移用到学科史，理论扩散同样不平衡且综合"}
 voice_passed: true
 aliases: ["Rosenberg 2016 IR prison of political science", "IR在政治学的监狱中"]
 ---
@@ -31,3 +32,4 @@ Rosenberg 的这个论证深刻——它将 IR 的"劣等问题"（为什么 IR 
 - [[20260714-0008-Rosenberg2022-UCD-forum|UCD论坛辩论]] — 六年后同一主题的延续，论坛吸收了本文基础
 - [[20260716-0042-Michel2013-one-world-not-enough|Michel：一个世界不够]] — IR多元世界方法论
 - [[20261103-0003-security-as-product-coverage-generates-surplus|安全是产品，覆盖越大剩余越多]] — 后续卡：安全产品的政治机制——覆盖要求他者配合，未同意的他者即构成剩余，正是本卡所说「跨社会互动的非对称剩余效应」
+- [[20261209-0002-acharya-buzan-global-ir-theory-diffusion|把 UCD 移用到学科]] — 后续卡：Acharya 与 Buzan 把 UCD 从发展史移用到学科史，理论扩散同样不平衡且综合

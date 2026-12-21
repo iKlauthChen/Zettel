@@ -1,9 +1,16 @@
 ---
 tags: [wu, 政治学, 量子, 主义, 纠缠, 个体, 因果, 定域, 牛顿, 预设]
+links:
+  - {id: 20260622-0076, reason: "王存刚-孟凯强 时空之维"}
+  - {id: 20260622-0075, reason: "Trnka 政治时间"}
+  - {id: 20260622-0068, reason: "秦立志-谭皓宇 地缘位势"}
+aliases: ["吴冠军 (2024)"]
 id: 20260622-0077-wu-quantum-turn-political-science
 status: permanent
 created: 2026-06-22T17:25:00+0800
 description: 吴冠军 2024 政治学的量子转向及其当代重构 切卡
+source: {type: article, ref: "《政治学研究》2024 年第 5 期，pp. 109-122"}
+voice_passed: false
 ---
 # 吴冠军 (2024) ——政治学的量子转向及其当代重构
 
@@ -134,3 +141,9 @@ description: 吴冠军 2024 政治学的量子转向及其当代重构 切卡
 
 **→ [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security]]（方菁-郭继荣 隐喻图景）**：
 吴冠军指出"事实具有语境性"——观察者与观察对象发生内行动，这为隐喻理论提供了本体论支撑：同一外部事实（如恐怖袭击）在不同隐喻框架（犯罪/战争/疾病/自然）下呈现不同的"事实"——这不是认知偏差，而是量子本体论意义上"测量即参与"的政治本体论行动。
+
+## 相关卡片
+
+- [[20260622-0076-wang-meng-time-space-world-politics-methodology|王存刚 & 孟凯强 (2025)]] — 王存刚-孟凯强 时空之维
+- [[20260622-0075-trnka-deleuze-negri-political-time|Trnka：德勒兹与奈格里的政治时间]] — Trnka 政治时间
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 秦立志-谭皓宇 地缘位势

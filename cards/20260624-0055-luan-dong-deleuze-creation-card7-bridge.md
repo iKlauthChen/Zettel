@@ -3,8 +3,15 @@ id: 20260624-0055-luan-dong-deleuze-creation-card7-bridge
 status: permanent
 created: 2026-06-24T14:59:03+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 德勒, 栾栋, deleuze, 20260622, ingest, 战争, 20260623, 哲学, 华语]
+tags: [德勒兹, 栾栋, deleuze, ingest, 战争, 哲学, 华语]
+links:
+  - {id: 20260623-0019, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0071, reason: "正文内联引用，原句见正文"}
+  - {id: 20260623-0018, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0053, reason: "回链：分裂分析——对精神分析学的颠覆与欲望的政治经济学"}
+  - {id: 20260621-0504, reason: "同题对照：恐怖作为虚空的病理化——Zevnik的肯定性虚空与DG的战争机器在暴力边缘汇合提出了政治创造性的门槛问题"}
 aliases: ["luan-dong-deleuze-creation-card7-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：栾栋文章在华语德勒兹研究谱系中的独特定位
@@ -58,3 +65,11 @@ aliases: ["luan-dong-deleuze-creation-card7-bridge"]
 **How to apply**: 在德勒兹研究综述或导论中使用此文，可提供"冷启动"——从德勒兹的会晤印象、译名选择、属相幽默这些具体入口进入，再过渡到概念体系。对战争机械误读的警示也可用于"概念旅行"的方法论反思。
 
 **跨簇链接**: [[20260623-0018-saldanha-space-after-deleuze-ingest]]、[[20260623-0019-shores-logic-deleuze-ingest]]、[[20260622-0069-reid-war-machine-ingest]]、[[20260622-0073-stivale-deleuze-seminar-time-out-of-joint]]、[[20260622-0057-elsby-kafka-becoming-animal-non-metaphorical]]
+
+## 相关卡片
+
+- [[20260623-0019-shores-logic-deleuze-ingest|9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌]] — 正文内联引用，原句见正文
+- [[20260622-0071-smith-pure-form-time-three-syntheses|Daniel W. Smith]] — 正文内联引用，原句见正文
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 正文内联引用，原句见正文
+- [[20260624-0053-luan-dong-deleuze-creation-card5-schizoanalysis|分裂分析——对精神分析学的颠覆与欲望的政治经济学]] — 回链：分裂分析——对精神分析学的颠覆与欲望的政治经济学
+- [[20260621-0504-恐怖作为虚空的病理化Zevnik的本体论虚空与DG的战争机器在暴力边缘汇合提出了政治创造性的门槛问题|恐怖作为虚空的病理化——Zevnik的肯定性虚空与DG的战争机器在暴力边缘汇合提]] — 同题对照：恐怖作为虚空的病理化——Zevnik的肯定性虚空与DG的战争机器在暴力边缘汇合提出了政治创造性的门槛问题

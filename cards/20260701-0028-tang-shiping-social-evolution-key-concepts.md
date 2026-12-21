@@ -8,6 +8,7 @@ links:
   - {id: 20260624-0116, reason: "唐世平2009从米尔斯海默到杰维斯——社会演化理论的先驱论文"}
   - {id: 20260701-0011, reason: "唐世平2019国际秩序变迁——社会演化框架在当代的应用"}
   - {id: 20260701-0015, reason: "战略透支——社会演化中征服难度增大导致扩张不可持续"}
+  - {id: 20261110-0001, reason: "后续卡：唐世平 2025 把生态位建构移植为社会生态位建构，本卡的五项核心机制多出「生态位」这一支，可与「权力是关键选择变量」对读"}
 voice_passed: true
 aliases: ["国际政治的社会演化核心概念", "Tang social evolution"]
 ---
@@ -49,3 +50,4 @@ aliases: ["国际政治的社会演化核心概念", "Tang social evolution"]
 - [[20260624-0116-tang-social-evolution-card1-core-thesis|20260624-0116-tang-social-evolution-card1-core-thesis]] — 唐世平2009从米尔斯海默到杰维斯——社会演化理论的先驱论文
 - [[20260701-0011-tang-shiping-international-order-change|20260701-0011-tang-shiping-international-order-change]] — 唐世平2019国际秩序变迁——社会演化框架在当代的应用
 - [[20260701-0015-strategic-overextension-analysis|20260701-0015-strategic-overextension-analysis]] — 战略透支——社会演化中征服难度增大导致扩张不可持续
+- [[20261110-0001-nct-critique-and-snc-human-exception|唐世平 2025：NCT 的批评与 SNC 的人类例外辩护]] — 后续卡：唐世平 2025 把生态位建构移植为社会生态位建构，本卡的五项核心机制多出「生态位」这一支，可与「权力是关键选择变量」对读

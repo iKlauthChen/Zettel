@@ -1,9 +1,17 @@
 ---
-tags: [yang, 路径, 霸权, 依赖, 五种, 美国, 经济, 复合, ----------, 安全]
+tags: [yang, 路径, 霸权, 依赖, 五种, 美国, 经济, 复合, 安全]
+source: {type: article, ref: "杨思灵《国际政治复合系统论：一种分析方法》，《南亚东南亚研究》2023年第3期，第13—17页。", page: "第13—17页"}
+links:
+  - {id: 20260624-0143, reason: "系列内互链"}
+  - {id: 20260624-0148, reason: "系列内互链"}
+  - {id: 20260624-0146, reason: "同题对照：路径调适、核禁忌与复合系统变迁"}
+  - {id: 20260624-0144, reason: "同题对照：国际政治复合系统的四大要素系统"}
+aliases: ["国际政治复合系统的五种路径依赖"]
 id: 20260624-0145-yang-complex-system-card3-five-path-dependencies
 status: permanent
 created: 2026-06-24T15:45:31+0800
 description: 杨思灵国际政治复合系统中五种路径依赖——霸权/安全/经济/追随/游离
+voice_passed: false
 ---
 # 国际政治复合系统的五种路径依赖
 
@@ -39,3 +47,5 @@ description: 杨思灵国际政治复合系统中五种路径依赖——霸权/
 
 - [[20260624-0143-yang-complex-system-card1-core-thesis|卡1：核心论题]] — 系列内互链
 - [[20260624-0148-yang-complex-system-card6-productive-forces|卡6：生产力]] — 系列内互链
+- [[20260624-0146-yang-complex-system-card4-path-adjustment-nuclear-taboo|路径调适、核禁忌与复合系统变迁]] — 同题对照：路径调适、核禁忌与复合系统变迁
+- [[20260624-0144-yang-complex-system-card2-four-subsystems|国际政治复合系统的四大要素系统]] — 同题对照：国际政治复合系统的四大要素系统

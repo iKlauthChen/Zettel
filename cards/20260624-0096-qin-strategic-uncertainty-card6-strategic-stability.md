@@ -1,9 +1,17 @@
 ---
 tags: [qin, 不确定性, 战略, 安全, 稳定, 确定性, 机制, 文化, 威胁, 预警]
+links:
+  - {id: 20260622-0056, reason: "拒止威慑与预警时间"}
+  - {id: 20260715-0014, reason: "战略不确定性的经验案例"}
+  - {id: 20260624-0095, reason: "回链：英国大战略过程追踪（1853-1922）：四种安全困境模式"}
+  - {id: 20260624-0140, reason: "回链：扭曲时间维度的三种因素"}
+aliases: ["战略稳定机制与政策启示"]
 id: 20260624-0096-qin-strategic-uncertainty-card6-strategic-stability
 status: permanent
 created: 2026-06-24T15:48:17+0800
 description: 秦立志战略稳定机制与政策启示——从自我实现预言到自我否定预言
+voice_passed: false
+source: {type: article, ref: "秦立志《战略不确定性与安全困境的生成机制》，《国际政治科学》2023年第8卷第2期，第99—101页。", page: "第99—101页"}
 ---
 # 战略稳定机制与政策启示
 
@@ -72,4 +80,7 @@ description: 秦立志战略稳定机制与政策启示——从自我实现预�
 
 ## 相关卡片
 
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 拒止威慑与预警时间
 - [[20260715-0014-Adamsky2025-Russian-deterrence|Adamsky：俄罗斯战略威慑]] — 战略不确定性的经验案例
+- [[20260624-0095-qin-strategic-uncertainty-card5-british-case|英国大战略过程追踪（1853-1922）：四种安全困境模式]] — 回链：英国大战略过程追踪（1853-1922）：四种安全困境模式
+- [[20260624-0140-xu-time-strategic-goal-card2-three-distortion-factors|扭曲时间维度的三种因素]] — 回链：扭曲时间维度的三种因素

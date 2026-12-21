@@ -1,9 +1,15 @@
 ---
 tags: [liu, 曲面, 高斯, 流形, 投影, 坐标, 椭圆柱, 曲纹, 维空间, 局部]
+links:
+  - {id: 20260624-0048, reason: "局部-全局空间构造"}
+  - {id: 20260623-0018, reason: "空间化四进路中的Maps/Places"}
+aliases: ["高斯的内蕴几何：流形概念的实践起源"]
 id: 20260624-0043-liu-qu-manifold-evolution-card1-gauss
 status: permanent
 created: 2026-06-24T14:54:10+0800
 description: 高斯内蕴几何与曲纹坐标系：流形概念雏形来自大地测量实践
+source: {type: article, ref: "刘宇辉 & 曲安京 (2015). 流形概念的历史演变. *自然辩证法研究*, 31(5), 78-82."}
+voice_passed: false
 ---
 # 高斯的内蕴几何：流形概念的实践起源
 
@@ -41,3 +47,8 @@ description: 高斯内蕴几何与曲纹坐标系：流形概念雏形来自大�
 **How to apply**: 用于说明空间观念变革中"实践→理论"的路径（大地测量→曲面论→流形），反驳"纯数学脱离实际"的简单叙事；也可链接到复杂空间地理学中"局部平直/全局拓扑"的空间构造思路。
 
 **跨簇链接**: [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]（局部-全局空间构造）、[[20260623-0018-saldanha-space-after-deleuze-ingest]]（空间化四进路中的Maps/Places）
+
+## 相关卡片
+
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 局部-全局空间构造
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 空间化四进路中的Maps/Places

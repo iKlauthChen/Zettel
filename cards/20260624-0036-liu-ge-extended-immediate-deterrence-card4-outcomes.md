@@ -1,9 +1,17 @@
 ---
 tags: [liu, 威慑, 进攻方, 保护国, 失败, 即时, 防御, 战争, 延伸, 参战]
+links:
+  - {id: 20260622-0074, reason: "声誉成本与承诺可信度的均衡"}
+  - {id: 20260622-0056, reason: "拒止威慑对介入门槛的影响"}
+  - {id: 20260622-0060, reason: "灰色地带策略使得'威慑成功/失败'界限模糊"}
+  - {id: 20260624-0040, reason: "回链：伊斯特万·迪查的反对——1914年7月7日的随机性微观事件"}
+aliases: ["效果评估与后续行动——威慑失败后的三种选择"]
 id: 20260624-0036-liu-ge-extended-immediate-deterrence-card4-outcomes
 status: permanent
 created: 2026-06-24T15:06:10+0800
 description: 威慑失败后的三种后续行动——抽身而退/有限干预/参战，败后介入度的权衡
+source: {type: article, ref: "刘霖炜, 葛汉文 (2024). 延伸—即时威慑理论：历史案例与当下意义. *世界经济与政治论坛*, (1), 43-64."}
+voice_passed: false
 ---
 # 效果评估与后续行动——威慑失败后的三种选择
 
@@ -79,3 +87,10 @@ description: 威慑失败后的三种后续行动——抽身而退/有限干预
 **How to apply**: 三种后续选择可作为**情景规划**工具——预判美国在台海冲突中可能采取的行动级别。如：威慑失败后，美国有可能选择有限干预（对台军售、情报共享、制裁中国）而非直接参战，尤其是在冲突初期即时军力对比不利的情况下。
 
 **跨簇链接**: [[20260622-0074-tang-reputation-cult-international-conflict]]（声誉成本与承诺可信度的均衡）、[[20260622-0056-dibb-brabin-deterrence-denial-warning]]（拒止威慑对介入门槛的影响）、[[20260622-0060-hu-bo-chen-grey-zone-strategy]]（灰色地带策略使得"威慑成功/失败"界限模糊）
+
+## 相关卡片
+
+- [[20260622-0074-tang-reputation-cult-international-conflict|唐世平 (2005/2023)]] — 声誉成本与承诺可信度的均衡
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 拒止威慑对介入门槛的影响
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 灰色地带策略使得'威慑成功/失败'界限模糊
+- [[20260624-0040-liu-micro-events-card2-tisza-case|伊斯特万·迪查的反对——1914年7月7日的随机性微观事件]] — 回链：伊斯特万·迪查的反对——1914年7月7日的随机性微观事件

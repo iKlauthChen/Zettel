@@ -6,7 +6,7 @@ source: {type: article, ref: "Bilgic, Ali. 'Queering ontological (in)security: a
 tags: [本体论安全, 酷儿, 拉康, 权力, 情感, 恐同, 土耳其, 他者化]
 links:
   - {id: 20260713-0002, reason: "Vulović-Ejdus的拉康式OSS——本文批评其缺乏权力分析维度"}
-  - {id: 20260714-0002, reason: "Gellwitzki的Kleinian OSS——本文从酷儿角度补充了二元位置的权力运作"}
+  - {id: 20260926-0021, reason: "Gellwitzki的Kleinian OSS——本文从酷儿角度补充了二元位置的权力运作"}
   - {id: 20260714-0003, reason: "土耳其享乐分析——同为国家案例，本文聚焦被国家情绪他者化的群体"}
 voice_passed: true
 aliases: ["Bilgic 2025 queering ontological security", "酷儿本体论安全——恐同的权力分析"]
@@ -29,5 +29,5 @@ Bilgic（2025）对拉康式本体论安全研究提出了一个关键批评：�
 ## 相关卡片
 
 - [[20260713-0002-Vulovic-Ejdus2024-objet-a-ontological-security|Vulović-Ejdus对象a与OSS]] — 拉康式OSS的奠基石，本文批评其缺乏权力分析
-- [[20260714-0002-Gellwitzki2024-Kleinian-ontological-security|Kleinian OSS的两个位置]] — 二元位置中的情感运作需要酷儿视角补充
+- [[20260926-0021-gellwitzki-positions-security-insecurity-regression-is-insecurity|Kleinian OSS的两个位置]] — 二元位置中的情感运作需要酷儿视角补充
 - [[20260714-0003-Adisonmez-Oztig2025-jouissance-Turkey|土耳其享乐分析]] — 享乐的政治——恐同作为替代性满足

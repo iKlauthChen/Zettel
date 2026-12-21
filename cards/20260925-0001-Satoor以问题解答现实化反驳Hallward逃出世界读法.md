@@ -3,11 +3,13 @@ id: 20260925-0001-Satoor以问题解答现实化反驳Hallward逃出世界读法
 status: permanent
 created: 2026-09-25T08:49:03+0800
 source: {type: article, ref: "Satoor, Christopher. ‘A Part’ of the World: Deleuze and the Logic of Creation. Deleuze Studies 11.1 (2017), 25–47. DOI: 10.3366/dls.2017.0250", page: "29–35, 45–47"}
-tags: [Deleuze, Hallward, virtual-actual, creation, constructivism, intensity, life]
+tags: [deleuze, Hallward, virtual-actual, creation, constructivism, intensity, life]
 links:
   - {id: 20260716-0011, reason: "Smith也回应Hallward的逃世批评，但从虚拟/实际的生态循环展开"}
   - {id: 20260621-0440, reason: "既有卡从吸引子解释虚拟现实化的创造性；Satoor提供另一种问题—解答式论述"}
   - {id: 20260623-1614, reason: "虚拟不等于可能、现实化以差异完成；可校准Satoor对潜能的表述"}
+  - {id: 20260620-1815, reason: "同题对照：航母的威慑力量作为虚拟性存在，不被现实化却完全真实地起作用"}
+  - {id: 20260703-0022, reason: "同题对照：20260703-0022-sustainable-alternative-attractor-bridge"}
 voice_passed: true
 aliases: ["Satoor 2017：虚拟—实际作为问题现实化"]
 ---
@@ -29,3 +31,5 @@ Satoor的反驳是把虚拟—实际关系放回生命过程：虚拟不是另�
 - [[20260716-0011-Smith2010-believing-world|Smith回应Hallward：虚拟与实际的生态学]] — 同一争论的另一种反驳
 - [[20260621-0440-Deleuze的本体论以虚拟替代可能用吸引子结构解释物质系统的创造性|虚拟替代可能与创造性]] — 既有的复杂系统读法
 - [[20260623-1614-虚拟与强度|虚拟与强度]] — 虚拟不等于可能、实际化以差异完成的概念边界
+- [[20260620-1815-航母的威慑力量作为虚拟性存在不被现实化却|航母的威慑力量作为虚拟性存在，不被现实化却完全真实地起作用]] — 同题对照：航母的威慑力量作为虚拟性存在，不被现实化却完全真实地起作用
+- [[20260703-0022-sustainable-alternative-attractor-bridge|20260703-0022-sustainable-alternative-at]] — 同题对照：20260703-0022-sustainable-alternative-attractor-bridge

@@ -1,9 +1,18 @@
 ---
 tags: [hulme, 距离, 衰减, 机制, 力量, 选择性, 冲突, 美国, 三重, 效应]
+links:
+  - {id: 20260622-0056, reason: "拒止威慑中力量投射的距离问题"}
+  - {id: 20260624-0034, reason: "延伸威慑发起动力的'利益衰减'维度"}
+  - {id: 20260622-0068, reason: "地缘位势中的'距离'作为结构性变量"}
+  - {id: 20261103-0002, reason: "后续卡：追问力量梯度在跨千公里精确打击下是否仍按距离线性衰减"}
+  - {id: 20261103-0005, reason: "后续卡：把距离的三重机制从投射方翻到受方，问圈内有什么"}
+aliases: ["距离的暴政（Tyranny of Distance）"]
 id: 20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms
 status: permanent
 created: 2026-06-24T15:10:30+0800
 description: 距离的暴政——三重机制：力量衰减、利益衰减、选择性替代效应
+source: {type: article, ref: "Hulme, M. P., & Gartzke, E. (2021). The Tyranny of Distance: Assessing and Explaining the Apparent Decline in U.S. Military Performance. *International Studies Quarterly*, 65(2), 542-550."}
+voice_passed: false
 ---
 # 距离的暴政（Tyranny of Distance）——三重机制解释
 
@@ -58,3 +67,11 @@ description: 距离的暴政——三重机制：力量衰减、利益衰减、�
 **How to apply**: 三重机制可以直接用于分析美国在台海/南海的威慑可信度：(1) 力量梯度——第一岛链在美国本土7000英里外，解放军A2/AD进一步放大了力量衰减；(2) 利益衰减——"保卫台湾"对美国核心利益的距离远于"保卫欧洲"在冷战时期；(3) 选择性替代效应——冷战后的剩余冲突（台海/朝鲜半岛/中东）本就是最难解决的。
 
 **跨簇链接**: [[20260622-0056-dibb-brabin-deterrence-denial-warning]]（拒止威慑中力量投射的距离问题）、[[20260624-0034-liu-ge-extended-immediate-deterrence-card2-motivations]]（延伸威慑发起动力的"利益衰减"维度）、[[20260622-0068-qin-tan-geostrategy-ingest]]（地缘位势中的"距离"作为结构性变量）
+
+## 相关卡片
+
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 拒止威慑中力量投射的距离问题
+- [[20260624-0034-liu-ge-extended-immediate-deterrence-card2-motivations|延伸—即时威慑的三大动力因素]] — 延伸威慑发起动力的'利益衰减'维度
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 地缘位势中的'距离'作为结构性变量
+- [[20261103-0002-distance-recoded-as-dwell-time-forward-defence|距离改以停留时长计价]] — 后续卡：追问力量梯度在跨千公里精确打击下是否仍按距离线性衰减
+- [[20261103-0005-distance-as-inclusion-of-others-problems|距离的第二种读法：划定范围越大，被纳入的他人问题越多]] — 后续卡：把距离的三重机制从投射方翻到受方，问圈内有什么

@@ -4,9 +4,11 @@ status: permanent
 created: 2026-06-21T15:20:00+0800
 source: {type: book, ref: "Bonta & Protevi (2004). Deleuze and Geophilosophy, Ch.2, pp. 28-30"}
 tags: [deleuze, guattari, nomad-science, royal-science, minor-science, cartography, what-is-philosophy]
+aliases: ["Bonta & Protevi 的制图学项目归属游牧科学"]
 links:
   - {id: 20260621-0442, reason: "抽象机器与王国/游牧科学的关系：王国科学捕获抽象机器，游牧科学释放它"}
   - {id: 20260621-0437, reason: "地理哲学整体框架立足游牧科学的制图学项目"}
+  - {id: 20260621-0449, reason: "复杂性理论的本体论承诺与游牧科学的亲缘性"}
 voice_passed: true
 ---
 
@@ -30,5 +32,6 @@ Bonta 和 Protevi 明确指出他们的"制图学"（cartography）项目定位�
 
 ## 相关卡片
 
-- [[20260621-0449-复杂性理论不是混沌理论它涉及本体论承诺而非仅认识论建模|link]] — 复杂性理论的本体论承诺与游牧科学的亲缘性
+- [[20260621-0442-抽象机器将虚拟奇异点连接成多重性定义了系统的变化阈值和创造潜力|抽象机器有三种含义]] — 抽象机器与王国/游牧科学的关系：王国科学捕获抽象机器，游牧科学释放它
 - [[20260621-0437-Deleuze和Guattari的Geophilosophy是用复杂性理论重新锚定哲学与地理学|link]] — 地理哲学的整体定位：游牧科学的实践
+- [[20260621-0449-复杂性理论不是混沌理论它涉及本体论承诺而非仅认识论建模|link]] — 复杂性理论的本体论承诺与游牧科学的亲缘性

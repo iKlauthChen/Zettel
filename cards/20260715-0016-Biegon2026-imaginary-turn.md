@@ -6,6 +6,8 @@ source: {type: article, ref: "Biegon, Rubrick, et al. 'Interrogating the imagina
 tags: [想象, 技术, 战争, 安全, 大国竞争, 社会技术, 方法论]
 links:
   - {id: 20260703-0017, reason: "Zevnik-Mandelbaum的'虚空'转向——本文是平行的'想象'转向，构成双特刊对话"}
+  - {id: 20260715-0007, reason: "信息战就是对想象力/身份的操作"}
+  - {id: 20260715-0005, reason: "AI也是被特定的社会技术想象编码的"}
 voice_passed: true
 aliases: ["Biegon 2026 imaginary turn", "想象的转向——技术与战争"]
 ---

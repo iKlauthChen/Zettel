@@ -1,9 +1,16 @@
 ---
 tags: [fang, 隐喻, 反恐, 恐怖主义, 安全, 建构, Why, 话语, 认知]
+links:
+  - {id: 20260622-0081, reason: "哥本哈根学派安全研究"}
+  - {id: 20260622-0060, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0079, reason: "国家安全人格基础"}
+aliases: ["方菁 & 郭继荣 (2021)"]
 id: 20260622-0058-fang-guo-metaphor-scenario-nontraditional-security
 status: permanent
 created: 2026-06-22T17:17:22+0800
 description: 方菁 & 郭继荣 2021 非传统安全研究的语言学途径——安全话语隐喻图景建构 切卡
+source: {type: article, ref: "《情报杂志》2021 年第 40 卷第 1 期，pp. 89-98"}
+voice_passed: false
 ---
 # 方菁 & 郭继荣 (2021) ——非传统安全研究的语言学途径：以安全话语隐喻图景建构为例
 
@@ -200,3 +207,9 @@ description: 方菁 & 郭继荣 2021 非传统安全研究的语言学途径—�
 **Why:** 文章虽以实证语料库研究为主体，但结尾的"自觉"立场值得注意——作者意识到隐喻分析本身包含对既有隐喻框架的批判性反思，而非简单地"辅助"反恐政策。
 
 **How to apply:** 此功能图谱可作为分析任何安全话语（疫情、气候、移民等）中隐喻策略的分析模板。
+
+## 相关卡片
+
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 哥本哈根学派安全研究
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 正文内联引用，原句见正文
+- [[20260622-0079-yin-liu-national-security-personality-foundations|尹继武 & 刘颖哲 (2025)]] — 国家安全人格基础

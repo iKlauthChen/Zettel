@@ -1,9 +1,16 @@
 ---
 tags: [zhang, 认知, 威胁, 安全, 隐喻, 决策者, 安全感, 张清敏, 知觉, 国家]
+links:
+  - {id: 20260622-0058, reason: "隐喻图景"}
+  - {id: 20260622-0081, reason: "哥本哈根学派"}
+  - {id: 20260622-0079, reason: "尹继武-刘颖哲人格基础"}
+aliases: ["张清敏 (2024)"]
 id: 20260622-0080-zhang-security-sense-neglected-dimension
 status: permanent
 created: 2026-06-22T17:28:05+0800
 description: 张清敏 2024 安全感——国家安全研究中一个被忽视的维度 切卡
+source: {type: article, ref: "《世界经济与政治》2024 年第 12 期，pp. 60-85"}
+voice_passed: false
 ---
 # 张清敏 (2024) ——安全感：国家安全研究中一个被忽视的维度
 
@@ -121,3 +128,9 @@ description: 张清敏 2024 安全感——国家安全研究中一个被忽视�
 
 **→ [[20260622-0060-hu-bo-chen-grey-zone-strategy]]（胡波-陈相秒灰色地带）**：
 灰色地带竞争的"叙事竞争"（认知作战）正是针对对方决策者安全感的策略性操作——通过特定叙事框架激活对方决策者的刻板印象（如"中国是修正主义国家"）和历史类比（如"慕尼黑"），塑造其"不安全感"以影响政策选择。
+
+## 相关卡片
+
+- [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security|方菁 & 郭继荣 (2021)]] — 隐喻图景
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 哥本哈根学派
+- [[20260622-0079-yin-liu-national-security-personality-foundations|尹继武 & 刘颖哲 (2025)]] — 尹继武-刘颖哲人格基础

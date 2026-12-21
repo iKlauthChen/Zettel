@@ -7,6 +7,8 @@ tags: [bonta, protevi, emergence, ontology, complexity-theory, complexity, compl
 links:
   - {id: 20260621-0443, reason: "涌现系统的互反因果性——本卡补充了巴塔-普罗特维对涌现证明难题的具体讨论"}
   - {id: 20260630-0001, reason: "同一本书的本体论基础——涌现是实际/强度/虚拟三分法中强度过程的核心产物"}
+  - {id: 20260621-0438, reason: "涌现概念在消解结构/能动困境中的核心角色"}
+  - {id: 20260623-2201, reason: "虚拟/吸引子的本体论对接"}
 voice_passed: true
 aliases: ["Bonta-Protevi 论涌现的认识论-本体论证明难题", "涌现的本体论证明条件"]
 ---

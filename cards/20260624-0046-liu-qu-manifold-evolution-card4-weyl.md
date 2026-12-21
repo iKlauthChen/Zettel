@@ -1,9 +1,16 @@
 ---
 tags: [liu, 邻域, 流形, 外尔, 黎曼, 斯道夫, 欧氏, 拓扑, 维流形, 严格]
+links:
+  - {id: 20260624-0045, reason: "希尔伯特公理前提"}
+  - {id: 20260623-0018, reason: "空间化的拓扑层次"}
+  - {id: 20260624-0048, reason: "空间观念变革的数学基础"}
+aliases: ["外尔：流形现代定义的确立"]
 id: 20260624-0046-liu-qu-manifold-evolution-card4-weyl
 status: permanent
 created: 2026-06-24T14:54:39+0800
 description: 外尔1913《黎曼面的思想》：流形现代形式定义的确立，豪斯道夫+局部同胚
+source: {type: article, ref: "刘宇辉 & 曲安京 (2015). 流形概念的历史演变. *自然辩证法研究*, 31(5), 78-82."}
+voice_passed: false
 ---
 # 外尔：流形现代定义的确立——豪斯道夫空间 + 局部同胚于欧氏空间
 
@@ -57,3 +64,9 @@ description: 外尔1913《黎曼面的思想》：流形现代形式定义的确
 **How to apply**: 对照德勒兹的"内在性平面"——空间不是先验容器，而是由邻域关系（即内在关系）构成的延展性结构。外尔的流形定义可视为"内在性平面"的数学对应物。也可用于说明"拓扑"意义上空间的柔性如何被严格数学化（对应复杂空间地理学中空间的"柔软"与"刚性"的辩证）。
 
 **跨簇链接**: [[20260624-0045-liu-qu-manifold-evolution-card3-hilbert]]（希尔伯特公理前提）、[[20260623-0018-saldanha-space-after-deleuze-ingest]]（空间化的拓扑层次）、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]（空间观念变革的数学基础）
+
+## 相关卡片
+
+- [[20260624-0045-liu-qu-manifold-evolution-card3-hilbert|希尔伯特公理化：从邻域到拓扑结构的严格化]] — 希尔伯特公理前提
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 空间化的拓扑层次
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 空间观念变革的数学基础

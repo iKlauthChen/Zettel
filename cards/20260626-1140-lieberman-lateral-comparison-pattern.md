@@ -5,13 +5,14 @@ created: 2026-06-26T11:40:00+0800
 source:
   type: article
   ref: "Lieberman, Elli. 'Why Deterrence Failed on October 7, 2023?' Strategic Assessment 28, no. 2 (July 2025)"
-tags: [deterrence, longitudinal-study, PLO, hezbollah, egypt, hamas, credibility, strategic-learning]
+tags: [deterrence, longitudinal-study, PLO, hezbollah, egypt, Hamas, credibility, strategic-learning]
+aliases: ["以色列威慑成败的四案例纵向比较模式"]
 entities: [Elli Lieberman, PLO, PA, Hezbollah, Hamas, Egypt, Israel]
 links:
-  - id: 20260626-1136
-    reason: "纵向比较验证了陆地机动→可信性→威慑稳定的因果机制"
-  - id: 20260626-1134
-    reason: "四案例中累积威慑均导致消耗陷阱，为核心论题提供经验证据"
+  - {id: 20260626-1136, reason: "纵向比较验证了陆地机动→可信性→威慑稳定的因果机制"}
+  - {id: 20260626-1134, reason: "四案例中累积威慑均导致消耗陷阱，为核心论题提供经验证据"}
+  - {id: 20260626-1138, reason: "PLO/1982的过度延伸是过度延伸陷阱的典型案例"}
+  - {id: 20260624-0159, reason: "悖论机制(行动产生与预期相反的结果)在 Lieberman 案例中反复出现：拒止→削弱威慑、过度延伸→激发意志竞赛"}
 voice_passed: true
 ---
 
@@ -39,15 +40,11 @@ voice_passed: true
 
 ## 我的判断
 
-Lieberman 的纵向比较方法(methodologically，参见 [[20260624-0150-ye-tang-case-selection-card1-core-thesis|叶&唐案例选择方法论]])是其论文最有力的论证武器，也是边际主义者文献的根本缺陷——他们没有采用纵向研究设计(longitudinal research design)。通过将五组案例(埃及1956/1967、PLO、真主党、哈马斯)纳入统一框架，Lieberman 排除了"特定对手不可威慑"的解释(哈马斯的伊斯兰极端主义解释尤为受挑战)，而将变量锁定在**国家是否采取陆地机动+是否过度延伸**。
-
-值得注意的是PLO案例的特殊性：1982年机动成功后，以色列因持续占领(过度延伸)陷入了长达18年的消耗战，直到2000年撤出黎巴嫩才摆脱。这说明机动本身不是终点，需要配套脱离策略——而这在哈马斯案例中完全缺失。
-
-这个模式与唐世平"社会进化论"(参见 [[20260624-0116-tang-social-evolution-card1-core-thesis|社会进化论]])有结构相似性：威慑不是一次性设置而是**纵向学习过程**，挑战者不断学习规避威慑，国家也需要不断通过学习调整策略。Lieberman 明确指出了"strategic learning about credibility becomes one of the causal mechanisms"——这意味着威慑是一个进化(而非均衡)的博弈。
-
-与 [[20260624-0160-zhao-time-temporality-card1-core-thesis|赵鼎新的复合时间论]] 也形成深层对话：Lieberman 的纵向比较揭示的不是线性进步，而是由战争/机动/脱离构成的时间性节奏——某些节点(如2000年撤军)重构了未来的时间结构，而非"在既定的时间线上前进一步"。
+Lieberman 的纵向比较是其最有力的论证武器（方法论见[[20260624-0150-ye-tang-case-selection-card1-core-thesis|叶&唐案例选择方法论]]）：将埃及1956/1967、PLO、真主党、哈马斯五组案例纳入统一框架，排除“特定对手不可威慑”的解释，把变量锁定在国家是否采取陆地机动与是否过度延伸。PLO案例补充：1982年机动后因持续占领陷入18年消耗战，至2000年撤出才摆脱，说明机动需配套脱离策略——哈马斯案例缺失此点。这与[[20260624-0116-tang-social-evolution-card1-core-thesis|社会进化论]]结构相似：威慑是纵向学习过程，引文“strategic learning about credibility becomes one of the causal mechanisms”；也与[[20260624-0160-zhao-time-temporality-card1-core-thesis|赵鼎新的复合时间论]]对话：纵向比较揭示的是战争/机动/脱离构成的时间性节奏，而非线性进步。
 
 ## 相关卡片
 
+- [[20260626-1136-lieberman-credibility-land-maneuver|陆地机动解决了累积威慑无法解决的"可信性问题"]] — 纵向比较验证了陆地机动→可信性→威慑稳定的因果机制
+- [[20260626-1134-lieberman-core-thesis-deterrence-failure|累积威慑+拒止→消耗陷阱→威慑失败]] — 四案例中累积威慑均导致消耗陷阱，为核心论题提供经验证据
 - [[20260626-1138-lieberman-overextension-trap|link]] — PLO/1982的过度延伸是过度延伸陷阱的典型案例
 - [[20260624-0159-zhang-wu-regionalization-paradox-2017-card1-foundation|区域化与安全化悖论]] — 悖论机制(行动产生与预期相反的结果)在 Lieberman 案例中反复出现：拒止→削弱威慑、过度延伸→激发意志竞赛

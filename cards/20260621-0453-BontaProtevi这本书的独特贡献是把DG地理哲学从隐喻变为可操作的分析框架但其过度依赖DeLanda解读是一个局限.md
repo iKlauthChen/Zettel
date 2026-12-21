@@ -4,6 +4,7 @@ status: permanent
 created: 2026-06-21T04:53:00+0800
 source: {type: book, ref: "Bonta & Protevi (2004). Deleuze and Geophilosophy: A Guide and Glossary. Edinburgh University Press"}
 tags: [deleuze, guattari, delanda, geophilosophy, metasource]
+aliases: ["Bonta 和 Protevi 的书是迄今最系统的 DG 地理哲学操作手册"]
 links:
   - {id: 20260621-0437, reason: "本书对地理哲学的整体定位"}
   - {id: 20260621-0438, reason: "结构/能动性困境的解决——本书核心论点"}
@@ -11,6 +12,7 @@ links:
   - {id: 20260621-0442, reason: "抽象机器的三种含义——本书术语分析精华"}
   - {id: 20260621-0451, reason: "DeLanda 尺度框架——本书最主要的理论来源之一"}
   - {id: 20260621-0450, reason: "Olancho 案例——本书理论应用田野测试"}
+  - {id: 20260621-0452, reason: "register 概念：一个小但精妙的术语贡献"}
 voice_passed: true
 ---
 
@@ -39,5 +41,9 @@ voice_passed: true
 ## 相关卡片
 
 - [[20260621-0437-Deleuze和Guattari的Geophilosophy是用复杂性理论重新锚定哲学与地理学|link]] — 地理哲学的整体定位
+- [[20260621-0438-DG用复杂性理论消解了结构与能动性困境而非站队任何一边|DG 的复杂性理论框架超越了解构主义与存在主义在结构/能动性困境上的僵局，因为它]] — 结构/能动性困境的解决——本书核心论点
+- [[20260621-0449-复杂性理论不是混沌理论它涉及本体论承诺而非仅认识论建模|必须区分复杂性理论与混沌理论]] — 复杂性理论的本体论承诺——本书理论奠基
 - [[20260621-0442-抽象机器将虚拟奇异点连接成多重性定义了系统的变化阈值和创造潜力|link]] — 抽象机器的三种含义：本书分析最精妙之处
+- [[20260621-0451-DeLanda的多层次尺度分析将DG的分层理论转化为跨无机有机社会的统一框架|DeLanda 对 DG 分层理论的解读将"双重要接"（double artic]] — DeLanda 尺度框架——本书最主要的理论来源之一
+- [[20260621-0450-Olancho案例如何运用DG制图学分析复杂空间指出空间的韧性在于空间的缠结而非分治|Olancho 案例证明空间的韧性（resilience）不来自隔离保护而来自不]] — Olancho 案例——本书理论应用田野测试
 - [[20260621-0452-BontaProtevi用register替代level强调无机有机社会三域的物质交互而非层级分离|link]] — register 概念：一个小但精妙的术语贡献

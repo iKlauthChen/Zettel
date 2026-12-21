@@ -1,9 +1,16 @@
 ---
-tags: [luan, 德勒, 哲学, 创造, 生命, 福柯, 德里达, 栾栋, ingest, 生成]
+tags: [luan, 德勒兹, 哲学, 创造, 生命, 福柯, 德里达, 栾栋, ingest, 生成]
+links:
+  - {id: 20260623-0019, reason: "概念创造的逻辑一致性"}
+  - {id: 20260623-0018, reason: "空间化创造的展开"}
+  - {id: 20260622-0069, reason: "战争机器的创造与冒险维度"}
+aliases: ["哲学即概念创造——生成哲学与创造的悲剧性维度"]
 id: 20260624-0054-luan-dong-deleuze-creation-card6-philosophy-creation
 status: permanent
 created: 2026-06-24T14:58:44+0800
 description: 哲学即概念制造机械；生成哲学的独创性及其悲剧维度
+source: {type: article, ref: "栾栋 (2006). 德勒兹及其哲学创造. *世界哲学*, (4), 16-23."}
+voice_passed: false
 ---
 # 哲学即概念创造——生成哲学与创造的悲剧性维度
 
@@ -58,3 +65,9 @@ description: 哲学即概念制造机械；生成哲学的独创性及其悲剧�
 **How to apply**: 用于理解德勒兹哲学写作的特殊风格——不是为晦涩而晦涩，而是概念创造本身的必然要求（创造即冒险）。福柯-德里达-德勒兹三人的比较框架可用于后结构主义课程中定位德勒兹的独特性。
 
 **跨簇链接**: [[20260623-0019-shores-logic-deleuze-ingest]]（概念创造的逻辑一致性）、[[20260623-0018-saldanha-space-after-deleuze-ingest]]（空间化创造的展开）、[[20260622-0069-reid-war-machine-ingest]]（战争机器的创造与冒险维度）
+
+## 相关卡片
+
+- [[20260623-0019-shores-logic-deleuze-ingest|9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌]] — 概念创造的逻辑一致性
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 空间化创造的展开
+- [[20260622-0069-reid-war-machine-ingest|Reid(2003) Deleuze's War Machine]] — 战争机器的创造与冒险维度

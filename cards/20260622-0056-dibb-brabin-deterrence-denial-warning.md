@@ -1,9 +1,16 @@
 ---
 tags: [dibb, 预警, 拒止, 威慑, 战略, 澳大利亚, 威胁, 情报, 灰色, through]
+links:
+  - {id: 20260622-0060, reason: "胡波-陈相秒灰色地带"}
+  - {id: 20260622-0080, reason: "张清敏安全感"}
+  - {id: 20260622-0068, reason: "秦立志-谭皓宇地缘位势"}
+aliases: ["Dibb & Brabin-Smith (2021)"]
 id: 20260622-0056-dibb-brabin-deterrence-denial-warning
 status: permanent
 created: 2026-06-22T17:30:47+0800
 description: Dibb & Brabin-Smith 2021 Deterrence through denial——预警时间缩短时代的澳大利亚战略 切卡
+source: {type: article, ref: "ASPI (Australian Strategic Policy Institute) 报告，2021 年 5 月"}
+voice_passed: false
 ---
 # Dibb & Brabin-Smith (2021) —— Deterrence through Denial: A Strategy for an Era of Reduced Warning Time
 
@@ -146,3 +153,9 @@ description: Dibb & Brabin-Smith 2021 Deterrence through denial——预警时�
 **→ [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security]]（方菁-郭继荣隐喻图景）**：报告本身就是"战争隐喻"和"道德隐喻"在战略政策分析中的典型案例——"胁迫""军事压力""教训"等词汇选择服务于特定的威胁认知建构。
 
 **→ [[20260622-0081-zhu-ning-copenhagen-school-security]]（朱宁哥本哈根学派）**：该报告可以视为安全化的政策文本实例——通过将中国系统性地建构为存在性威胁、设定听众（澳大利亚政府/公众/美国盟友）的认知框架，使军事化应对（远程导弹、扩充军备、联盟强化）成为合法和必要的选择。
+
+## 相关卡片
+
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 胡波-陈相秒灰色地带
+- [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 张清敏安全感
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 秦立志-谭皓宇地缘位势

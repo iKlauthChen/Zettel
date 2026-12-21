@@ -6,6 +6,8 @@ source: {type: article, ref: "Tynan, Aidan. 'The Marx of Anti-Oedipus.' Deleuze 
 tags: [德勒兹, 马克思, 反俄狄浦斯, 欲望, 生产]
 links:
   - {id: 20260716-0021, reason: "Choat的Deleuze-Marx——同专辑的另一篇，聚焦反俄狄浦斯中的Marx"}
+  - {id: 20260716-0006, reason: "横贯性就是对组织的编码/解码节奏的持续修正"}
+  - {id: 20260621-0453, reason: "编码/解码 ⇄ 辖域化/解域化：地球哲学的另两面"}
 voice_passed: true
 aliases: ["Tynan 2009 Marx of Anti-Oedipus", "反俄狄浦斯中的马克思"]
 ---

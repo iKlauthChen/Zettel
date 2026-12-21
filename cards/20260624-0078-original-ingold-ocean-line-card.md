@@ -1,9 +1,16 @@
 ---
 tags: [original, Ingold, 直线, 海洋, 划线, 划界, 操作, 平滑, 边界, 基线]
+links:
+  - {id: 20260624-0068, reason: "海权本体论"}
+  - {id: 20260624-0074, reason: "平滑-纹理空间的IR映射"}
+  - {id: 20261020-0002, reason: "海图与基线把体积压成平面；本文解释为何压平必然失败"}
+  - {id: 20261020-0004, reason: "Schmitt 说海上不可能铭写，Ingold 说现代性偏要画线——两卡构成对照"}
+aliases: ["在平滑空间上画直线——Ingold线哲学在海洋划界中的展开"]
 id: 20260624-0078-original-ingold-ocean-line-card
 status: permanent
 created: 2026-06-24T18:52:39+0800
 description: Ingold线哲学在海洋划界中的应用——直线霸权、参考线vs绘图线、九段线的谱系学、航母作为移动的尺子
+voice_passed: false
 ---
 # 在平滑空间上画直线——Ingold线哲学在海洋划界中的展开
 
@@ -57,5 +64,7 @@ Ingold在《Lines》第六章区分了两种直线：**参考线**（guidelines�
 
 ## 相关卡片
 
+- [[20260624-0068-original-batch1-sea-power-ontology|海权本体论：海洋与陆地的本体论差异]] — 海权本体论
+- [[20260624-0074-original-batch3-smooth-striated-ir|平滑空间 vs 纹理空间]] — 平滑-纹理空间的IR映射
 - [[20261020-0002-volume-not-container-seawater-volume-mutable|体积不是容器]] — 海图与基线把体积压成平面；本文解释为何压平必然失败
-- [[20261020-0004-charassein-uninscribability-wet-politics|「浪上唯有浪」与湿政治]] — Schmitt 说海上不可能铭写，Ingold 说现代性偏要画线——两卡构成对照
+- [[20261020-0004-charassein-uninscribability-wet-politics|“浪上唯有浪”与湿政治]] — Schmitt 说海上不可能铭写，Ingold 说现代性偏要画线——两卡构成对照

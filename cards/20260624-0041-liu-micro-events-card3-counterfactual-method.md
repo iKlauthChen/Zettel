@@ -1,9 +1,16 @@
 ---
 tags: [liu, 假设, 事实, 方法论, 微观, 事件, 随机性, 局限, IR, 因果]
+links:
+  - {id: 20260624-0111, reason: "从仿真实验到反事实推演的方法论连续谱"}
+  - {id: 20260624-0106, reason: "确定性系统+不可预测行为=反事实的数学基础"}
+  - {id: 20260703-0010, reason: "反事实方法的数据侧互补"}
+aliases: ["反事实假设的方法论——揭示随机性微观事件在IR中的因果意义"]
 id: 20260624-0041-liu-micro-events-card3-counterfactual-method
 status: permanent
 created: 2026-06-24T15:43:27+0800
 description: 反事实假设在IR中的方法论价值——揭示随机性微观事件的因果意义
+source: {type: article, ref: "刘慧 (2010). 国际体系中的随机性微观事件——以1914年'七月危机'中的欧洲外交为例. *史学月刊*, (10), 73-86."}
+voice_passed: false
 ---
 # 反事实假设的方法论——揭示随机性微观事件在IR中的因果意义
 
@@ -66,4 +73,6 @@ description: 反事实假设在IR中的方法论价值——揭示随机性微�
 
 ## 相关卡片
 
+- [[20260624-0111-tan-cas-theory-card3-emergence-simulation|多智能体仿真——均衡价格如何从局部交互中涌现]] — 从仿真实验到反事实推演的方法论连续谱
+- [[20260624-0106-song-complexity-science-card3-complexity-science|复杂性科学——定义、研究对象与基本原理]] — 确定性系统+不可预测行为=反事实的数学基础
 - [[20260703-0010-hart2026-OxMarTrans-methodology|OxMarTrans方法论]] — 反事实方法的数据侧互补

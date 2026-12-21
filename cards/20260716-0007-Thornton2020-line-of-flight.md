@@ -6,6 +6,8 @@ source: {type: article, ref: "Thornton, Edward. 'On Lines of Flight: The Theory 
 tags: [德勒兹, 加塔利, 逃逸线, 政治变革, 装配, 机器, 后资本主义]
 links:
   - {id: 20260716-0004, reason: "Abrahams的装配地理学——逃逸线是装配的三种状态(形成/流变/消散)与机器跨界之间的桥梁"}
+  - {id: 20261029-0002, reason: "后续卡：以逃逸线的三功能补足积极与消极解域的判据"}
+  - {id: 20260622-1613, reason: "逃逸线的第三种结局：转为毁灭线，即法西斯式的自杀机器"}
 voice_passed: true
 aliases: ["Thornton 2020 line of flight", "逃逸线——ATP政治变革理论"]
 ---
@@ -22,4 +24,6 @@ Thornton 对逃逸线的"自毁风险"的强调对 DG 政治理论的实际应�
 
 ## 相关卡片
 
-- [[20260716-0004-Abrahams2025-assemblage-geography|Abrahams的装配地理学]] — 逃逸线是装配三态之间的过渡机制
+- [[20260716-0004-Abrahams2025-assemblage-geography|Abrahams的装配地理学]] — Abrahams的装配地理学——逃逸线是装配的三种状态(形成/流变/消散)与机器跨界之间的桥梁
+- [[20261029-0002-deterritorialization-ontology-as-ethics-reserve-of-freedom|解域即伦理学]] — 后续卡：以逃逸线的三功能补足积极与消极解域的判据
+- [[20260622-1613-法西斯是自杀式国家战争机器接管国家后的毁灭线|法西斯是自杀式国家]] — 逃逸线的第三种结局：转为毁灭线，即法西斯式的自杀机器

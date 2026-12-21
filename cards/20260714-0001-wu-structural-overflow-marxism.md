@@ -36,3 +36,4 @@ aliases: ["吴冠军结构性溢出", "Marxist overflow theory"]
 
 - [[20260621-0480-剩余作为可跨域迁移的理论模型从剩余价值到剩余快感构成同一枚硬币的两面|剩余作为跨域理论模型]] — 赵淳的"剩余"模型与本卡的"溢出论"构成同一结构的不同表述
 - [[20260703-0019-Zevnik2018-symptom-fantasy-Guantanamo|Zevnik的症候分析]] — 商品的"怪异结构"= 资本主义的症候
+- [[20260713-0009-Maher2023-free-market-fantasy|Maher 2023 free market fantasy]] — Maher的自由市场幻象——与本文的'结构性溢出'共享同一个溢出/剩余逻辑

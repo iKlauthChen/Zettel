@@ -7,29 +7,16 @@ source:
   type: multiple
   ref: "Ingold, Lines (2007/2023) §§6 × 20260623-0002(海洋本体论不安全) × 20260623-0004(撤回'半平滑空间'，改写为定序外包判据) × 20260623-0003(航母本体论安全装置) × 20260620-1810(航母解域/再域化)"
 tags: [synthesis, Ingold, ocean, smooth-space, straight-line, striation, UNCLOS, baseline, ontological-security, nine-dash-line]
+aliases: ["在平滑空间上画直线——Ingold的线变直批判在海洋划界中的展开"]
 entities: [Ingold, Deleuze, Le Corbusier, Leach, UNCLOS]
 links:
-  - id: 20260624-1030
-    relation: parent
-    reason: "这是本文的核心理论资源——Ingold对直线霸权的六维批判在此被应用到海洋空间"
-  - id: 20260623-0002
-    relation: extend
-    reason: "海洋作为本体论不安全空间——本文论证直线划线是克服这种不安全的核心操作"
-  - id: 20260623-0004
-    relation: extend
-    reason: "原'半平滑'命题已撤回（2026-10-06）——保留为划线讨论的前史：要问的是定序能否外包，而非空间是不是半平滑的"
-  - id: 20260623-0003
-    relation: extend
-    reason: "航母作为叙事锚点的本体论功能——本文论证航母本身就是一种移动的'划线装置'"
-  - id: 20260620-1810
-    relation: extend
-    reason: "航母解域/再域化与划线的本体论操作是同一过程的两面"
-  - id: 20260624-1040
-    relation: support
-    reason: "海洋划线是把'向前生活'（航行/穿行）固化为'向上连接'（边界/主权）——Ingold核心命题的海洋版本"
-  - id: 20260624-ingold-deleuze-bridge
-    relation: parent
-    reason: "此卡是桥接卡路径A（通过'捕获'桥接）和路径C（直线/思想意象）在海洋场景中的具体化"
+  - {id: 20260624-1030, reason: "这是本文的核心理论资源——Ingold对直线霸权的六维批判在此被应用到海洋空间"}
+  - {id: 20260623-0002, reason: "海洋作为本体论不安全空间——本文论证直线划线是克服这种不安全的核心操作"}
+  - {id: 20260623-0004, reason: "原'半平滑'命题已撤回（2026-10-06）——保留为划线讨论的前史：要问的是定序能否外包，而非空间是不是半平滑的"}
+  - {id: 20260623-0003, reason: "航母作为叙事锚点的本体论功能——本文论证航母本身就是一种移动的'划线装置'"}
+  - {id: 20260620-1810, reason: "航母解域/再域化与划线的本体论操作是同一过程的两面"}
+  - {id: 20260624-1040, reason: "海洋划线是把'向前生活'（航行/穿行）固化为'向上连接'（边界/主权）——Ingold核心命题的海洋版本"}
+  - {id: 20260624-ingold-deleuze-bridge, reason: "此卡是桥接卡路径A（通过'捕获'桥接）和路径C（直线/思想意象）在海洋场景中的具体化"}
 voice_passed: true
 ---
 

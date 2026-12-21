@@ -17,11 +17,11 @@ aliases: ["关系主义的社会本体论不携带方法论含义"]
 
 ## 论题展开
 
-「As a broad social ontology translated into a scientific ontology that can more or less directly inform empirical accounts, relationalism has precisely no methodological implications.」（p.595）理由是以关系为前景的科学本体论与多种求知方式相容：关系可以是律则式概括中的自变量或因变量；可以是使某些结果成为可能的因果力；可以是帮助理解处境化行为体所受压力的分析理想型；也可以是反思"我们关于某物的知识如何牵连于我们与该物打交道"的场所。
+“As a broad social ontology translated into a scientific ontology that can more or less directly inform empirical accounts, relationalism has precisely no methodological implications.”（p.595）理由是以关系为前景的科学本体论与多种求知方式相容：关系可以是律则式概括中的自变量或因变量；可以是使某些结果成为可能的因果力；可以是帮助理解处境化行为体所受压力的分析理想型；也可以是反思"我们关于某物的知识如何牵连于我们与该物打交道"的场所。
 
-作者承认存在一种反向直觉——既然知者与被知者不被当作分离的实体，关系主义似乎更倾向"反身性"（reflexive）探究模式——并注明「this conclusion does not necessarily follow」（p.595）。两组对照用来证明分歧的真实位置。其一，用关系变量与结果做相关的新实证主义研究（Hafner-Burton & Montgomery 2006; Maoz et al 2006）与"分析主义"（analyticist）模式的修辞研究（Jackson 2006; Krebs & Lobasz 2007）：后者以理想型化的常识命题与部署机制，配合反事实情景，展示修辞部署的因果影响——两者的知识生成方式几乎截然不同（pp.595–596）。其二，Wight（2006）以先验推理与溯因推理在社会结构"之前"确定其轮廓，与 Shotter 一系认为社会关系因其持续涌现的性质而无法如此被认识——参与者和研究者对它们的概念化本身也参与构成它们（p.595）。
+作者承认存在一种反向直觉——既然知者与被知者不被当作分离的实体，关系主义似乎更倾向"反身性"（reflexive）探究模式——并注明“this conclusion does not necessarily follow”（p.595）。两组对照用来证明分歧的真实位置。其一，用关系变量与结果做相关的新实证主义研究（Hafner-Burton & Montgomery 2006; Maoz et al 2006）与"分析主义"（analyticist）模式的修辞研究（Jackson 2006; Krebs & Lobasz 2007）：后者以理想型化的常识命题与部署机制，配合反事实情景，展示修辞部署的因果影响——两者的知识生成方式几乎截然不同（pp.595–596）。其二，Wight（2006）以先验推理与溯因推理在社会结构"之前"确定其轮廓，与 Shotter 一系认为社会关系因其持续涌现的性质而无法如此被认识——参与者和研究者对它们的概念化本身也参与构成它们（p.595）。
 
-作者据此概括：各方同意科学本体论（社会关系环绕并维持行为体，谈论构成性孤立中的行为体没有意义），分歧在于如何研究这些关系——「all parties agree on the scientific ontology ... but disagree on how one ought to study those relations and their impact on outcomes of interest.」（p.595）
+作者据此概括：各方同意科学本体论（社会关系环绕并维持行为体，谈论构成性孤立中的行为体没有意义），分歧在于如何研究这些关系——“all parties agree on the scientific ontology ... but disagree on how one ought to study those relations and their impact on outcomes of interest.”（p.595）
 
 ## 我的判断
 

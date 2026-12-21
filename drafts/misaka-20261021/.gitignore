@@ -1,0 +1,20 @@
+# MISAKA: derived and cache material. The originals these point at are what git records.
+.misaka/
+.pageindex/
+.office-cache/
+.office-intent/
+downloads/
+.DS_Store
+__pycache__/
+*.pyc
+# research source bundles: rebuilt at every settle, hard links of files kept elsewhere
+nodes/**/SOURCES.md
+nodes/**/sources/
+nodes/**/.SOURCES-*.part
+final/*-SOURCES.md
+final/*-sources/
+final/.SOURCES-*.part
+
+# Zotero 导出的 PDF 以硬链接挂在 sources/zotero/ 下（原件仍在 ~/Zotero/storage）
+sources/zotero/
+sources/zettel/

@@ -7,6 +7,7 @@ tags: [credibility, coercion, leadership, hegemony, womack, deterrence, strategi
 links:
   - {id: 20260721-0001, reason: "此区分建立在Womack对Schelling三前提批判的基础上——命令信誉对应霸权前提，领导信誉对应多节点时代"}
   - {id: 20260716-0049, reason: "秦立志的安全困境研究与此区分共享对'信誉'问题的关切——安全困境中的信誉是命令型的还是领导型的？"}
+  - {id: 20260622-0039, reason: ""}
 voice_passed: true
 aliases: ["command credibility vs leadership", "命令信誉与领导信誉", "Womack credibility distinction"]
 ---
@@ -29,5 +30,6 @@ Womack（2025）区分了国际关系中的两种信誉。
 
 ## 相关卡片
 
-- [[20260721-0001-Womack-multinodal-critique-Schelling-premises|Womack对Schelling三前提的批判]]
-- [[20260622-0039-秦立志论大国博弈的螺旋模式安全困境的时空维度和有限理性|安全困境与战略自主（秦立志）]]
+- [[20260721-0001-Womack-multinodal-critique-Schelling-premises|Womack对Schelling三前提的批判]] — 
+- [[20260716-0049-Lebow2005-power-persuasion-justice|Lebow 2005 power persuasion justice]] — 秦立志的安全困境研究与此区分共享对'信誉'问题的关切——安全困境中的信誉是命令型的还是领导型的？
+- [[20260622-0039-秦立志论大国博弈的螺旋模式安全困境的时空维度和有限理性|安全困境与战略自主（秦立志）]] — 

@@ -1,8 +1,15 @@
 ---
 tags: [wang, 情感, 具身, 身体, 地缘, 无意识, 个体, 情动, 认知, 体验]
+links:
+  - {id: 20260623-0018, reason: "情动/affect与空间化"}
+  - {id: 20260624-0048, reason: "空间的具身维度"}
+  - {id: 20260622-0080, reason: "安全感的心理-环境交互"}
+aliases: ["意识-身体-环境情感地缘政治分析框架"]
 id: 20260624-0134-wang-zhu-emotional-geopolitics-card3-mind-body-environment
 status: permanent
 created: 2026-06-24T15:04:33+0800
+source: {type: article, ref: "王敏, 朱竑 (2023). 情感地缘政治与心理学交叉研究的地理学逻辑. *地理科学*, 43(8), 1423-1432."}
+voice_passed: false
 ---
 # "意识-身体-环境"情感地缘政治分析框架
 
@@ -70,3 +77,9 @@ created: 2026-06-24T15:04:33+0800
 **How to apply**: 框架可直接映射到安全研究的"威胁感知"分析——威胁感知既不是客观威胁的函数（现实主义），也不是单纯的幻象（建构主义极端），而是生理唤醒与目标关联性合意度在特定地缘环境中的交互结果。"情动氛围"概念有助于解释安全的"情感氛围"如何传播与政治化。
 
 **跨簇链接**: [[20260623-0018-saldanha-space-after-deleuze-ingest]]（情动/affect与空间化）、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]（空间的具身维度）、[[20260622-0080-zhang-security-sense-neglected-dimension]]（安全感的心理-环境交互）
+
+## 相关卡片
+
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 情动/affect与空间化
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 空间的具身维度
+- [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 安全感的心理-环境交互

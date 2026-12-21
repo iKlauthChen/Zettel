@@ -3,8 +3,15 @@ id: 20260624-0115-tang-idea-action-outcome-card4-bridge
 status: permanent
 created: 2026-06-24T16:18:12+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 行动, 结果, 唐世平, 方法论, card1, core, thesis, 客体, 战略]
+tags: [行动, 结果, 唐世平, 方法论, card1, core, thesis, 客体, 战略]
+links:
+  - {id: 20260624-0166, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0150, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0091, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0021, reason: "回链：桥接卡：苏联大战略争论的谱系定位"}
+  - {id: 20260624-0170, reason: "回链：桥接卡：战略行为分析框架的谱系定位"}
 aliases: ["tang-idea-action-outcome-card4-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：观念-行动-结果框架的元方法论定位
@@ -58,3 +65,11 @@ aliases: ["tang-idea-action-outcome-card4-bridge"]
 - **被切的内容**：是**观念**（作者的理论观点）→ 需要诠释学（准确理解）+ 知识社会学（理解理论产生的语境）
 - **切卡过程**：是**行动**（选择、提炼、书写）→ 需要归因理论+实践知识
 - **切好的卡组**：是**结果**（结构化的知识系统）→ 需要系统路径+演化路径（卡组之间的链接和交叉形成涌现的知识结构）
+
+## 相关卡片
+
+- [[20260624-0166-zuo-tang-strategic-behavior-card1-core-thesis|理解战略行为——核心论题与四阶段框架]] — 正文内联引用，原句见正文
+- [[20260624-0150-ye-tang-case-selection-card1-core-thesis|基于因果机制的案例选择方法]] — 正文内联引用，原句见正文
+- [[20260624-0091-qin-strategic-uncertainty-card1-core-thesis|战略不确定性与安全困境生成机制]] — 正文内联引用，原句见正文
+- [[20260624-0021-gibbs-ussr-grand-strategy-card2-bridge|桥接卡：苏联大战略争论的谱系定位]] — 回链：桥接卡：苏联大战略争论的谱系定位
+- [[20260624-0170-zuo-tang-strategic-behavior-card5-bridge|桥接卡：战略行为分析框架的谱系定位]] — 回链：桥接卡：战略行为分析框架的谱系定位

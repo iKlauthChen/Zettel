@@ -8,6 +8,7 @@ links:
   - {id: 20260701-0010, reason: "美国对华认知演变——印太概念是美国对华战略竞争的地理框架"}
   - {id: 20260701-0009, reason: "高程地缘政治三层论——印太同时是思想/实践/宣传三个层面的地缘政治"}
   - {id: 20260701-0004, reason: "Boggs US大战略矛盾——印太是这一矛盾在区域层面的投射"}
+  - {id: 20261029-0005, reason: "后续卡：小多边的操作清单（GSOMIA、RAA、ACSA、联合作战规划）"}
 voice_passed: true
 aliases: ["印太——地缘政治建构", "印太多国战略"]
 ---
@@ -37,3 +38,4 @@ Pan (2014) 指出"印太"绝非一个纯然中性的地理描述，而是对中�
 - [[20260701-0010-wang-xinying-us-china-role-evolution|20260701-0010-wang-xinying-us-china-role-evolution]] — 美国对华认知演变——印太概念是美国对华战略竞争的地理框架
 - [[20260701-0009-gao-cheng-geopolitics-three-layers|20260701-0009-gao-cheng-geopolitics-three-layers]] — 高程地缘政治三层论——印太同时是思想/实践/宣传三个层面的地缘政治
 - [[20260701-0004-boggs-us-grand-strategy-contradictions|20260701-0004-boggs-us-grand-strategy-contradictions]] — Boggs US大战略矛盾——印太是这一矛盾在区域层面的投射
+- [[20261029-0005-semiformal-network-order-not-outsourced|半正式网络]] — 后续卡：小多边的操作清单（GSOMIA、RAA、ACSA、联合作战规划）

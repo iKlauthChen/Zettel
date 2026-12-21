@@ -1,9 +1,15 @@
 ---
-tags: [luan, 人物, 德勒, 欲望, 哲学, 器官, 生产, 生成, 无意识, 身体]
+tags: [luan, 人物, 德勒兹, 欲望, 哲学, 器官, 生产, 生成, 无意识, 身体]
+links:
+  - {id: 20260623-0019, reason: "概念创造的逻辑"}
+  - {id: 20260622-0069, reason: "战争机器作为概念人物"}
+aliases: ["概念人物——概念-形象的现身说法与无器官身体"]
 id: 20260624-0050-luan-dong-deleuze-creation-card2-concept-person
 status: permanent
 created: 2026-06-24T14:58:11+0800
 description: 概念人物 (personnage conceptuel) 作为概念-形象的说法，无器官身体作为范式案例
+source: {type: article, ref: "栾栋 (2006). 德勒兹及其哲学创造. *世界哲学*, (4), 16-23."}
+voice_passed: false
 ---
 # 概念人物——概念-形象的现身说法与无器官身体
 
@@ -53,3 +59,8 @@ description: 概念人物 (personnage conceptuel) 作为概念-形象的说法�
 **How to apply**: 用于解释德勒兹文本中"无器官身体""欲望机器""战争机器"等概念的准人格特征——它们不是对人或物的类比，而是以概念-形象混合体运作的哲学创造物。
 
 **跨簇链接**: [[20260623-0019-shores-logic-deleuze-ingest]]（概念创造的逻辑）、[[20260622-0069-reid-war-machine-ingest]]（战争机器作为概念人物）
+
+## 相关卡片
+
+- [[20260623-0019-shores-logic-deleuze-ingest|9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌]] — 概念创造的逻辑
+- [[20260622-0069-reid-war-machine-ingest|Reid(2003) Deleuze's War Machine]] — 战争机器作为概念人物

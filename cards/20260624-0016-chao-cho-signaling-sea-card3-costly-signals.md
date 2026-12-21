@@ -1,9 +1,15 @@
 ---
 tags: [chao, 信号, 潜艇, 成本, 海军, 航母, 地面部队, 部署, 发送, 后退]
+links:
+  - {id: 20260624-0027, reason: "力量梯度损失与海军投射的限制"}
+  - {id: 20260624-0035, reason: "信号密集释放与即时军力优势"}
+aliases: ["海上昂贵信号——沉没成本与绑手机制的海洋差异"]
 id: 20260624-0016-chao-cho-signaling-sea-card3-costly-signals
 status: permanent
 created: 2026-06-24T15:25:18+0800
 description: 海上信号的代价可信度——沉没成本与绑手机制在海洋领域的异同
+source: {type: article, ref: "Chao, B. C., & Cho, H.-B. (2023). Security in the Asia-Pacific and signaling at sea. *International Relations of the Asia-Pacific*, 23(3), 511-539."}
+voice_passed: false
 ---
 # 海上昂贵信号——沉没成本与绑手机制的海洋差异
 
@@ -68,3 +74,8 @@ description: 海上信号的代价可信度——沉没成本与绑手机制在�
 **How to apply**: 在分析中美危机中，应注意中国如何看待美国的航母部署——不是简单地认为"航母来了意味着美国会打"，而是观察到：正因为航母的低伤亡风险，美国更可能在实际冲突中使用它们。反之，中国也可能通过潜艇隐蔽信号传递"我已准备好"的信息。
 
 **跨簇链接**: [[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms]]（力量梯度损失与海军投射的限制）、[[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation]]（信号密集释放与即时军力优势）
+
+## 相关卡片
+
+- [[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms|距离的暴政（Tyranny of Distance）]] — 力量梯度损失与海军投射的限制
+- [[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation|实施过程——密集信号]] — 信号密集释放与即时军力优势

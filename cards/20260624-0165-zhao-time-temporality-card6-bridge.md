@@ -3,8 +3,13 @@ id: 20260624-0165-zhao-time-temporality-card6-bridge
 status: permanent
 created: 2026-06-24T15:58:10+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 鼎新, 德勒, 时间, 时间性, 权力, 20260622, 道家, card1, 四种]
+tags: [鼎新, 德勒兹, 时间, 时间性, 权力, 道家, card1, 四种]
+links:
+  - {id: 20260622-0061, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0071, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0064, reason: "正文内联引用，原句见正文"}
 aliases: ["zhao-time-temporality-card6-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：时间本体论的社会学建构与跨领域对话
@@ -57,3 +62,9 @@ aliases: ["zhao-time-temporality-card6-bridge"]
 ## 未竟的张力
 
 **国家作为分析单位的局限性**：赵鼎新的四种权力推导高度依赖"国家"作为政治权力的主要载体。在非国家行为体（跨国公司、NGO、网络组织）日益重要的当代，政治权力是否仍然具有"主宰性"？国家权力的"逐渐走强"趋势是否被"权势扩散"（唐永胜语）弱化？这可能是赵鼎新框架在IR领域应用时最需要检验的假设。
+
+## 相关卡片
+
+- [[20260622-0061-li-kelin-deleuze-time-ingest|李科林(2012) 时间的生命内涵]] — 正文内联引用，原句见正文
+- [[20260622-0071-smith-pure-form-time-three-syntheses|Daniel W. Smith]] — 正文内联引用，原句见正文
+- [[20260622-0064-mollison-eternal-return-deleuze-nietzsche|Mollison]] — 正文内联引用，原句见正文

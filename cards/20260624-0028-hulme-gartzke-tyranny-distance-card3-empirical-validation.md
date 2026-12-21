@@ -1,9 +1,16 @@
 ---
 tags: [hulme, 距离, 模型, 显著, CINC, 变量, 结果, 年份, 威慑, 效应]
+links:
+  - {id: 20260624-0035, reason: "即时军力优势而非总体国力决定威慑成败"}
+  - {id: 20260622-0074, reason: "感知与决心而非物质实力决定威慑可信度"}
+  - {id: 20260624-0029, reason: "回链：自我制造的困境——为什么美国明知距离有害仍持续远距离作战？"}
+aliases: ["实证验证——距离是预测美国军事结果的最佳变量"]
 id: 20260624-0028-hulme-gartzke-tyranny-distance-card3-empirical-validation
 status: permanent
 created: 2026-06-24T15:10:42+0800
 description: 距离是预测军事结果的最佳变量——多元有序probit回归验证、对时间/能力变量的优势
+source: {type: article, ref: "Hulme, M. P., & Gartzke, E. (2021). The Tyranny of Distance: Assessing and Explaining the Apparent Decline in U.S. Military Performance. *International Studies Quarterly*, 65(2), 542-550."}
+voice_passed: false
 ---
 # 实证验证——距离是预测美国军事结果的最佳变量
 
@@ -62,3 +69,9 @@ description: 距离是预测军事结果的最佳变量——多元有序probit�
 **How to apply**: CINC不显著这一发现对威慑理论有深刻含义——如果能力不能直接预测胜负，那么威慑成功与否更多取决于（a）对方对力量对比的**感知**和（b）双方**决心**的较量（这正是距离通过利益衰减机制发挥作用的地方）。这对延伸威慑可信度评估提供了计量依据。
 
 **跨簇链接**: [[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation]]（即时军力优势而非总体国力决定威慑成败）、[[20260622-0074-tang-reputation-cult-international-conflict]]（感知与决心而非物质实力决定威慑可信度）
+
+## 相关卡片
+
+- [[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation|实施过程——密集信号]] — 即时军力优势而非总体国力决定威慑成败
+- [[20260622-0074-tang-reputation-cult-international-conflict|唐世平 (2005/2023)]] — 感知与决心而非物质实力决定威慑可信度
+- [[20260624-0029-hulme-gartzke-tyranny-distance-card4-self-inflicted-paradox|自我制造的困境——为什么美国明知距离有害仍持续远距离作战？]] — 回链：自我制造的困境——为什么美国明知距离有害仍持续远距离作战？

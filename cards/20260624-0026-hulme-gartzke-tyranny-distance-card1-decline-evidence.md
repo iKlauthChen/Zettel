@@ -1,9 +1,16 @@
 ---
 tags: [hulme, 内战, MIDs, 美国, never, 衰退, 数据, 威慑, 美方, 衰减]
+links:
+  - {id: 20260624-0033, reason: "延伸威慑在远端的力量衰减问题"}
+  - {id: 20260622-0068, reason: "地缘位势的结构性压力与距离因素"}
+  - {id: 20260624-0029, reason: "回链：自我制造的困境——为什么美国明知距离有害仍持续远距离作战？"}
+aliases: ["美国军事绩效的衰减——数据证实不再能赢战争的直觉"]
 id: 20260624-0026-hulme-gartzke-tyranny-distance-card1-decline-evidence
 status: permanent
 created: 2026-06-24T15:10:18+0800
 description: 美国军事绩效衰退的系统证据——从MIDs和Uses of Force数据的双重验证
+source: {type: article, ref: "Hulme, M. P., & Gartzke, E. (2021). The Tyranny of Distance: Assessing and Explaining the Apparent Decline in U.S. Military Performance. *International Studies Quarterly*, 65(2), 542-550."}
+voice_passed: false
 ---
 # 美国军事绩效的衰减——数据证实"不再能赢战争"的直觉
 
@@ -42,3 +49,9 @@ description: 美国军事绩效衰退的系统证据——从MIDs和Uses of Forc
 **How to apply**: 在以"美国军事衰退"为讨论前提的任何分析中引用此文，可提供数据基础而非轶事证据。在威慑理论讨论中，此文暗示——即使用于国家间威慑，距离带来的绩效衰减也会显著影响威慑可信度。
 
 **跨簇链接**: [[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept]]（延伸威慑在远端的力量衰减问题）、[[20260622-0068-qin-tan-geostrategy-ingest]]（地缘位势的结构性压力与距离因素）
+
+## 相关卡片
+
+- [[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept|延伸—即时威慑：空间与时间两维交叉的威慑类型]] — 延伸威慑在远端的力量衰减问题
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 地缘位势的结构性压力与距离因素
+- [[20260624-0029-hulme-gartzke-tyranny-distance-card4-self-inflicted-paradox|自我制造的困境——为什么美国明知距离有害仍持续远距离作战？]] — 回链：自我制造的困境——为什么美国明知距离有害仍持续远距离作战？

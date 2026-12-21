@@ -1,9 +1,18 @@
 ---
 tags: [nathan, 中国, 全球化, 相互依赖, 安全, deterrence, 此文, 利益, security, 防扩散]
+links:
+  - {id: 20260622-0060, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0081, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0080, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0062, reason: "同题对照：全球化的脆弱性——相互脆弱性的六个维度"}
+  - {id: 20260624-0061, reason: "同题对照：全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力"}
+aliases: ["重新审视中国威胁"]
 id: 20260624-0063-nathan-scobell-globalization-security-card6-china-threat-conclusion
 status: permanent
 created: 2026-06-24T15:21:30+0800
 description: 重新审视中国威胁——全球化的约束效应：中国已成为现有秩序的利害攸关者
+source: {type: article, ref: "Nathan, A. J., & Scobell, A. (2013). Globalization as a Security Strategy: Power and Vulnerability in the 'China Model'. *Political Science Quarterly*, 128(3), 427-453."}
+voice_passed: false
 ---
 # 重新审视"中国威胁"——全球化的约束效应
 
@@ -63,3 +72,11 @@ description: 重新审视中国威胁——全球化的约束效应：中国已�
 **How to apply**: 在分析中美"脱钩"策略时，建议用此文与后来事件（中美贸易战/科技脱钩/COVID后全球化退潮）对比阅读——评估Nathan & Scobell的"相互依赖约束论"是否仍然成立。
 
 **跨簇链接**: [[20260622-0060-hu-bo-chen-grey-zone-strategy]]、[[20260622-0081-zhu-ning-copenhagen-school-security]]、[[20260622-0056-dibb-brabin-deterrence-denial-warning]]、[[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan]]
+
+## 相关卡片
+
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 正文内联引用，原句见正文
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 正文内联引用，原句见正文
+- [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 正文内联引用，原句见正文
+- [[20260624-0062-nathan-scobell-globalization-security-card5-vulnerabilities|全球化的脆弱性——相互脆弱性的六个维度]] — 同题对照：全球化的脆弱性——相互脆弱性的六个维度
+- [[20260624-0061-nathan-scobell-globalization-security-card4-power-gains|全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力]] — 同题对照：全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力

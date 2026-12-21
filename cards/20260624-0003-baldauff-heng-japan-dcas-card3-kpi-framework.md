@@ -1,9 +1,15 @@
 ---
 tags: [baldauff, KPI, RAA, ISA, ACSA, 日本, 约束力, 合作, 后勤, 运营]
+links:
+  - {id: 20260624-0033, reason: "同盟承诺可信度的制度基础"}
+  - {id: 20260622-0056, reason: "澳大利亚与日本防务合作的战略计算"}
+aliases: ["五维KPI评估框架——系统评估防卫合作协议的转化潜力"]
 id: 20260624-0003-baldauff-heng-japan-dcas-card3-kpi-framework
 status: permanent
 created: 2026-06-24T15:23:20+0800
 description: 五维KPI评估框架——政治/信任/经济工业/运营后勤/互操作性
+source: {type: article, ref: "Baldauff, N., & Heng, Y. K. (2023). Evaluating Japan's defense cooperation agreements and their transformative potential."}
+voice_passed: false
 ---
 # 五维KPI评估框架——系统评估防卫合作协议的转化潜力
 
@@ -52,3 +58,8 @@ KPI作为"定性指标"——不是量化测量，而是基于可观察和可验
 **How to apply**: KPI框架可应用于评估日本与印度/菲律宾/越南/德国等伙伴的DCA进展。例如，日本与印度于2020年签署ACSA（KPI 4）但尚无RAA（KPI 4升级版）——表明防务合作已达运营后勤层面但未到"准同盟"级别。
 
 **跨簇链接**: [[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept]]（同盟承诺可信度的制度基础）、[[20260622-0056-dibb-brabin-deterrence-denial-warning]]（澳大利亚与日本防务合作的战略计算）
+
+## 相关卡片
+
+- [[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept|延伸—即时威慑：空间与时间两维交叉的威慑类型]] — 同盟承诺可信度的制度基础
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 澳大利亚与日本防务合作的战略计算

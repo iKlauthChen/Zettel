@@ -1,9 +1,15 @@
 ---
 tags: [wang, 情感, 地缘, 方法, 第三人称, 第一人称, 方法论, 情动, 氛围]
+links:
+  - {id: 20260622-0058, reason: "隐喻图景分析的话语方法"}
+  - {id: 20260622-0081, reason: "安全化的言语行为分析"}
+aliases: ["情感地缘政治的方法论"]
 id: 20260624-0135-wang-zhu-emotional-geopolitics-card4-methodology
 status: permanent
 created: 2026-06-24T15:04:42+0800
 description: 情感地缘政治交叉研究的方法论——第一人称与第三人称的混合方法，启动效应范式与情动氛围分析
+source: {type: article, ref: "王敏, 朱竑 (2023). 情感地缘政治与心理学交叉研究的地理学逻辑. *地理科学*, 43(8), 1423-1432."}
+voice_passed: false
 ---
 # 情感地缘政治的方法论——"第一人称+第三人称"混合方法
 
@@ -61,3 +67,8 @@ description: 情感地缘政治交叉研究的方法论——第一人称与第�
 **How to apply**: 混合方法框架可直接应用于安全研究中的"威胁感知与情感"实证设计——例如用启动效应对被试进行内隐威胁偏好测量（第三人称），辅以深度访谈询问威胁感知的主观叙事（第一人称），并同时记录被试所在空间的特征（地缘环境维度）。
 
 **跨簇链接**: [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security]]（隐喻图景分析的话语方法）、[[20260622-0081-zhu-ning-copenhagen-school-security]]（安全化的言语行为分析）
+
+## 相关卡片
+
+- [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security|方菁 & 郭继荣 (2021)]] — 隐喻图景分析的话语方法
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 安全化的言语行为分析

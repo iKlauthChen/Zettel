@@ -17,9 +17,9 @@ aliases: ["关系主义内部的分形分化：位置与过程的复现性对偶
 
 ## 论题展开
 
-**一、学科地图的另一种画法。** 以"主义"（isms）为单位讲述 IR，预设一个学派存在全体成员同意的核心命题，由此产生充当会员识别口令的"核心原则"；这一预设源自对 Lakatos 与 Kuhn 的薄弱读法（pp.590–591）。Abbott（2001, 9）的"分形分化"（fractalization）显示学科并不如此运作：可携带的对偶区分在时间中、在不同层级上反复出现，学者借它把自己和自己的工作定位在局部有用的位置上。作者由此改写方法论处方——不找共识，找结构化的分歧：「presuming that theoretical aggregates consist of consensus core principles misleads us into looking for agreement where we ought to be looking instead for structured disagreement.」（p.591）
+**一、学科地图的另一种画法。** 以"主义"（isms）为单位讲述 IR，预设一个学派存在全体成员同意的核心命题，由此产生充当会员识别口令的"核心原则"；这一预设源自对 Lakatos 与 Kuhn 的薄弱读法（pp.590–591）。Abbott（2001, 9）的"分形分化"（fractalization）显示学科并不如此运作：可携带的对偶区分在时间中、在不同层级上反复出现，学者借它把自己和自己的工作定位在局部有用的位置上。作者由此改写方法论处方——不找共识，找结构化的分歧：“presuming that theoretical aggregates consist of consensus core principles misleads us into looking for agreement where we ought to be looking instead for structured disagreement.”（p.591）
 
-**二、分形在关系主义内部的具体形态。** 初始的"关系—属性"区分在关系主义内部复现，其形式即"位置 vs 过程"（position versus process）：所有参与者都已同意以关系为分析起点，争论转向把关系概念化与操作化为相对静态的纽带，还是相对动态的展演（performances）——「The position-versus-process dichotomy replays the initial relations–attributes distinction in a context in which all involved agree on relations as an analytical starting point.」（p.592）
+**二、分形在关系主义内部的具体形态。** 初始的"关系—属性"区分在关系主义内部复现，其形式即"位置 vs 过程"（position versus process）：所有参与者都已同意以关系为分析起点，争论转向把关系概念化与操作化为相对静态的纽带，还是相对动态的展演（performances）——“The position-versus-process dichotomy replays the initial relations–attributes distinction in a context in which all involved agree on relations as an analytical starting point.”（p.592）
 
 **三、类型学与它的限定。** 依此得到一张四格表（Table 1, p.594）：偏位置一侧安置关系现实主义、场域分析、静态社会网络分析；偏过程一侧安置实用主义、批判实践与展演性、动态网络建模。作者强调区分是相对的，多数研究同时含两类成分，只在侧重上分歧；研究社群甚至可以横跨格子（哥伦比亚学派即为例证，p.594）。
 

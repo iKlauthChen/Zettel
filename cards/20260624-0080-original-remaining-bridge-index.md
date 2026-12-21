@@ -3,8 +3,16 @@ id: 20260624-0080-original-remaining-bridge-index
 status: permanent
 created: 2026-06-24T18:00:00+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, ------, 安全, 桥接, 德勒, 机器, ---, Olancho, -------------, vs]
+tags: [安全, 桥接, 德勒兹, 机器, Olancho, vs]
+links:
+  - {id: 20260624-0138, reason: "A1类指向的已切卡成果"}
+  - {id: 20260622-0036, reason: "战争机器与国家装置的哲学基础"}
+  - {id: 20260624-0075, reason: "本索引的桥接目的地"}
+  - {id: 20260622-0060, reason: "平滑空间条目的IR应用"}
+  - {id: 20260622-0069, reason: "同题对照：20260622-0069-reid-war-machine-ingest"}
+  - {id: 20260624-0077, reason: "同题对照：事件、法律与安全条件的转换"}
 aliases: ["original-remaining-bridge-index"]
+voice_passed: false
 ---
 
 # 原始库未提炼笔记——IR/安全桥接索引
@@ -132,3 +140,5 @@ Bonta & Protevi笔记群——Deleuze作为复杂性理论奠基者。与Song、
 - [[20260622-0036-Reid论德勒兹的战争机器不是军队而是一种反抗国家捕获的思维和存在的游牧形式|Reid战争机器]] — 战争机器与国家装置的哲学基础
 - [[20260624-0075-original-batch4-surplus-security|剩余安全核心卡]] — 本索引的桥接目的地
 - [[20260622-0060-hu-bo-chen-grey-zone-strategy|灰色地带战略]] — 平滑空间条目的IR应用
+- [[20260622-0069-reid-war-machine-ingest|20260622-0069-reid-war-machine-ingest]] — 同题对照：20260622-0069-reid-war-machine-ingest
+- [[20260624-0077-original-batch5-event-security-law|事件、法律与安全条件的转换]] — 同题对照：事件、法律与安全条件的转换

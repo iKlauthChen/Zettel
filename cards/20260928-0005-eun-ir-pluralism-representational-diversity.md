@@ -8,6 +8,7 @@ links:
   - {id: 20260716-0042, reason: "Michel区分方法多元与本体论多元；与Eun对表征差异和本体论差异的区分相接"}
   - {id: 20260716-0037, reason: "Kamola把知识多元问题落到大学、学科划分与专业认证等再生产机制"}
   - {id: 20260928-0006, reason: "本卡的诊断引出'成为根茎式IR'的本体论替代方案"}
+  - {id: 20261209-0003, reason: "后续卡：Acharya 与 Buzan 的 Global IR 把多元限定为理论内部，可与本文的表征多元与本体论多元之分对照"}
 voice_passed: true
 aliases: ["IR的理论多元主要是表征多元", "数量多元不等于知识生产开放"]
 ---
@@ -29,3 +30,4 @@ Eun 的诊断是：IR 的理论数量持续增加，并不等于知识生产已�
 - [[20260716-0042-Michel2013-one-world-not-enough|Michel：一个世界不够]] — 方法论多元未必触及共享的本体论框架
 - [[20260716-0037-Kamola2020-decolonising-university|Kamola：去殖民大学]] — 知识生产的制度与学科条件
 - [[20260928-0006-eun-becoming-rhizomatic-territory-codes|成为根茎式 IR 的判据]] — 从诊断转入替代方案
+- [[20261209-0003-acharya-buzan-global-ir-pluralization-boundary|Global IR 的多元限于理论内部]] — 后续卡：Acharya 与 Buzan 把多元限定为理论内部，可与本文的表征多元与本体论多元之分对照

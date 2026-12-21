@@ -3,8 +3,13 @@ id: 20260624-0137-wang-zhu-emotional-geopolitics-card6-bridge
 status: permanent
 created: 2026-06-24T15:05:16+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 情感, 20260622, 地缘, security, 情动, 链接, 氛围, ingest, 维度]
+tags: [情感, 地缘, security, 情动, 链接, 氛围, ingest, 维度]
+links:
+  - {id: 20260622-0080, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0079, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0081, reason: "正文内联引用，原句见正文"}
 aliases: ["wang-zhu-emotional-geopolitics-card6-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：情感地缘政治在跨学科谱系中的位置
@@ -60,3 +65,9 @@ aliases: ["wang-zhu-emotional-geopolitics-card6-bridge"]
 **How to apply**: 在整合"情感"维度到安全研究/地缘政治分析时，此文提供了一条避免还原论（纯粹心理学）和避免空泛论（纯粹话语分析）的路径——"意识-身体-环境"三元框架是跨学科研究的方法论模板。
 
 **跨簇链接**: [[20260623-0018-saldanha-space-after-deleuze-ingest]]、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]、[[20260622-0080-zhang-security-sense-neglected-dimension]]、[[20260622-0079-yin-liu-national-security-personality-foundations]]、[[20260622-0068-qin-tan-geostrategy-ingest]]、[[20260622-0081-zhu-ning-copenhagen-school-security]]
+
+## 相关卡片
+
+- [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 正文内联引用，原句见正文
+- [[20260622-0079-yin-liu-national-security-personality-foundations|尹继武 & 刘颖哲 (2025)]] — 正文内联引用，原句见正文
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 正文内联引用，原句见正文

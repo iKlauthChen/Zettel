@@ -1,9 +1,17 @@
 ---
 tags: [liu, 威慑, 即时, 美国, 台海, 军力, 案例, 危机, 叙利亚, 苏联]
+links:
+  - {id: 20260622-0056, reason: "拒止威慑与A2/AD"}
+  - {id: 20260622-0060, reason: "台海灰色地带与美国模糊策略"}
+  - {id: 20260622-0068, reason: "威胁紧迫性与时间的战略性"}
+  - {id: 20260624-0040, reason: "回链：伊斯特万·迪查的反对——1914年7月7日的随机性微观事件"}
+aliases: ["历史案例验证与台海危机应用"]
 id: 20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan
 status: permanent
 created: 2026-06-24T15:06:23+0800
 description: 历史案例验证（1957叙利亚-土耳其/1961柏林）与台海危机中的延伸—即时威慑前景
+source: {type: article, ref: "刘霖炜, 葛汉文 (2024). 延伸—即时威慑理论：历史案例与当下意义. *世界经济与政治论坛*, (1), 43-64."}
+voice_passed: false
 ---
 # 历史案例验证与台海危机应用——1957叙利亚危机 & 1961柏林危机
 
@@ -65,3 +73,10 @@ description: 历史案例验证（1957叙利亚-土耳其/1961柏林）与台海
 **How to apply**: 用于构建台海危机的威慑情景——在不同场景下评估美国威慑成功的概率。核心问题是：美国在第一岛链的即时军力能否抵消解放军的地利优势？如果不能，美国是否还有动机启动延伸—即时威慑？
 
 **跨簇链接**: [[20260622-0056-dibb-brabin-deterrence-denial-warning]]（拒止威慑与A2/AD）、[[20260622-0060-hu-bo-chen-grey-zone-strategy]]（台海灰色地带与美国模糊策略）、[[20260622-0068-qin-tan-geostrategy-ingest]]（威胁紧迫性与时间的战略性）
+
+## 相关卡片
+
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 拒止威慑与A2/AD
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 台海灰色地带与美国模糊策略
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 威胁紧迫性与时间的战略性
+- [[20260624-0040-liu-micro-events-card2-tisza-case|伊斯特万·迪查的反对——1914年7月7日的随机性微观事件]] — 回链：伊斯特万·迪查的反对——1914年7月7日的随机性微观事件

@@ -4,10 +4,13 @@ status: permanent
 created: 2026-06-22T20:40:00+0800
 source: {type: article, ref: "王寅 (2002). 认知语言学的哲学基础：体验哲学. 外语教学与研究, 34(2): 82-89."}
 tags: [wang-yin, embodied-philosophy, cognitive-linguistics, lakoff, johnson, metaphor, embodied-mind]
+aliases: ["体验哲学——王寅论证认知语言学的哲学基础既不是经验主义也不是理性主义而是Lakoff"]
 links:
   - {id: 20260621-0491, reason: "体验哲学与conatus——两者都拒绝心身二元论，但路径不同：conatus是本体论驱动，体验哲学是认知机制"}
   - {id: 20260622-0024, reason: "可朽计算的身体嵌入——体验哲学的'心智的体验性'是可朽计算在认知语言学层面的对应"}
   - {id: 20260622-0016, reason: "性别差异能量的具身性——Jenkins论Eros/身体与体验哲学的身体感有共鸣"}
+  - {id: 20260622-0078, reason: "可朽计算"}
+  - {id: 20260622-0070, reason: "性别差异能量"}
 voice_passed: true
 ---
 
@@ -35,5 +38,7 @@ voice_passed: true
 ## 相关卡片
 
 - [[20260621-0491-拉康与德勒兹的反笛卡尔联盟以斯宾诺莎式conatus作为欲望和快感的本体论桥梁|link]] — 拉康-德勒兹桥梁
+- [[20260622-0024-可朽计算vs不朽计算意识不是抽象信息处理而是嵌入具体物理基质中的耗散过程|可朽计算 vs 不朽计算]] — 可朽计算的身体嵌入——体验哲学的'心智的体验性'是可朽计算在认知语言学层面的对应
+- [[20260622-0016-詹金斯论证性差异能量通过Rococo凯恩斯主义繁荣和当代根茎经济的历史谱系被资本主义挪用或压抑|性别差异能量通过Rococo、凯恩斯主义繁荣和当代根茎经济的三个历史谱系被资本主]] — 性别差异能量的具身性——Jenkins论Eros/身体与体验哲学的身体感有共鸣
 - [[20260622-0078-yang-objective-world-transcending-subjectivism|link]] — 可朽计算
 - [[20260622-0070-sheldahl-thomason-deleuze-foucault-time|link]] — 性别差异能量

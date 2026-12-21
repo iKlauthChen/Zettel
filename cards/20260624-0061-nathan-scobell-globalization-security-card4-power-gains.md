@@ -1,9 +1,19 @@
 ---
 tags: [nathan, 中国, 实力, 权力, 规则, 综合国力, 制度性, 国际, 全球化, 机制]
+links:
+  - {id: 20260622-0068, reason: "综合国力与地缘位势"}
+  - {id: 20260622-0074, reason: "声誉在制度中的积累与消耗"}
+  - {id: 20260624-0058, reason: "回链：全球化作为安全战略——中国从自给自足到相互依赖的战略转向"}
+  - {id: 20260624-0059, reason: "回链：'越陷越深以脱身'——加入WTO作为安全策略"}
+  - {id: 20260624-0060, reason: "回链：中国模式——有所保留的全球化：国家主导+市场机制+战略自主"}
+  - {id: 20260624-0063, reason: "回链：重新审视'中国威胁'——全球化的约束效应"}
+aliases: ["全球化的权力收益——经济影响力"]
 id: 20260624-0061-nathan-scobell-globalization-security-card4-power-gains
 status: permanent
 created: 2026-06-24T15:21:05+0800
 description: 全球化的权力收益——经济影响力/军事现代化/软实力/国际机制参与
+source: {type: article, ref: "Nathan, A. J., & Scobell, A. (2013). Globalization as a Security Strategy: Power and Vulnerability in the 'China Model'. *Political Science Quarterly*, 128(3), 427-453."}
+voice_passed: false
 ---
 # 全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力
 
@@ -61,3 +71,12 @@ description: 全球化的权力收益——经济影响力/军事现代化/软�
 **How to apply**: 权力的四维分析框架（经济/军事/软实力/制度性权力）可用于评估中国在特定危机场景（如台海/南海）中的整体实力投射能力。特别值得注意的是"制度性权力"维度——中国在国际机制中的合规记录和规则塑造力，可链接到"中国是否修正主义国家"的学术辩论。
 
 **跨簇链接**: [[20260622-0068-qin-tan-geostrategy-ingest]]（综合国力与地缘位势）、[[20260622-0074-tang-reputation-cult-international-conflict]]（声誉在制度中的积累与消耗）
+
+## 相关卡片
+
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 综合国力与地缘位势
+- [[20260622-0074-tang-reputation-cult-international-conflict|唐世平 (2005/2023)]] — 声誉在制度中的积累与消耗
+- [[20260624-0058-nathan-scobell-globalization-security-card1-thesis|全球化作为安全战略——中国从自给自足到相互依赖的战略转向]] — 回链：全球化作为安全战略——中国从自给自足到相互依赖的战略转向
+- [[20260624-0059-nathan-scobell-globalization-security-card2-wto-strategy|"越陷越深以脱身"——加入WTO作为安全策略]] — 回链：'越陷越深以脱身'——加入WTO作为安全策略
+- [[20260624-0060-nathan-scobell-globalization-security-card3-china-model|中国模式——有所保留的全球化：国家主导+市场机制+战略自主]] — 回链：中国模式——有所保留的全球化：国家主导+市场机制+战略自主
+- [[20260624-0063-nathan-scobell-globalization-security-card6-china-threat-conclusion|重新审视"中国威胁"——全球化的约束效应]] — 回链：重新审视'中国威胁'——全球化的约束效应

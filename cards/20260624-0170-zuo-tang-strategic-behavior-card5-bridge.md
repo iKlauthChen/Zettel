@@ -3,8 +3,15 @@ id: 20260624-0170-zuo-tang-strategic-behavior-card5-bridge
 status: permanent
 created: 2026-06-24T16:02:45+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 唐世平, 战略, card1, 评估, 阶段, 左希迎, 2012, 卡组, 行为]
+tags: [唐世平, 战略, card1, 评估, 阶段, 左希迎, 卡组, 行为]
+links:
+  - {id: 20260624-0144, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0091, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0126, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0115, reason: "同题对照：桥接卡：观念-行动-结果框架的元方法论定位"}
+  - {id: 20260624-0125, reason: "同题对照：桥接卡：唐世平国家安全环境系统理论的谱系定位"}
 aliases: ["zuo-tang-strategic-behavior-card5-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：战略行为分析框架的谱系定位
@@ -59,3 +66,11 @@ aliases: ["zuo-tang-strategic-behavior-card5-bridge"]
 - 不以"简约"为最高标准，而是以"理解"为目标
 - 不排斥历史方法，但要求多元方法的互补
 - 不满足于找出因素，而是追问因素在不同阶段的组合与机制
+
+## 相关卡片
+
+- [[20260624-0144-yang-complex-system-card2-four-subsystems|国际政治复合系统的四大要素系统]] — 正文内联引用，原句见正文
+- [[20260624-0091-qin-strategic-uncertainty-card1-core-thesis|战略不确定性与安全困境生成机制]] — 正文内联引用，原句见正文
+- [[20260624-0126-tang-yongsheng-grand-strategy-card1-core-thesis|大战略选择与军事思维创新]] — 正文内联引用，原句见正文
+- [[20260624-0115-tang-idea-action-outcome-card4-bridge|桥接卡：观念-行动-结果框架的元方法论定位]] — 同题对照：桥接卡：观念-行动-结果框架的元方法论定位
+- [[20260624-0125-tang-system-security-card6-bridge|桥接卡：唐世平国家安全环境系统理论的谱系定位]] — 同题对照：桥接卡：唐世平国家安全环境系统理论的谱系定位

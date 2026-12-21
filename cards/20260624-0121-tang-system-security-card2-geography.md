@@ -1,9 +1,16 @@
 ---
 tags: [tang, 地理, 安全, p.17, 地理环境, 屏障, 因素, 环境, 国家]
+links:
+  - {id: 20260624-0120, reason: "系列内互链"}
+  - {id: 20260624-0124, reason: "系列内互链"}
+  - {id: 20260701-0003, reason: "同题对照：地理学与大战略——Gray (1991)"}
+aliases: ["地理环境——国家安全环境最重要的决定因素"]
 id: 20260624-0121-tang-system-security-card2-geography
 status: permanent
 created: 2026-06-24T15:54:01+0800
 description: 唐世平2001论地理环境作为安全环境最重要决定因素及其与安全困境的关系
+voice_passed: false
+source: {type: article, ref: "唐世平《国家安全环境的系统理论》，《世界经济与政治》2001年第8期，第17、20页。", page: "第17、20页"}
 ---
 # 地理环境——国家安全环境最重要的决定因素
 
@@ -56,3 +63,4 @@ description: 唐世平2001论地理环境作为安全环境最重要决定因素
 
 - [[20260624-0120-tang-system-security-card1-core-thesis|卡1：核心论题]] — 系列内互链
 - [[20260624-0124-tang-system-security-card5-system-properties|卡5：系统性质]] — 系列内互链
+- [[20260701-0003-gray-geography-grand-strategy|地理学与大战略——Gray (1991)]] — 同题对照：地理学与大战略——Gray (1991)

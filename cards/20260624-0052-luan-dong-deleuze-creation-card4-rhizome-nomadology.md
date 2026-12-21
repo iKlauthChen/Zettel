@@ -1,9 +1,16 @@
 ---
-tags: [luan, 根茎, 领土, 德勒, 机械, 游牧, 社会, 欲望, vs, 解域]
+tags: [luan, 根茎, 领土, 德勒兹, 机械, 游牧, 社会, 欲望, vs, 解域]
+links:
+  - {id: 20260622-0069, reason: "战争机器与国家装置的详细分析"}
+  - {id: 20260623-0018, reason: "平滑空间/条纹空间"}
+  - {id: 20260624-0138, reason: "战争机器桥接至剩余安全"}
+aliases: ["根茎与游牧学——生成哲学的拓扑—政治维度"]
 id: 20260624-0052-luan-dong-deleuze-creation-card4-rhizome-nomadology
 status: permanent
 created: 2026-06-24T14:58:27+0800
 description: 根茎与游牧学——树木vs根茎的对立、三条线、国家装置与战争机械
+source: {type: article, ref: "栾栋 (2006). 德勒兹及其哲学创造. *世界哲学*, (4), 16-23."}
+voice_passed: false
 ---
 # 根茎与游牧学——生成哲学的拓扑—政治维度
 
@@ -58,3 +65,9 @@ description: 根茎与游牧学——树木vs根茎的对立、三条线、国�
 **How to apply**: 三条线模型可直接映射到安全研究和国际关系中的"结构/解域/危机边缘"分析；根茎vs树木可用于分析知识生产中的学科规训与跨学科逃亡线。"脱领土化"是德勒兹思想中被地理学、人类学、政治学借用最多的概念之一。
 
 **跨簇链接**: [[20260622-0069-reid-war-machine-ingest]]（战争机器与国家装置的详细分析）、[[20260623-0018-saldanha-space-after-deleuze-ingest]]（平滑空间/条纹空间）、[[20260624-0138-war-machine-bridge-surplus-security]]（战争机器桥接至剩余安全）
+
+## 相关卡片
+
+- [[20260622-0069-reid-war-machine-ingest|Reid(2003) Deleuze's War Machine]] — 战争机器与国家装置的详细分析
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 平滑空间/条纹空间
+- [[20260624-0138-war-machine-bridge-surplus-security|战争机器桥接卡——DG战争机器 vs 安全研究的战争机器]] — 战争机器桥接至剩余安全

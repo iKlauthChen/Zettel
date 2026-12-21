@@ -1,9 +1,16 @@
 ---
 tags: [tang, 行动, 社会, 结果, 认识论, 理性, 方法论, 个人主义, 选择, 局限]
+links:
+  - {id: 20260624-0112, reason: "系列内互链"}
+  - {id: 20260624-0115, reason: "系列内互链"}
+  - {id: 20261110-0001, reason: "后续卡：唐世平 2025 年要求 NCT 提供新解释，其判据与本卡对结构功能主义循环论证的批评同源"}
+aliases: ["对六大认识论立场的系统批评"]
 id: 20260624-0113-tang-idea-action-outcome-card2-epistemology-critique
 status: permanent
 created: 2026-06-24T16:17:33+0800
+source: {type: article, ref: "唐世平《观念、行动和结果：社会科学的客体和任务》，《世界经济与政治》2018年第5期", page: "42–51"}
 description: 唐世平2018对六大认识论立场的系统批评——科学实在主义视角
+voice_passed: false
 ---
 # 对六大认识论立场的系统批评
 
@@ -85,3 +92,4 @@ description: 唐世平2018对六大认识论立场的系统批评——科学实
 
 - [[20260624-0112-tang-idea-action-outcome-card1-core-thesis|卡1：核心论题]] — 系列内互链
 - [[20260624-0115-tang-idea-action-outcome-card4-bridge|卡4：桥接]] — 系列内互链
+- [[20261110-0001-nct-critique-and-snc-human-exception|唐世平 2025：NCT 的批评与 SNC 的人类例外辩护]] — 后续卡：唐世平 2025 年要求 NCT 提供新解释，其判据与本卡对结构功能主义循环论证的批评同源

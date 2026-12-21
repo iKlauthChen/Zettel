@@ -7,6 +7,7 @@ tags: [崇高, 美学, 安全, 国家, 协议, 情感]
 links:
   - {id: 20260715-0016, reason: "Biegon的想象转向——美学协议是安全想象的制度层面的扩展"}
   - {id: 20260716-0005, reason: "Baranzoni的情感治理——美学是情感的调制工具：崇高管理的是敬畏/恐惧的阈限"}
+  - {id: 20260716-0029, reason: "建筑的美学 = 物理中的崇高：国家身份的物质投射"}
 voice_passed: true
 aliases: ["Austin-Leander 2022 sublime aesthetics", "崇高美学与全球安全"]
 ---

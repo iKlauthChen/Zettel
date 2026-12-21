@@ -5,10 +5,11 @@ created: 2026-09-26T00:59:13+0800
 source: {type: article, ref: "Gellwitzki, C. Nicolai L. The positions of ontological (in)security in international relations: object relations, unconscious phantasies, and anxiety management. International Theory (2025): 1–33. doi:10.1017/S1752971924000125", page: "2–5, 9"}
 tags: [本体论安全, 元理论, giddens, oss, 概念混淆, 焦虑, 拉康, 存在主义, 回到根源]
 links:
-  - {id: 20260714-0002, reason: "同一篇文章的早期简版卡——本卡是其元理论诊断部分的展开"}
+  - {id: 20260926-0021, reason: "同一篇文章的早期简版卡——本卡是其元理论诊断部分的展开"}
   - {id: 20260715-0001, reason: "Eberle的拉康式幻象——'保留Giddens实质概念'的典型实例"}
   - {id: 20260713-0002, reason: "Vulović-Ejdus：本体论安全不可达——四立场对照中的一支"}
   - {id: 20260715-0012, reason: "Markland的'省的化'批判——同属'回到根源'但取径不同的元理论介入"}
+  - {id: 20260926-0024, reason: "同题对照：抑郁位置的正面：修补、内疚／羞愧是安全的指标，以及'促进本体论安全的实践'"}
 voice_passed: true
 aliases: ["后Giddens文献仍在用Giddens的概念", "本体论安全到底是什么"]
 ---
@@ -38,7 +39,9 @@ aliases: ["后Giddens文献仍在用Giddens的概念", "本体论安全到底是
 **一处需点明的性质。** "该问焦虑而非认同"本身就是一个实质承诺——它把本体论安全从一个**自我的状态**改成一个**关联的模式**。这是提议，不是澄清。清楚的写法应当是：本文提出本体论安全应当意指什么，并给出这样改的收益（一个可判方向的伦理判据），而非发现它一直意指什么。
 
 ## 相关卡片
-- [[20260714-0002-Gellwitzki2024-Kleinian-ontological-security|同一篇文章的早期简版卡]] — 本卡是其元理论诊断部分的展开
+
+- [[20260926-0021-gellwitzki-positions-security-insecurity-regression-is-insecurity|(不)安全即两个克莱因位置；并且：退行本身就是不安全，不是安全与不安全之间的空间]] — 本卡是其元理论诊断部分的展开
 - [[20260715-0001-Eberle2017-fantasy-ontological-security|Eberle：幻象与本体论安全]] — "保留 Giddens 实质概念"的典型实例
 - [[20260713-0002-Vulovic-Ejdus2024-objet-a-ontological-security|Vulović 与 Ejdus：对象 a]] — 四立场对照中的"不可达"一支
 - [[20260715-0012-Markland2026-provincialising-ontological-insecurity|Markland：省的化本体论不安全]] — 同属"回到根源"的另一条元理论介入
+- [[20260926-0024-gellwitzki-depressive-position-reparation-guilt-as-security|抑郁位置的正面：修补、内疚／羞愧是安全的指标，以及"促进本体论安全的实践"]] — 同题对照：抑郁位置的正面：修补、内疚／羞愧是安全的指标，以及'促进本体论安全的实践'

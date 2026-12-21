@@ -1,9 +1,14 @@
 ---
 tags: [tang, 安全, 非传统, 攻防, p.18, 因素, 环境, 唐世平, 阻吓, 防御]
+links:
+  - {id: 20260622-0058, reason: "隐喻与反恐情报"}
+aliases: ["国际结构、军事技术与非传统安全因素"]
 id: 20260624-0019-tang-system-security-card4-structure-tech-nontraditional
 status: permanent
 created: 2026-06-24T15:54:17+0800
 description: 唐世平2001论国际结构/军事技术/非传统安全三因素及其互动
+voice_passed: false
+source: {type: article, ref: "唐世平《国家安全环境的系统理论》，《世界经济与政治》2001年第8期，第18—20页。", page: "第18—20页"}
 ---
 # 国际结构、军事技术与非传统安全因素
 
@@ -56,3 +61,7 @@ description: 唐世平2001论国际结构/军事技术/非传统安全三因素�
 **Why:** 这三因素+地理+国家间相互作用=五因素构成了唐世平系统理论的完整变量集。其中，国际结构是最容易被高估的因素，军事技术是最容易被低估的因素，非传统安全是最容易被误读的因素。
 
 **How to apply:** 评估安全环境时注意三因素的权重——国际结构不过高，军事技术不过低，非传统安全不孤立对待。与[[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security]]（隐喻与反恐情报）交叉——唐世平的非传统安全"转化为传统安全"判断与方菁&郭继荣的隐喻图景（将非传统安全问题通过犯罪/战争隐喻转化为国家安全议题）形成"系统条件—语义机制"互补。
+
+## 相关卡片
+
+- [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security|方菁 & 郭继荣 (2021)]] — 隐喻与反恐情报

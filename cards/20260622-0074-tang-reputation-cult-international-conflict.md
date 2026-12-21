@@ -1,9 +1,16 @@
 ---
 tags: [tang, 声誉, 决心, 崇拜, 唐世平, 政治家, 行为, 无政府, 信誉, 谈判]
+links:
+  - {id: 20260622-0080, reason: "张清敏安全感"}
+  - {id: 20260622-0068, reason: "秦立志-谭皓宇地缘位势"}
+  - {id: 20260622-0056, reason: "Dibb 拒止威慑"}
+aliases: ["唐世平 (2005/2023)"]
 id: 20260622-0074-tang-reputation-cult-international-conflict
 status: permanent
 created: 2026-06-22T17:32:09+0800
 description: 唐世平 2005/2023 声誉、声誉崇拜与国际冲突 切卡
+source: {type: article, ref: "英文版 Security Studies 2005，中译本《国家安全论坛》2023 年第 3 期"}
+voice_passed: false
 ---
 # 唐世平 (2005/2023) ——声誉、声誉崇拜与国际冲突
 
@@ -122,3 +129,9 @@ Dibb 报告中多次讨论的"决心声誉"和"威慑可信度"正是唐世平�
 
 **→ [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security]]（方菁-郭继荣隐喻图景）**：
 "声誉崇拜"本身通过特定隐喻框架（战争隐喻、道德隐喻中的"声誉"修辞）在政治话语中被再生产。政治家利用"捍卫国家信誉""不能软弱"等隐喻，将"声誉"问题安全化，这与方菁五类隐喻中"道德隐喻"的"极化/妖魔化"机制直接对应。
+
+## 相关卡片
+
+- [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 张清敏安全感
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 秦立志-谭皓宇地缘位势
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — Dibb 拒止威慑

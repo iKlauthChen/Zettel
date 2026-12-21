@@ -1,9 +1,16 @@
 ---
 tags: [song, 复杂, 非线性, 复杂性, 吸引, 稳定, 学派, 敏感性, 初值, 奇怪]
+links:
+  - {id: 20260623-0015, reason: "复杂系统与德勒兹的吸引子映射"}
+  - {id: 20260624-0048, reason: "空间系统的复杂性与涌现"}
+  - {id: 20260623-0019, reason: "dialetheism与奇怪吸引子的逻辑类比——既稳定又不稳定"}
+aliases: ["复杂系统的定义与六项基本特征"]
 id: 20260624-0105-song-complexity-science-card2-complex-systems
 status: permanent
 created: 2026-06-24T15:36:25+0800
 description: 复杂系统的定义、分类与六项基本特征——非线性/开放性/初值敏感/奇怪吸引/自相似
+source: {type: article, ref: "宋学锋 (2003). 复杂性、复杂系统与复杂性科学. *中国科学基金*, (5), 262-269."}
+voice_passed: false
 ---
 # 复杂系统的定义与六项基本特征
 
@@ -75,3 +82,9 @@ description: 复杂系统的定义、分类与六项基本特征——非线性/
 **How to apply**: 国际体系可以被视为复杂系统——非线性（小事件→大后果）、初值敏感性（历史偶然事件的放大效应）、奇怪吸引性（国际体系有长期极化趋势但无法精确预测何时转型）。这些特征直接挑战了IR中线性因果性的基本假设。
 
 **跨簇链接**: [[20260623-0015-bonta-protevi-geophilosophy-ingest-2]]（复杂系统与德勒兹的吸引子映射）、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]（空间系统的复杂性与涌现）、[[20260623-0019-shores-logic-deleuze-ingest]]（dialetheism与奇怪吸引子的逻辑类比——既稳定又不稳定）
+
+## 相关卡片
+
+- [[20260623-0015-bonta-protevi-geophilosophy-ingest-2|4 张原子卡]] — 复杂系统与德勒兹的吸引子映射
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 空间系统的复杂性与涌现
+- [[20260623-0019-shores-logic-deleuze-ingest|9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌]] — dialetheism与奇怪吸引子的逻辑类比——既稳定又不稳定

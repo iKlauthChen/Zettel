@@ -6,15 +6,13 @@ source:
   type: article
   ref: "Lieberman, Elli. 'Why Deterrence Failed on October 7, 2023?' Strategic Assessment 28, no. 2 (July 2025)"
 tags: [deterrence, credibility, land-maneuver, conversion-problem, coercion, asymmetric-warfare]
+aliases: ["陆地机动解决了累积威慑无法解决的可信性问题"]
 entities: [Elli Lieberman, James Fearon, Thomas Schelling, Israel, Hamas]
 links:
-  - id: 20260626-1134
-  - id: 20260716-0001-Mercer1996-reputation-irreducible
-    relation: support
-    reason: "Mercer声誉不可归因——可信度的不可观察性与声誉的不可归因性共享认识论结构" 
-    reason: "本卡展开核心论题中'为什么陆地机动而非累积威慑解决可信性问题'的机制"
-  - id: 20260626-1138
-    reason: "过度延伸陷阱是陆地机动策略必须配套的约束条件"
+  - {id: 20260626-1134, reason: ""}
+  - {id: 20260716-0001-Mercer1996-reputation-irreducible, reason: "本卡展开核心论题中'为什么陆地机动而非累积威慑解决可信性问题'的机制"}
+  - {id: 20260626-1138, reason: "过度延伸陷阱是陆地机动策略必须配套的约束条件"}
+  - {id: 20260624-0096, reason: "正文内联引用，原句见正文"}
 voice_passed: true
 ---
 
@@ -32,13 +30,7 @@ voice_passed: true
 
 ## 我的判断
 
-Lieberman 拒绝了一个广泛接受的理论前提即"累积威慑(Tit-for-Tat + 惩罚 + 拒止)的递进使用最终会转化为战略威慑稳定"。他借 Fearon 的"选择效应"论证指出：**一旦一般威慑已经失败(表明挑战者高度有动机)，危机阶段的昂贵信号恰恰是最不可能有效的**。这颠倒了边际主义者的因果链。
-
-他进一步提出陆地机动的两重机制：(1) **物质层面**——迫使非国家行为体从隐匿中现身，丧失其不对称优势；(2) **主体间层面**——通过"示范"击败而非"告知"成本，重建国家使用武力的可信性。这与 Schelling 在 Arms and Influence 中提出的"先有 brute force 后有 coercion"的层级结构一致。
-
-关键是 Lieberman 明确区分了"costly signal"(危机阶段)和"decisive victory"(战争结果)——大多数威慑文献将两者混为一谈。这一区分在理论上的重要性不亚于国内学者秦立志提出的"不确定性→威胁预期→安全困境"因果链(参见 [[20260624-0096-qin-strategic-uncertainty-card6-strategic-stability|战略不确定性卡组]])：两者都揭示了一个使"信号-解读"模型失灵的机制性缺口。
-
-值得注意的是，Lieberman 的"机动作为可信性解决机制"在依赖强度/表现性本体论的安全理论（如德勒兹式"事件"安全条件转换，参见 [[20260622-1620-父亲之名的法律作为秩序原则而非仅仅是规范体系|link]]）中获得了另一种诠释潜力：机动不是传递信号，而是**创造了新的条件场域**，在事件层面重新配置了安全关系的内在结构。
+Lieberman 借 Fearon 的“选择效应”反转累积威慑的递进假设：一般威慑既已失败，说明挑战者高度有动机，此时昂贵信号反而最不可能有效。陆地机动有两重机制：物质上迫使非国家行为体从隐匿中现身、失去不对称优势；主体间上以“示范”击败而非“告知”成本重建可信性。关键是他区分危机阶段的 costly signal 与战争结果的 decisive victory，与 [[20260624-0096-qin-strategic-uncertainty-card6-strategic-stability|战略不确定性卡组]] 同揭“信号—解读”模型的缺口；在事件本体论中，机动不是传递信号，而是创造新条件场域，参见 [[20260622-1620-父亲之名的法律作为秩序原则而非仅仅是规范体系|link]]。
 
 ## 相关卡片
 

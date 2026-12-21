@@ -1,9 +1,16 @@
 ---
 tags: [tang, 战争, 军事力量, 运用, 永胜, 前移, 安全, 军事, 战略, 打赢]
+links:
+  - {id: 20260624-0146, reason: "路径调适与核禁忌"}
+  - {id: 20260624-0131, reason: "同题对照：桥接卡：中国特色安全道路与理论谱系定位"}
+  - {id: 20260624-0126, reason: "同题对照：大战略选择与军事思维创新——核心论题"}
+aliases: ["军事思维创新：重心前移"]
 id: 20260624-0129-tang-yongsheng-grand-strategy-card4-military-innovation
 status: permanent
 created: 2026-06-24T15:55:58+0800
 description: 唐永胜2020论军事思维创新——重心前移/非战争运用/海外行动
+voice_passed: false
+source: {type: article, ref: "唐永胜《大战略选择与军事思维创新》，《国际政治》2020年，第39—44页。", page: "第39—44页"}
 ---
 # 军事思维创新：重心前移、非战争运用与海外行动
 
@@ -67,3 +74,9 @@ description: 唐永胜2020论军事思维创新——重心前移/非战争运�
 **Why:** 唐永胜提出"重心前移"是对传统"打赢"思维的超越——在核时代和大国竞争时代，最有价值的军事能力不是打赢战争的能力，而是**预防战争、塑造态势的能力**。
 
 **How to apply:** 军事战略评估中区分"打赢能力"和"塑造能力"——后者包含预防/威慑/遏制/外交等多种非战争功能的整合。与[[20260624-0146-yang-complex-system-card4-path-adjustment-nuclear-taboo]]（路径调适与核禁忌）交叉——唐永胜的"重心前移"可视为核禁忌约束下军事战略的理性选择：既然战争越来越没有赢家，那就把能力投射到"战前"阶段。
+
+## 相关卡片
+
+- [[20260624-0146-yang-complex-system-card4-path-adjustment-nuclear-taboo|路径调适、核禁忌与复合系统变迁]] — 路径调适与核禁忌
+- [[20260624-0131-tang-yongsheng-grand-strategy-card6-bridge|桥接卡：中国特色安全道路与理论谱系定位]] — 同题对照：桥接卡：中国特色安全道路与理论谱系定位
+- [[20260624-0126-tang-yongsheng-grand-strategy-card1-core-thesis|大战略选择与军事思维创新——核心论题]] — 同题对照：大战略选择与军事思维创新——核心论题

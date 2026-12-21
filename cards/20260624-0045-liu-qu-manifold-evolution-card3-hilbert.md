@@ -1,9 +1,15 @@
 ---
 tags: [liu, 邻域, 拓扑, 流形, 公理, 希尔伯特, 平面, 欧氏, 连通, 公理化]
+links:
+  - {id: 20260624-0046, reason: "外尔的完成"}
+  - {id: 20260624-0048, reason: "作为拓扑构造的空间"}
+aliases: ["希尔伯特公理化：从邻域到拓扑结构的严格化"]
 id: 20260624-0045-liu-qu-manifold-evolution-card3-hilbert
 status: permanent
 created: 2026-06-24T14:54:28+0800
 description: 希尔伯特公理化与二维流形邻域定义：集合论催生的严格化
+source: {type: article, ref: "刘宇辉 & 曲安京 (2015). 流形概念的历史演变. *自然辩证法研究*, 31(5), 78-82."}
+voice_passed: false
 ---
 # 希尔伯特公理化：从邻域到拓扑结构的严格化
 
@@ -54,3 +60,8 @@ description: 希尔伯特公理化与二维流形邻域定义：集合论催生�
 **跨簇链接**: [[20260624-0046-liu-qu-manifold-evolution-card4-weyl]]（外尔的完成）、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]（作为拓扑构造的空间）
 
 > 参见：豪斯道夫 1914 年《集论基础》以邻域公理第一次定义拓扑空间。
+
+## 相关卡片
+
+- [[20260624-0046-liu-qu-manifold-evolution-card4-weyl|外尔：流形现代定义的确立]] — 外尔的完成
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 作为拓扑构造的空间

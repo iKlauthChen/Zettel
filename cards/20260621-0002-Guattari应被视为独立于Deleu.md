@@ -4,7 +4,13 @@ status: permanent
 created: 2026-06-21T12:05:00+0800
 source: {type: book, ref: "Segovia, Guattari Beyond Deleuze, Preface & Ch.4"}
 tags: [guattari, deleuze, authorship, intellectual-history]
-links: [{id: 20260621-0001, reason: "Guattari独立哲学家的地位与其中后期认知断裂直接相关——正是其后期本体论使他区别于Deleuze"}]
+aliases: ["Guattari 应被视为独立于 Deleuze 的哲学家"]
+links:
+  - {id: 20260621-0001, reason: "Guattari独立哲学家的地位与其中后期认知断裂直接相关——正是其后期本体论使他区别于Deleuze"}
+  - {id: 20260621-0016, reason: "Guattari认知断裂——独立哲学家的地位与后期本体论构建直接相关"}
+  - {id: 20260621-0003, reason: "Guattari的二元论本体论——区别于Deleuze一元论的根本哲学立场"}
+  - {id: 20260621-0009, reason: "DG截然不同的哲学谱系——谱系差异支撑独立性论断"}
+  - {id: 20260621-0014, reason: "Guattari对《什么是哲学》的手稿贡献——文献学证据"}
 voice_passed: true
 ---
 
@@ -22,6 +28,7 @@ Segovia 的核心主张之一是：Guattari 不仅是在 Deleuze 光环下的合
 
 ## 相关卡片
 
+- [[20260621-0001-Guattari的思想在1980年前后发|Guattari 的思想在 1980 年前后发生了"认知断裂"]] — Guattari独立哲学家的地位与其中后期认知断裂直接相关——正是其后期本体论使他区别于Deleuze
 - [[20260621-0016-deleuze-geophilosophy-ingest|link]] — Guattari认知断裂——独立哲学家的地位与后期本体论构建直接相关
 - [[20260621-0003-Guattari的本体论是二元论的与De|link]] — Guattari的二元论本体论——区别于Deleuze一元论的根本哲学立场
 - [[20260621-0009-Guattari与Deleuze选择了截|link]] — DG截然不同的哲学谱系——谱系差异支撑独立性论断

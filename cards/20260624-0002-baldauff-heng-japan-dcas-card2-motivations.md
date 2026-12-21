@@ -1,9 +1,15 @@
 ---
 tags: [baldauff, DCAs, 日本, 同盟, 安全, FOIP, 驱动, 盟友, 四重, 现代化]
+links:
+  - {id: 20260624-0037, reason: "日本在台海危机中的防务考量"}
+  - {id: 20260622-0081, reason: "安全化：FOIP作为构建安全共识的话语框架"}
+aliases: ["日本推动DCAs的四重驱动力"]
 id: 20260624-0002-baldauff-heng-japan-dcas-card2-motivations
 status: permanent
 created: 2026-06-24T15:23:10+0800
 description: 日本推动DCAs的四重驱动——军事现代化/威胁趋同/价值观社区/同盟保险
+source: {type: article, ref: "Baldauff, N., & Heng, Y. K. (2023). Evaluating Japan's defense cooperation agreements and their transformative potential."}
+voice_passed: false
 ---
 # 日本推动DCAs的四重驱动力
 
@@ -49,3 +55,8 @@ DCAs被嵌入FOIP框架。岸田文雄2023年在印度提出最新FOIP迭代—�
 **How to apply**: 四重驱动框架可用于评估日本与印度/菲律宾/德国/意大利等国的DCA谈判进展——不同伙伴对应不同的驱动力组合。对台湾而言，日本尚未与台湾签署任何DCA——驱动力框架可解释其中的约束因素（"一个中国"政策 vs 威胁感知+FOIP愿景）。
 
 **跨簇链接**: [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan]]（日本在台海危机中的防务考量）、[[20260622-0081-zhu-ning-copenhagen-school-security]]（安全化：FOIP作为构建安全共识的话语框架）
+
+## 相关卡片
+
+- [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan|历史案例验证与台海危机应用]] — 日本在台海危机中的防务考量
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 安全化：FOIP作为构建安全共识的话语框架

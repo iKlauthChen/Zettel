@@ -8,6 +8,8 @@ links:
   - {id: 20260714-0004, reason: "Bilgic的酷儿OSS——本文从后殖民方向补充了OSS的权力盲区批评"}
   - {id: 20260714-0005, reason: "Bilgic-Pilcher的后殖民地位焦虑——本文从情感多样性角度强化了同一批评"}
   - {id: 20260714-0009, reason: "Barnett-Zarakol的本质主义陷阱——Markland的诊断是本陷阱在OSS领域的具体表现"}
+  - {id: 20260926-0004, reason: "回链：中英关系主义对话的错位：争点从位置/过程转向'关系形态'"}
+  - {id: 20261209-0003, reason: "后续卡：Acharya 与 Buzan 的去地方化要理论越出产地，与本文把欧洲主张退回产地的省级化方向相反"}
 voice_passed: true
 aliases: ["Markland 2026 provincialising ontological insecurity", "谁的焦虑时代——去地方化本体论不安全"]
 ---
@@ -32,3 +34,5 @@ Markland（2026）对 OSS 的理论根基发起了一次后殖民批判——追
 - [[20260714-0004-Bilgic2025-queering-ontological-security|Bilgic的酷儿OSS]] — 权力盲区批评——Markland补充了情感地理的多样性维度
 - [[20260714-0005-Bilgic-Pilcher2023-postcolonial-status-anxiety|后殖民地位焦虑]] — 同一个批评家族——地位和焦虑都不是普遍的
 - [[20260714-0009-Barnett-Zarakol2023-essentialism-trap|Barnett-Zarakol的本质主义陷阱]] — Markland的诊断是OS领域的具体案例
+- [[20260926-0004-jackson-nexon-modalities-of-relations-china-dialogue|中英关系主义对话的错位：争点从位置/过程转向"关系形态"]] — 回链：中英关系主义对话的错位：争点从位置/过程转向'关系形态'
+- [[20261209-0003-acharya-buzan-global-ir-pluralization-boundary|Global IR 的去地方化]] — 后续卡：Acharya 与 Buzan 要理论越出产地，与本文把欧洲主张退回产地的省级化方向相反

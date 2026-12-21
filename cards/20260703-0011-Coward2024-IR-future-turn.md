@@ -11,6 +11,7 @@ links:
   - {id: 20260703-0014, reason: "四主题展开构成对IR未来议程的具体诊断"}
   - {id: 20260703-0015, reason: "Zevnik作为合作者的理论在场——虚空本体论是本卡未来转向的最深层哲学基础"}
   - {id: 20260621-0464, reason: "概念创造中的未来取向理论想象与本卡未来转向共享建构论前提"}
+  - {id: 20260623-1409, reason: "Benjamin的弥赛亚时间观提供了与本卡不同的另类时间政治"}
 voice_passed: true
 aliases: ["IR的未来转向：从回顾过去到展望未来", "Coward et al. RIS 2024 special issue introduction"]
 ---
@@ -32,8 +33,9 @@ Coward 等人在 RIS 50周年特刊导言中提出一个核心转向：IR学科�
 ## 相关卡片
 
 - [[20260703-0012-Coward2024-four-traditions-future|四种未来取向的传统]] — 四种传统是对本卡未来转向论的具体化展开
+- [[20260716-0052-Rengger2003-eternal-return-religion-IR|Rengger：宗教的永恒回归]] — IR未来的宗教时间性
 - [[20260703-0013-Coward2024-ontopolitics-temporal-frames|时间框架的本体政治]] — 本卡的时间政治论与Connolly本体政治互为理论前提
 - [[20260703-0014-Coward2024-four-themes-IR|未来50年全球政治的四个主题]] — 四主题是未来诊断的具体案例
+- [[20260703-0015-Zevnik-RIS2024-future-IR-perspective|Zevnik在未来IR中的立场]] — Zevnik作为合作者的理论在场——虚空本体论是本卡未来转向的最深层哲学基础
 - [[20260621-0464-概念创造的思想资源来自语言反思科学史的思维关系演进和面向未来的理论想象|概念创造与未来想象]] — 卡中"面向未来的理论想象"与本卡未来取向的认识论一致
 - [[20260623-1409-革命的任务不是改变世界而是改变时间本身|革命即改变时间]] — Benjamin的弥赛亚时间观提供了与本卡不同的另类时间政治
-- [[20260716-0052-Rengger2003-eternal-return-religion-IR|Rengger：宗教的永恒回归]] — IR未来的宗教时间性

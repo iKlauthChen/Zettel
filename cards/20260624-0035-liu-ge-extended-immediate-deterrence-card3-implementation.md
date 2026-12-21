@@ -1,9 +1,16 @@
 ---
 tags: [liu, 威慑, 即时, 进攻方, 对手, 战争, 军事力量, 军力, 坚定, 信号]
+links:
+  - {id: 20260622-0060, reason: "灰色地带策略对威慑信号的模糊化"}
+  - {id: 20260622-0056, reason: "预警时间与即时威慑的关系"}
+  - {id: 20260622-0068, reason: "战略假说与错误判断风险"}
+aliases: ["实施过程——密集信号"]
 id: 20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation
 status: permanent
 created: 2026-06-24T15:06:02+0800
 description: 延伸—即时威慑的三阶段实施过程——密集信号/即时军力优势/坚定而灵活策略与安全困境警示
+source: {type: article, ref: "刘霖炜, 葛汉文 (2024). 延伸—即时威慑理论：历史案例与当下意义. *世界经济与政治论坛*, (1), 43-64."}
+voice_passed: false
 ---
 # 实施过程——密集信号、即时军力优势与"坚定而灵活"的危机管理
 
@@ -62,3 +69,9 @@ description: 延伸—即时威慑的三阶段实施过程——密集信号/即
 **How to apply**: 三阶段框架可直接映射到台海危机场景分析——美国如何释放信号（军售/航行自由/高官访台）、如何塑造即时军力对比（航母部署/关岛-冲绳兵力调动）、如何在"坚定而灵活"之间摇摆（对华谈判尝试vs军事施压）。"安全困境陷阱"也可用于预测中美在台海危机的螺旋升级风险。
 
 **跨簇链接**: [[20260622-0060-hu-bo-chen-grey-zone-strategy]]（灰色地带策略对威慑信号的模糊化）、[[20260622-0056-dibb-brabin-deterrence-denial-warning]]（预警时间与即时威慑的关系）、[[20260622-0068-qin-tan-geostrategy-ingest]]（战略假说与错误判断风险）
+
+## 相关卡片
+
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 灰色地带策略对威慑信号的模糊化
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 预警时间与即时威慑的关系
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 战略假说与错误判断风险

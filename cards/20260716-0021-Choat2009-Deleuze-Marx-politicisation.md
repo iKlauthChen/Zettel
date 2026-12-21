@@ -6,6 +6,7 @@ source: {type: article, ref: "Choat, Simon. 'Deleuze, Marx and the Politicisatio
 tags: [德勒兹, 马克思, 哲学政治化, 革命]
 links:
   - {id: 20260621-0440, reason: "虚拟/现实——Marx为Deleuze的差异本体论提供社会历史内容"}
+  - {id: 20260716-0022, reason: "同一专辑，互补的分析：政治化 vs 概念分析"}
 voice_passed: true
 aliases: ["Choat 2009 Deleuze Marx politicisation", "德勒兹与马克思——哲学政治化"]
 ---
@@ -26,9 +27,8 @@ Choat 对"德勒兹式阅读 Marx"的阐述提供了一种关于"如何用概念
 
 ## 相关卡片
 
-- [[20260716-0022-Tynan2009-Marx-Anti-Oedipus|Tynan的AO马克思]] — 同一专辑，互补的分析：政治化 vs 概念分析
 - [[20260621-0440-Deleuze的本体论以虚拟替代可能用吸引子结构解释物质系统的创造性|虚拟/现实]] — Marx为差异哲学提供了社会历史内容
-
+- [[20260716-0022-Tynan2009-Marx-Anti-Oedipus|Tynan的AO马克思]] — 同一专辑，互补的分析：政治化 vs 概念分析
 ## 相关卡片
 
 - [[20260621-0440-Deleuze的本体论以虚拟替代可能用吸引子结构解释物质系统的创造性|虚拟/现实]] — Marx为差异理论提供了社会历史内容

@@ -4,9 +4,11 @@ status: permanent
 created: 2026-06-21T15:23:00+0800
 source: {type: book, ref: "Bonta & Protevi (2004). Deleuze and Geophilosophy, Notes to Introduction, pp. 202-203"}
 tags: [bonta, protevi, methodology, sign, threshold, deleuze, guattari, alloplastic-stratum]
+aliases: ["Bonta 和 Protevi 有意识地将符号从 DG 限制的顺势层扩展至无"]
 links:
   - {id: 20260621-0439, reason: "方法论选择的核心：符号作为物质临界阈值的扩展定义"}
   - {id: 20260621-0453, reason: "整体评估——Bonta/Protevi 在 DG 原著和实用化之间的张力"}
+  - {id: 20260621-0449, reason: "复杂性理论的本体论承诺与扩展符号概念的关联"}
 voice_passed: true
 ---
 

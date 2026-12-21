@@ -1,9 +1,16 @@
 ---
 tags: [song, 复杂性, 突现, 随机性, 随机, 行为, 确定, 复杂, 表象, 外延]
+links:
+  - {id: 20260623-0015, reason: "德勒兹作为复杂性理论奠基者"}
+  - {id: 20260622-0077, reason: "量子政治学与复杂性的交叉"}
+  - {id: 20260624-0048, reason: "复杂空间地理学的系统复杂性基础"}
+aliases: ["复杂性的概念辨析——从日常用语到科学定义"]
 id: 20260624-0104-song-complexity-science-card1-definitions
 status: permanent
 created: 2026-06-24T15:36:12+0800
 description: 复杂性的定义——系统内在元素非线性交互产生的行为无序性外在表象
+source: {type: article, ref: "宋学锋 (2003). 复杂性、复杂系统与复杂性科学. *中国科学基金*, (5), 262-269."}
+voice_passed: false
 ---
 # 复杂性的概念辨析——从日常用语到科学定义
 
@@ -53,3 +60,9 @@ description: 复杂性的定义——系统内在元素非线性交互产生的�
 **How to apply**: 在安全研究/IR中应用复杂性概念时需要遵循此文的界定：复杂性≠随机性≠模糊性。国际体系中的"突现行为"（如冷战突然结束、颜色革命等）应被理解为确定系统内主体相互作用的非预期结果，而非外部随机的冲击。
 
 **跨簇链接**: [[20260623-0015-bonta-protevi-geophilosophy-ingest-2]]（德勒兹作为复杂性理论奠基者）、[[20260622-0077-wu-quantum-turn-political-science]]（量子政治学与复杂性的交叉）、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]（复杂空间地理学的系统复杂性基础）
+
+## 相关卡片
+
+- [[20260623-0015-bonta-protevi-geophilosophy-ingest-2|4 张原子卡]] — 德勒兹作为复杂性理论奠基者
+- [[20260622-0077-wu-quantum-turn-political-science|吴冠军 (2024)]] — 量子政治学与复杂性的交叉
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 复杂空间地理学的系统复杂性基础

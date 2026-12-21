@@ -3,8 +3,13 @@ id: 20260624-0057-marklund-kjellen-geopolitics-soft-power-card2-bridge
 status: permanent
 created: 2026-06-24T16:25:07+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, Kjell, 地缘, ------, 卡组, 德勒, 地缘政治学, ----------, 案例, 话语]
+tags: [Kjell, 地缘, 卡组, 德勒兹, 地缘政治学, 案例, 话语]
+links:
+  - {id: 20260624-0022, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0147, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0157, reason: "正文内联引用，原句见正文"}
 aliases: ["marklund-kjellen-geopolitics-soft-power-card2-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：Kjellén地缘政治学的当代回响
@@ -57,3 +62,9 @@ Marklund（2015）的Kjellén重读揭示了：
 2. **"硬-软"二分是误导性的**：两者是同一整体权力概念的不同工具
 3. **地缘政治想象的建构性**：战略空间不是给定的，而是通过科学/话语/想象构建的
 4. **小国的"地缘政治弱点"**：Kjellén的"生命政治"+文化输出策略——可以被视为"地缘政治剩余安全"的一种历史先例
+
+## 相关卡片
+
+- [[20260624-0022-hu-liu-geopolitical-intersubjectivity-card1-core-thesis|论地缘战略的主体间性]] — 正文内联引用，原句见正文
+- [[20260624-0147-yang-complex-system-card5-false-as-true|执假为真——国际政治复合系统中的虚假意象及其生产]] — 正文内联引用，原句见正文
+- [[20260624-0157-zhang-regionalization-securitization-card1-core-thesis|区域化与安全化悖论——核心论题]] — 正文内联引用，原句见正文

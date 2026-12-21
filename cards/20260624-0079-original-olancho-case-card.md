@@ -1,9 +1,17 @@
 ---
 tags: [original, 缠结, Olancho, 韧性, 嵌套, 安全, DG, 灰色, 治理, 案例]
+links:
+  - {id: 20260624-0144, reason: "杨思灵复合系统四要素"}
+  - {id: 20260624-0048, reason: "复杂空间地理学essay"}
+  - {id: 20260624-0158, reason: "同题对照：桥接卡：区域化与安全化悖论的谱系定位"}
+  - {id: 20260716-0033, reason: "同题对照：20260716-0033-Niang2022-space-geopolitical"}
+aliases: ["Olancho案例：空间缠结与韧性"]
 id: 20260624-0079-original-olancho-case-card
 status: permanent
 created: 2026-06-24T18:51:35+0800
 description: Bonta&Protevi的Olancho案例——DG制图学如何分析复杂空间的空间缠结与韧性
+source: {type: article, ref: "Bonta & Protevi (2004), *Deleuze and Geophilosophy*, Appendix, pp. 169-190."}
+voice_passed: false
 ---
 # Olancho案例：空间缠结与韧性
 
@@ -38,3 +46,10 @@ Olancho的空间缠结模型可以映射到至少三个安全分析的层面：
 **Why:** Olancho案例是DG文献中少数完整展示"大概念如何用于具体空间分析"的完整经验案例。它的"空间缠结→韧性"命题对分析边境安全、灰色地带和复合系统有直接的跨域价值。
 
 **How to apply:** 分析任何复杂的安全空间时，先识别当前的空间缠结状态（哪些空间系统在哪些层面上嵌套），然后评估其"缠结密度"——高密度意味着高韧性但低可治理性，低密度意味着线性可治理但脆弱。安全政策的目标不应是最大化可治理性（解除缠结），而是维持缠结密度在既有韧性又不至于完全不可治理的区间内。与[[20260624-0144-yang-complex-system-card2-four-subsystems]]（杨思灵复合系统四要素）交叉——缠结模型为复合系统的"系统间互动"提供了空间化描述。与[[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]（复杂空间地理学essay）对话——Olancho的缠结概念可以接入"从容器到事件"的空间批判中的"空间的事件性"这一命题：缠结不是容器的混合，而是事件的交错。
+
+## 相关卡片
+
+- [[20260624-0144-yang-complex-system-card2-four-subsystems|国际政治复合系统的四大要素系统]] — 杨思灵复合系统四要素
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 复杂空间地理学essay
+- [[20260624-0158-zhang-regionalization-securitization-card2-bridge|桥接卡：区域化与安全化悖论的谱系定位]] — 同题对照：桥接卡：区域化与安全化悖论的谱系定位
+- [[20260716-0033-Niang2022-space-geopolitical|20260716-0033-Niang2022-space-geopolitic]] — 同题对照：20260716-0033-Niang2022-space-geopolitical

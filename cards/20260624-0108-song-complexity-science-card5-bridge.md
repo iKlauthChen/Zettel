@@ -3,8 +3,13 @@ id: 20260624-0108-song-complexity-science-card5-bridge
 status: permanent
 created: 2026-06-24T15:37:12+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 复杂性, 科学, 复杂, 非线性, 德勒, 2003, 范式, 此文, 20260623]
+tags: [复杂性, 科学, 复杂, 非线性, 德勒兹, 范式, 此文]
+links:
+  - {id: 20260623-0015, reason: "Bonta & Protevi：德勒兹与地缘哲学"}
+  - {id: 20260624-0048, reason: "复杂空间地理学"}
+  - {id: 20260622-0077, reason: "吴冠军：政治学的量子转向"}
 aliases: ["song-complexity-science-card5-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：复杂性科学在思维谱系中的定位
@@ -65,3 +70,9 @@ Shores讨论的"纯粹生成悖论"和dialetheism（真矛盾主义）在复杂�
 **How to apply**: 在跨领域写作（如将复杂性理论引入安全研究）中，此文可作为"复杂性科学导论"的引用来源——特别是复杂性的定义（非线性交互→无序性表象）、复杂系统的六项特征、以及复杂性作为"第三次科学革命"的定位。
 
 **跨簇链接**: [[20260623-0015-bonta-protevi-geophilosophy-ingest-2]]、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]、[[20260622-0077-wu-quantum-turn-political-science]]、[[20260623-0019-shores-logic-deleuze-ingest]]、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge]]
+
+## 相关卡片
+
+- [[20260623-0015-bonta-protevi-geophilosophy-ingest-2|4 张原子卡]] — Bonta & Protevi：德勒兹与地缘哲学
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 复杂空间地理学
+- [[20260622-0077-wu-quantum-turn-political-science|吴冠军 (2024)]] — 吴冠军：政治学的量子转向

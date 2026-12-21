@@ -4,12 +4,14 @@ status: permanent
 created: 2026-06-21T13:10:00+0800
 source: {type: book, ref: "Segovia, Guattari Beyond Deleuze, full"}
 tags: [guattari, segovia, summary, index]
+aliases: ["Segovia《Guattari Beyond Deleuze》的核心论纲"]
 links:
   - {id: 20260621-0001, reason: "认知断裂是全书的组织性论点"}
   - {id: 20260621-0002, reason: "Guattari作为独立哲学家的主张是全书的政治性论点"}
   - {id: 20260621-0004, reason: "混沌本体论是全书的核心哲学贡献"}
   - {id: 20260621-0011, reason: "开放性作为间隔是全书最独创的解释"}
   - {id: 20260621-0010, reason: "对思辨实在论和新唯物论的超越是当代意义所在"}
+  - {id: 20260621-0016, reason: "Guattari认知断裂——认知断裂是全书的组织性论点"}
 voice_passed: true
 ---
 
@@ -37,7 +39,9 @@ Segovia 这本书是对英语 Guattari 研究的重大贡献——它在文献�
 
 ## 相关卡片
 
-- [[20260621-0016-deleuze-geophilosophy-ingest|link]] — Guattari认知断裂——认知断裂是全书的组织性论点
+- [[20260621-0001-Guattari的思想在1980年前后发|Guattari 的思想在 1980 年前后发生了"认知断裂"]] — 认知断裂是全书的组织性论点
+- [[20260621-0002-Guattari应被视为独立于Deleu|Guattari 应被视为独立于 Deleuze 的哲学家，其思想的原创性、深度]] — Guattari作为独立哲学家的主张是全书的政治性论点
 - [[20260621-0004-Guattari定义存在为一致性的调制|link]] — 存在是一致性的调制——混沌本体论是全书的核心哲学贡献
 - [[20260621-0011-Guattari将开放性思考为间隔間ma|link]] — 开放性作为间隔——开放性作为间隔是全书最独创的阐释
 - [[20260621-0010-Guattari的哲学同时超越了思辨实在|link]] — 超越思辨实在论和新唯物论——对实在论和新唯物论的超越是当代意义所在
+- [[20260621-0016-deleuze-geophilosophy-ingest|link]] — Guattari认知断裂——认知断裂是全书的组织性论点

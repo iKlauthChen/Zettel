@@ -8,6 +8,7 @@ links:
   - {id: 20260715-0023, reason: "Luzecky的Aion/Chronos——DG的历史哲学要求时间从Chronos(编年)转向Aion(事件)"}
   - {id: 20260715-0018, reason: "Hom的时间转向陷阱——DG的历史哲学直接回应了'断裂时刻'陷阱：事件不是断裂而是生成"}
   - {id: 20260716-0003, reason: "Mutabdžija的巴尔干——DG的历史哲学是地理哲学的互补：历史层=时间中的地层"}
+  - {id: 20260715-0022, reason: "DG历史哲学为\"时间差\"提供了本体论基础：历史不是固定的过去，而是可被重新操作的事件"}
 voice_passed: true
 aliases: ["Bell 2008 DG philosophy of history", "DG的历史哲学——历史被解构为事件的生成"]
 ---

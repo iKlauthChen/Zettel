@@ -8,6 +8,7 @@ links:
   - {id: 20260621-0481, reason: "剩余快感——享乐的窃取是剩余快感的零和化版本：他者享有了本应属于我们的快感"}
   - {id: 20260713-0002, reason: "Vulović-Ejdus的对象a——享乐的窃取是对象a在叙事层面的操作机制"}
   - {id: 20260624-0075, reason: "剩余安全——享乐的窃取解释了剩余如何从结构效应转化为叙事驱力"}
+  - {id: 20260713-0007, reason: "P2指标\"享乐窃取的叙事再生产\"正是本卡的核心内容"}
 voice_passed: true
 aliases: ["theft of enjoyment in security discourse", "享乐窃取的安全话语机制"]
 ---
@@ -32,5 +33,5 @@ aliases: ["theft of enjoyment in security discourse", "享乐窃取的安全话�
 
 - [[20260621-0481-剩余快感不是快感的剩余而是通过认同和接受象征秩序所获得的痛苦欢乐|剩余快感]] — 享乐的窃取是剩余快感的零和化版本；两者共享同一个缺乏结构
 - [[20260713-0002-Vulovic-Ejdus2024-objet-a-ontological-security|对象a与本体论安全]] — 享乐的窃取解释了对象a如何从"空的容器"转化为具体的他者化叙事
-- [[20260713-0007-paranoid-repetition-coding-reshaping|偏执型重复与编码重塑]] — P2指标"享乐窃取的叙事再生产"正是本卡的核心内容
 - [[20260624-0075-original-batch4-surplus-security|剩余作为跨域理论模型]] — 主人话语公式中a的位置——享乐的窃取是该公式在叙事层面的运作
+- [[20260713-0007-paranoid-repetition-coding-reshaping|偏执型重复与编码重塑]] — P2指标"享乐窃取的叙事再生产"正是本卡的核心内容

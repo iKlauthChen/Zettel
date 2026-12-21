@@ -3,8 +3,13 @@ id: 20260624-0025-hu-lu-critical-geopolitics-card2-bridge
 status: permanent
 created: 2026-06-24T16:29:17+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, ------, 胡志丁陆, 地缘, 地缘政治学, 2016, 批判, 间性, card1, 大道]
+tags: [胡志丁陆, 地缘, 地缘政治学, 批判, 间性, card1, 大道]
+links:
+  - {id: 20260624-0100, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0086, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0006, reason: "正文内联引用，原句见正文"}
 aliases: ["hu-lu-critical-geopolitics-card2-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：批判地缘政治学的谱系定位

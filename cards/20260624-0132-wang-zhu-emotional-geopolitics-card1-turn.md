@@ -1,9 +1,15 @@
 ---
 tags: [wang, 情感, 地缘, 日常生活, 日常, 力量, 理性, 地理, 话语, 局限]
+links:
+  - {id: 20260622-0080, reason: "安全感的日常经验维度"}
+  - {id: 20260623-0018, reason: "具身空间与情动/affect"}
+aliases: ["地缘政治的情感转向"]
 id: 20260624-0132-wang-zhu-emotional-geopolitics-card1-turn
 status: permanent
 created: 2026-06-24T15:04:16+0800
 description: "地缘政治的\"情感转向\"——从理性叙事到日常情感力量，对古典地缘政治的情感缺位批判"
+source: {type: article, ref: "王敏, 朱竑 (2023). 情感地缘政治与心理学交叉研究的地理学逻辑. *地理科学*, 43(8), 1423-1432."}
+voice_passed: false
 ---
 # 地缘政治的"情感转向"——反理性、个体化、日常生活化
 
@@ -50,3 +56,8 @@ description: "地缘政治的\"情感转向\"——从理性叙事到日常情�
 **How to apply**: 用于理解人文地理学中"情感转向"的动机与局限——特别是有助于在安全研究中解释为什么"威胁感知"不能简化为客观威胁评估，因为情感是嵌入日常生活空间的身体经验。
 
 **跨簇链接**: [[20260622-0080-zhang-security-sense-neglected-dimension]]（安全感的日常经验维度）、[[20260623-0018-saldanha-space-after-deleuze-ingest]]（具身空间与情动/affect）
+
+## 相关卡片
+
+- [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 安全感的日常经验维度
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 具身空间与情动/affect

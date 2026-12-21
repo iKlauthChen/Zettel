@@ -1,9 +1,15 @@
 ---
 tags: [baldauff, KPI, 日本, 防务, 日澳, ACSA, 合作, 签署, RAA]
+links:
+  - {id: 20260624-0037, reason: "台海危机中日本-澳大利亚协同的可能性"}
+  - {id: 20260622-0056, reason: "澳大利亚拒止威慑战略中的日本角色"}
+aliases: ["日澳防务合作——从备忘录到RAA的增量路径"]
 id: 20260624-0004-baldauff-heng-japan-dcas-card4-australia-case
 status: permanent
 created: 2026-06-24T15:23:31+0800
 description: 日澳防务合作——从2003年备忘录到RAA的增量转型，潜艇失败案例的教训
+source: {type: article, ref: "Baldauff, N., & Heng, Y. K. (2023). Evaluating Japan's defense cooperation agreements and their transformative potential."}
+voice_passed: false
 ---
 # 日澳防务合作——从备忘录到RAA的增量路径
 
@@ -49,3 +55,8 @@ JASDF航空开发与测试联队与澳大利亚飞机研发部合作两年 → �
 **How to apply**: 日澳案例可作为"同盟外安全合作深度"的基准——其他伙伴（印度/菲律宾/德国）的DCA进展可参照此路径评估。RAA是目前最高水平（KPI 4的天花板），但军种级互操作（KPI 5）展示了突破空间。
 
 **跨簇链接**: [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan]]（台海危机中日本-澳大利亚协同的可能性）、[[20260622-0056-dibb-brabin-deterrence-denial-warning]]（澳大利亚拒止威慑战略中的日本角色）
+
+## 相关卡片
+
+- [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan|历史案例验证与台海危机应用]] — 台海危机中日本-澳大利亚协同的可能性
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 澳大利亚拒止威慑战略中的日本角色

@@ -1,9 +1,17 @@
 ---
 tags: [nathan, WTO, 国际, 中国, 越陷越深, 成员, 加入, 保守派, 体系, 嵌入]
+links:
+  - {id: 20260622-0081, reason: "规则体系作为安全化机制"}
+  - {id: 20260622-0060, reason: "经济灰色地带：规则框架内的竞争"}
+  - {id: 20260624-0062, reason: "同题对照：全球化的脆弱性——相互脆弱性的六个维度"}
+  - {id: 20260624-0061, reason: "同题对照：全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力"}
+aliases: ["越陷越深以脱身——加入WTO作为安全策略"]
 id: 20260624-0059-nathan-scobell-globalization-security-card2-wto-strategy
 status: permanent
 created: 2026-06-24T15:20:42+0800
 description: 越陷越深以脱身：加入WTO作为安全策略——嵌入规则的代价与收益
+source: {type: article, ref: "Nathan, A. J., & Scobell, A. (2013). Globalization as a Security Strategy: Power and Vulnerability in the 'China Model'. *Political Science Quarterly*, 128(3), 427-453."}
+voice_passed: false
 ---
 # "越陷越深以脱身"——加入WTO作为安全策略
 
@@ -47,3 +55,10 @@ WTO成员身份的战略功能：
 **How to apply**: 这个悖论对于理解中国当前在面对西方"脱钩"威胁时的策略有直接意义：中国可能选择更深嵌入全球体系（如加入CPTPP、推动RCEP、申请加入更多国际机制），而不是退缩。不是因为天真，而是因为"越陷越深以脱身"已被证明是一种有效的安全策略。
 
 **跨簇链接**: [[20260622-0081-zhu-ning-copenhagen-school-security]]（规则体系作为安全化机制）、[[20260622-0060-hu-bo-chen-grey-zone-strategy]]（经济灰色地带：规则框架内的竞争）
+
+## 相关卡片
+
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 规则体系作为安全化机制
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 经济灰色地带：规则框架内的竞争
+- [[20260624-0062-nathan-scobell-globalization-security-card5-vulnerabilities|全球化的脆弱性——相互脆弱性的六个维度]] — 同题对照：全球化的脆弱性——相互脆弱性的六个维度
+- [[20260624-0061-nathan-scobell-globalization-security-card4-power-gains|全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力]] — 同题对照：全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力

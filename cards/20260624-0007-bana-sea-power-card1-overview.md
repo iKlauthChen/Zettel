@@ -1,9 +1,15 @@
 ---
 tags: [bana, 航母, 力量, 出云, 海上, 亚太, 海军, 区域, 投射, 此文]
+links:
+  - {id: 20260624-0014, reason: "海域军备竞赛的信号传递维度"}
+  - {id: 20260624-0027, reason: "力量投射的距离效应"}
+aliases: ["亚太航母竞赛——18艘平甲板舰的数字地图"]
 id: 20260624-0007-bana-sea-power-card1-overview
 status: permanent
 created: 2026-06-24T15:28:01+0800
 description: 亚太航母竞赛概览——18艘平甲板舰的数字地图（中国5/日本4/印度4/澳洲2/韩国2/泰国1）
+source: {type: article, ref: "Bana, S. (2015). Sea Power: The Rise of the Aircraft Carrier in the Asia-Pacific. *World Affairs*, 178(3), 43-50."}
+voice_passed: false
 ---
 # 亚太航母竞赛——18艘平甲板舰的数字地图
 
@@ -43,3 +49,8 @@ description: 亚太航母竞赛概览——18艘平甲板舰的数字地图（�
 **How to apply**: 此文的数据可作为2015年基准线，用于追踪至今（2026年）亚太海军力量的变化。重要：注意区分"直升机驱逐舰"（如日本出云级）和"真正航母"之间的界限——中国批评日本出云级是"伪装航母"突破了和平宪法。
 
 **跨簇链接**: [[20260624-0014-chao-cho-signaling-sea-card1-continentalism]]（海域军备竞赛的信号传递维度）、[[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms]]（力量投射的距离效应）
+
+## 相关卡片
+
+- [[20260624-0014-chao-cho-signaling-sea-card1-continentalism|IR的大陆主义偏见与亚太的海域特性]] — 海域军备竞赛的信号传递维度
+- [[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms|距离的暴政（Tyranny of Distance）]] — 力量投射的距离效应

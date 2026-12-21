@@ -1,9 +1,16 @@
 ---
 tags: [wang, 情感, 情动, 个体, 氛围, 集体, 具身, 国家主义, 地缘, 邂逅]
+links:
+  - {id: 20260622-0081, reason: "安全化中受众接受的舆论基础"}
+  - {id: 20260623-0018, reason: "情动/affect与空间氛围"}
+  - {id: 20260624-0048, reason: "空间的多尺度结构"}
+aliases: ["情动氛围与情感国家主义"]
 id: 20260624-0136-wang-zhu-emotional-geopolitics-card5-affective-atmosphere-nationalism
 status: permanent
 created: 2026-06-24T15:04:51+0800
 description: 情动氛围与情感国家主义——集体情感的多尺度流动与政治效应
+source: {type: article, ref: "王敏, 朱竑 (2023). 情感地缘政治与心理学交叉研究的地理学逻辑. *地理科学*, 43(8), 1423-1432."}
+voice_passed: false
 ---
 # 情动氛围与情感国家主义——集体情感的尺度政治
 
@@ -61,3 +68,9 @@ Militz & Schurr 提出的概念：国家观念是人们在日常生活中通过*
 **How to apply**: 用于分析"威胁感知"如何在国家层面通过情动氛围营造（纪念仪式/战争电影/网络情感动员）从宏观向微观渗透。"情感国家主义"有助于解释安全化过程中情感不是附加效果而是核心驱动力——公民对国家安全的"直觉性"感受比理性分析更具行动力。
 
 **跨簇链接**: [[20260622-0081-zhu-ning-copenhagen-school-security]]（安全化中受众接受的舆论基础）、[[20260623-0018-saldanha-space-after-deleuze-ingest]]（情动/affect与空间氛围）、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge]]（空间的多尺度结构）
+
+## 相关卡片
+
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 安全化中受众接受的舆论基础
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 情动/affect与空间氛围
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 空间的多尺度结构

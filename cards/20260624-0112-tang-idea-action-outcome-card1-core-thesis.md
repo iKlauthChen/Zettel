@@ -77,4 +77,4 @@ aliases: ["唐世平 2018 观念行动结果", "三类客体及其本体论差�
 
 - [[20261019-0001-quasi-cause-surface-diagnosis-vs-tang-causal-mechanism|准原因是表面诊断，机制解释是深度因果]] — 本卡的巴斯卡式深度本体论与机制定义，是与德勒兹准原因不可通约的一端；对方只能作诊断，不能作机制产出
 - [[20260624-0115-tang-idea-action-outcome-card4-bridge|唐世平框架的元方法论定位]] — 同一批切卡的桥接卡，安置本卡在三部曲中的位置
-- [[20260624-0166-zuo-tang-strategic-behavior-card1-core-thesis|左希迎、唐世平：战略行为四阶段]] — 正文已引作「行动」客体的方法匹配实例，此处补为正式链接
+- [[20260624-0166-zuo-tang-strategic-behavior-card1-core-thesis|左希迎、唐世平：战略行为四阶段]] — 正文已引作“行动”客体的方法匹配实例，此处补为正式链接

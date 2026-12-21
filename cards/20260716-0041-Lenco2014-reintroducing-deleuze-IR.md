@@ -9,6 +9,7 @@ links:
   - {id: 20260716-0004, reason: "Abrahams的装配地理学——Lenco预见了十年前被Abrahams实现的新的装配解读"}
   - {id: 20260621-0440, reason: "虚拟/现实——同一本体论是Lenco倡导的核心概念"}
   - {id: 20260716-0035, reason: "Mnatsakanyan的安全装配——Lenco十年前的号召在此被实现"}
+  - {id: 20260714-0009, reason: "Lenco对国家实体化的批判提供了最根本的哲学基础"}
 voice_passed: true
 aliases: ["Lenco 2014 re-introducing Deleuze IR", "第一次德勒兹在IR的引入——从修辞到本体论"]
 ---

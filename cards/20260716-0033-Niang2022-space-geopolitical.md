@@ -8,6 +8,7 @@ links:
   - {id: 20260621-0453, reason: "Bonta-Protevi的地球哲学——Niang从去殖民角度补充了'什么是空间'的政治性"}
   - {id: 20260716-0003, reason: "Mutabdžija的巴尔干——共享的空间多重性:巴尔干层叠↔萨赫勒的多重重叠空间"}
   - {id: 20260715-0012, reason: "Markland的去地方化——Niang的去殖民空间批判 = OSS去地方化的空间版本"}
+  - {id: 20260624-0079, reason: "回链：Olancho案例：空间缠结与韧性"}
 voice_passed: true
 aliases: ["Niang 2022 space geopolitical", "空间的去殖民——萨赫勒的替代空间观"]
 ---
@@ -29,3 +30,4 @@ Niang 的空间去殖民批判为 DG 的地理哲学提供了一个来自去殖�
 - [[20260621-0453-BontaProtevi这本书的独特贡献是把DG地理哲学从隐喻变为可操作的分析框架但其过度依赖DeLanda解读是一个局限|Bonta-Protevi地理哲学]] — DG地理哲学的空间多重性——Niang从去殖民/非洲视角对其进行检验
 - [[20260716-0003-Mutabdzija2022-Balkan-geophilosophy|Mutabdžija的巴尔干]] — 空间层叠的欧洲版本 vs Sahel的流动空间版本
 - [[20260715-0012-Markland2026-provincialising-ontological-insecurity|Markland的去地方化]] — 空间的安全编码↔焦虑的安全编码：共同的去殖民逻辑
+- [[20260624-0079-original-olancho-case-card|Olancho案例：空间缠结与韧性]] — 回链：Olancho案例：空间缠结与韧性

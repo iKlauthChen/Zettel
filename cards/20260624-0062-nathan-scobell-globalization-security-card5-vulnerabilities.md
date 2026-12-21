@@ -1,9 +1,20 @@
 ---
 tags: [nathan, 脆弱性, 中国, 相互, 安全, 六维, 非传统, 就业, 维度, 全球]
+aliases: ["全球化的相互脆弱性有六个维度"]
+links:
+  - {id: 20261029-0008, reason: "后续卡：把相互脆弱性用于矿产与供应链的单向去风险批评"}
+  - {id: 20260622-0058, reason: "非传统安全的隐喻框架——相互脆弱性的另一条表述"}
+  - {id: 20260622-0056, reason: "经济相互依赖作为模糊威慑——脆弱性的战略用途"}
+  - {id: 20260624-0058, reason: "回链：全球化作为安全战略——中国从自给自足到相互依赖的战略转向"}
+  - {id: 20260624-0059, reason: "回链：'越陷越深以脱身'——加入WTO作为安全策略"}
+  - {id: 20260624-0060, reason: "回链：中国模式——有所保留的全球化：国家主导+市场机制+战略自主"}
+  - {id: 20260624-0063, reason: "回链：重新审视'中国威胁'——全球化的约束效应"}
 id: 20260624-0062-nathan-scobell-globalization-security-card5-vulnerabilities
 status: permanent
 created: 2026-06-24T15:21:17+0800
+source: {type: article, ref: "Nathan, Andrew J., and Andrew Scobell. Globalization as a Security Strategy: Power and Vulnerability in the China Model. Political Science Quarterly 128(3), 2013: 427-453.", page: "427-453"}
 description: 全球化的脆弱性——就业市场/商品/汇率/环境/公共卫生/网络空间的相互脆弱性
+voice_passed: false
 ---
 # 全球化的脆弱性——相互脆弱性的六个维度
 
@@ -61,3 +72,13 @@ description: 全球化的脆弱性——就业市场/商品/汇率/环境/公共
 **How to apply**: 六维框架可作为全面的"中国脆弱性评估"工具——在分析中美博弈时，不仅要看军事实力和GDP，还要看就业市场的政治敏感性、能源进口的地理集中度、汇率政策的外部依赖、环境溢出效应等非传统安全维度。这也解释了为什么"脱钩"对双方来说都极其痛苦且难以实现。
 
 **跨簇链接**: [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security]]（非传统安全的隐喻框架）、[[20260622-0056-dibb-brabin-deterrence-denial-warning]]（经济相互依赖作为模糊威慑）
+
+## 相关卡片
+
+- [[20261029-0008-economic-rear-and-attribution-as-collective-enunciation|经济后方与归因外交]] — 后续卡：把相互脆弱性用于矿产与供应链的单向去风险批评
+- [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security|方菁 & 郭继荣 (2021)]] — 非传统安全的隐喻框架——相互脆弱性的另一条表述
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 经济相互依赖作为模糊威慑——脆弱性的战略用途
+- [[20260624-0058-nathan-scobell-globalization-security-card1-thesis|全球化作为安全战略——中国从自给自足到相互依赖的战略转向]] — 回链：全球化作为安全战略——中国从自给自足到相互依赖的战略转向
+- [[20260624-0059-nathan-scobell-globalization-security-card2-wto-strategy|"越陷越深以脱身"——加入WTO作为安全策略]] — 回链：'越陷越深以脱身'——加入WTO作为安全策略
+- [[20260624-0060-nathan-scobell-globalization-security-card3-china-model|中国模式——有所保留的全球化：国家主导+市场机制+战略自主]] — 回链：中国模式——有所保留的全球化：国家主导+市场机制+战略自主
+- [[20260624-0063-nathan-scobell-globalization-security-card6-china-threat-conclusion|重新审视"中国威胁"——全球化的约束效应]] — 回链：重新审视'中国威胁'——全球化的约束效应

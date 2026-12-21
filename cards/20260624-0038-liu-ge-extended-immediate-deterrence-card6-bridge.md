@@ -3,8 +3,13 @@ id: 20260624-0038-liu-ge-extended-immediate-deterrence-card6-bridge
 status: permanent
 created: 2026-06-24T15:06:45+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 威慑, 20260622, 即时, 延伸, 进攻方, 威慑理论, 信号, deterrence, 拒止]
+tags: [威慑, 即时, 延伸, 进攻方, 威慑理论, 信号, deterrence, 拒止]
+links:
+  - {id: 20260622-0074, reason: "唐世平：声誉与国际冲突"}
+  - {id: 20260622-0056, reason: "Dibb & Brabin-Smith：拒止威慑与预警时间"}
+  - {id: 20260622-0060, reason: "胡波 & 陈相秒：灰色地带竞争"}
 aliases: ["liu-ge-extended-immediate-deterrence-card6-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：延伸—即时威慑在安全研究谱系中的位置
@@ -65,3 +70,9 @@ aliases: ["liu-ge-extended-immediate-deterrence-card6-bridge"]
 **How to apply**: 将延伸—即时威慑框架与声誉理论、拒止威慑、灰色地带策略、地缘位势等卡组对接，可以构建一个多维度、多层次的威慑分析谱系，适用于台海/南海/钓鱼岛等潜在冲突区域的威慑态势评估。
 
 **跨簇链接**: [[20260622-0074-tang-reputation-cult-international-conflict]]、[[20260622-0056-dibb-brabin-deterrence-denial-warning]]、[[20260622-0060-hu-bo-chen-grey-zone-strategy]]、[[20260622-0068-qin-tan-geostrategy-ingest]]、[[20260622-0080-zhang-security-sense-neglected-dimension]]、[[20260622-0079-yin-liu-national-security-personality-foundations]]、[[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept]]
+
+## 相关卡片
+
+- [[20260622-0074-tang-reputation-cult-international-conflict|唐世平 (2005/2023)]] — 唐世平：声誉与国际冲突
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — Dibb & Brabin-Smith：拒止威慑与预警时间
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 胡波 & 陈相秒：灰色地带竞争

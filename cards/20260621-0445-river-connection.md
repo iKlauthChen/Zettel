@@ -4,9 +4,11 @@ status: permanent
 created: 2026-06-21T04:45:00+0800
 source: {type: book, ref: "Bonta & Protevi (2004). Deleuze and Geophilosophy, Glossary: FLOW, pp. 87-88"}
 tags: [deleuze, guattari, flow, deterritorialization, capture, capitalism, state]
+aliases: ["河流的分析揭示了解码解域化流动的连接"]
 links:
   - {id: 20260621-0441, reason: "Flow的连接是逃逸线的集体加速，缀接是再捕获"}
   - {id: 20260621-0444, reason: "连接=解域化加速（一致性），缀接=再辖域化捕获（分层）"}
+  - {id: 20260621-0447, reason: "无器官身体与解域化实践"}
 voice_passed: true
 ---
 
@@ -31,4 +33,3 @@ DG 提出了分析流动的关键区分。在考察物质流（金钱、欲望�
 - [[20260621-0441-事件与逃逸线是物质系统敏感性与多元相遇产生创造性的两种机制|link]] — 事件/逃逸线的创造性机制
 - [[20260621-0444-分层与一致性是两种根本不同的系统模态前者同质冻结后者异质创造|link]] — 分层/一致性：与连接/缀接的对应关系
 - [[20260621-0447-面孔性是能指专制与主体激情交汇的抽象机器产生了白人的普遍标准面孔|link]] — 无器官身体与解域化实践
-

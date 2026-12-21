@@ -1,9 +1,15 @@
 ---
 tags: [chao, IR, 大陆, 亚太, 海上, 海洋, 海域, 陆地, 欧洲, 冲突]
+links:
+  - {id: 20260624-0048, reason: "空间观念的'平坦性'vs'非欧几里得性'"}
+  - {id: 20260623-0018, reason: "空间化与领域/领土的异质性"}
+aliases: ["IR的大陆主义偏见与亚太的海域特性"]
 id: 20260624-0014-chao-cho-signaling-sea-card1-continentalism
 status: permanent
 created: 2026-06-24T15:24:56+0800
 description: "IR的\"大陆主义\"偏见——亚太作为海洋区域需要重新思考信号传递与强制外交"
+source: {type: article, ref: "Chao, B. C., & Cho, H.-B. (2023). Security in the Asia-Pacific and signaling at sea. *International Relations of the Asia-Pacific*, 23(3), 511-539."}
+voice_passed: false
 ---
 # IR的"大陆主义"偏见与亚太的海域特性
 
@@ -51,3 +57,8 @@ IR理论已被批评为存在冷战和欧洲偏见——但作者进一步指出
 **How to apply**: 用于批判以欧洲大陆为中心的威慑理论、同盟理论、信号传递理论在印太区域的适用性。在分析台海危机/南海冲突/钓鱼岛争端时，应明确考虑海域特征如何改变了陆地基假设。
 
 **跨簇链接**: [[20260624-0048-liu-qu-manifold-evolution-card6-bridge]]（空间观念的"平坦性"vs"非欧几里得性"）、[[20260623-0018-saldanha-space-after-deleuze-ingest]]（空间化与领域/领土的异质性）
+
+## 相关卡片
+
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|liu-qu-manifold-evolution-card6-bridge]] — 空间观念的'平坦性'vs'非欧几里得性'
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 空间化与领域/领土的异质性

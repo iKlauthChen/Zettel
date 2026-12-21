@@ -52,5 +52,5 @@ Lebow 的战争动机理论是对现实主义（安全/利益驱动）和自由�
 ## 相关卡片
 
 - [[20260701-0008-yang-yuan-rise-concede-or-confront|20260701-0008-yang-yuan-rise-concede-or-confront]] — 杨原重视荣誉与地位作为竞争动机——与Lebow共享对安全困境的修正
-- [[20260701-0028-tang-shiping-social-evolution-key-concepts|20260701-0028-tang-shiping-social-evolution-key-concepts]] — 唐世平征服难度增大→战争性质转变——与Lebow的利益驱动力减弱呼应
 - [[20260716-0049-Lebow2005-power-persuasion-justice|Lebow2005：权力、说服与正义]] — 同一作者权力概念的希腊重构
+- [[20260701-0028-tang-shiping-social-evolution-key-concepts|20260701-0028-tang-shiping-social-evolution-key-concepts]] — 唐世平征服难度增大→战争性质转变——与Lebow的利益驱动力减弱呼应

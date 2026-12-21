@@ -3,8 +3,13 @@ id: 20260624-0006-baldauff-heng-japan-dcas-card6-conclusion-bridge
 status: permanent
 created: 2026-06-24T15:23:59+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, DCAs, 20260622, DCA, deterrence, 合作, 同盟, 安全, KPI, 盟友]
+tags: [DCAs, DCA, deterrence, 合作, 同盟, 安全, KPI, 盟友]
+links:
+  - {id: 20260622-0056, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0037, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0033, reason: "正文内联引用，原句见正文"}
 aliases: ["baldauff-heng-japan-dcas-card6-conclusion-bridge"]
+voice_passed: false
 ---
 
 # DCAs的评价、局限与跨谱系定位
@@ -59,3 +64,9 @@ aliases: ["baldauff-heng-japan-dcas-card6-conclusion-bridge"]
 **How to apply**: DCA-KPI框架可作为"印太安全合作深度"的基准测量工具。任何分析日本与某国安全关系进展的文章，都可以用五维KPI框架来定位当前阶段并预测下一步。
 
 **跨簇链接**: [[20260622-0056-dibb-brabin-deterrence-denial-warning]]、[[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept]]、[[20260622-0074-tang-reputation-cult-international-conflict]]、[[20260622-0060-hu-bo-chen-grey-zone-strategy]]
+
+## 相关卡片
+
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 正文内联引用，原句见正文
+- [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan|历史案例验证与台海危机应用]] — 正文内联引用，原句见正文
+- [[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept|延伸—即时威慑：空间与时间两维交叉的威慑类型]] — 正文内联引用，原句见正文

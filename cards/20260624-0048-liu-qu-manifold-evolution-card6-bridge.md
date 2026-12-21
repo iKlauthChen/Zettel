@@ -3,8 +3,13 @@ id: 20260624-0048-liu-qu-manifold-evolution-card6-bridge
 status: permanent
 created: 2026-06-24T14:55:10+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, 流形, 德勒, 多重性, 黎曼, 20260623, ingest, 拓扑, deleuze, 外尔]
+tags: [流形, 德勒兹, 多重性, 黎曼, ingest, 拓扑, deleuze, 外尔]
+links:
+  - {id: 20260623-0019, reason: "正文内联引用，原句见正文"}
+  - {id: 20260623-0020, reason: "正文内联引用，原句见正文"}
+  - {id: 20260623-0018, reason: "正文内联引用，原句见正文"}
 aliases: ["liu-qu-manifold-evolution-card6-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：流形概念史的思想谱系定位——从空间观念变革到哲学多重性
@@ -55,3 +60,9 @@ aliases: ["liu-qu-manifold-evolution-card6-bridge"]
 **How to apply**: 此卡作为桥接卡，在撰写空间哲学/空间政治/德勒兹研究时需要时引用。可用于论证（1）数学概念演变中的内在驱动力与外在驱动力辩证（高斯的地图 vs 黎曼的非欧几何危机）；（2）"局部/全局"结构在数学与社会科学中的通用性；（3）流形作为"多重可赋能基底"的思想模型如何跨越数学进入哲学和社会理论。
 
 **跨簇链接**: [[20260623-0018-saldanha-space-after-deleuze-ingest]]、[[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]]、[[20260623-0019-shores-logic-deleuze-ingest]]、[[20260624-0138-war-machine-bridge-surplus-security]]、[[20260623-0020-unwin-waste-space-ingest]]
+
+## 相关卡片
+
+- [[20260623-0019-shores-logic-deleuze-ingest|9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌]] — 正文内联引用，原句见正文
+- [[20260623-0020-unwin-waste-space-ingest|2 张原子卡，覆盖 Unwin 五重批判]] — 正文内联引用，原句见正文
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 正文内联引用，原句见正文

@@ -1,9 +1,15 @@
 ---
 tags: [baldauff, DCAs, 合作, 日本, 防务, 同盟, 签署, 协议, 安全, Heng]
+links:
+  - {id: 20260622-0056, reason: "澳大利亚安全策略中与日本合作的维度"}
+  - {id: 20260622-0060, reason: "安全合作体系的灰色地带"}
+aliases: ["日本防卫合作协议的激增"]
 id: 20260624-0001-baldauff-heng-japan-dcas-card1-puzzle
 status: permanent
 created: 2026-06-24T15:22:59+0800
 description: 日本防卫合作协议的激增——为何在日美同盟之外还要编织伙伴网络？
+source: {type: article, ref: "Baldauff, N., & Heng, Y. K. (2023). Evaluating Japan's defense cooperation agreements and their transformative potential: upgrading strategic partnerships with Australia and the UK. *International Relations of the Asia-Pacific*, 00, 1-33."}
+voice_passed: false
 ---
 # 日本防卫合作协议的激增——不在同盟之外找同盟，而用DCAs编织伙伴网络
 
@@ -42,3 +48,8 @@ DCAs = "建立日常防务合作制度框架的正式双边协议"（Kinne, 2018
 **How to apply**: DCAs框架可用于分析印太地区正在出现的"非盟国安全合作网络"——如AUKUS、Quad（四边安全对话）、美日澳防务合作等。DCAs的"增量升级"特征提示：不要以单一协议评估两国关系深度，而应考察DCAs的累积序列。
 
 **跨簇链接**: [[20260622-0056-dibb-brabin-deterrence-denial-warning]]（澳大利亚安全策略中与日本合作的维度）、[[20260622-0060-hu-bo-chen-grey-zone-strategy]]（安全合作体系的灰色地带）
+
+## 相关卡片
+
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 澳大利亚安全策略中与日本合作的维度
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 安全合作体系的灰色地带

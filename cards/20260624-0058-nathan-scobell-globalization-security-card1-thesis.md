@@ -1,9 +1,17 @@
 ---
 tags: [nathan, 自给自足, 安全, 相互依赖, 合法性, 中国, Scobell, 战略, 全球化]
+links:
+  - {id: 20260622-0081, reason: "安全化的经济维度"}
+  - {id: 20260622-0058, reason: "非传统安全的隐喻图景与'中国威胁'话语"}
+  - {id: 20260624-0061, reason: "同题对照：全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力"}
+  - {id: 20260624-0062, reason: "同题对照：全球化的脆弱性——相互脆弱性的六个维度"}
+aliases: ["全球化作为安全战略——中国从自给自足到相互依赖的战略转向"]
 id: 20260624-0058-nathan-scobell-globalization-security-card1-thesis
 status: permanent
 created: 2026-06-24T15:20:33+0800
 description: 全球化作为安全战略——从毛式自给自足到邓式改革开放的战略转向及其双重效应
+source: {type: article, ref: "Nathan, A. J., & Scobell, A. (2013). Globalization as a Security Strategy: Power and Vulnerability in the 'China Model'. *Political Science Quarterly*, 128(3), 427-453."}
+voice_passed: false
 ---
 # 全球化作为安全战略——中国从自给自足到相互依赖的战略转向
 
@@ -55,3 +63,10 @@ Nathan & Scobell 强调——中国领导人将全球化视为**安全战略**�
 **How to apply**: 用于分析中国当前在"脱钩"威胁下的策略选择——中国是否可能回到自给自足？Nathan & Scobell 暗示"不可能"：因为中国的权力和合法性已经深度嵌入全球化体系，退出成本高于忍耐成本。"中国越来越富有，其在航道安全、世界贸易和金融体制稳定中的利益越来越大"。
 
 **跨簇链接**: [[20260622-0081-zhu-ning-copenhagen-school-security]]（安全化的经济维度）、[[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security]]（非传统安全的隐喻图景与"中国威胁"话语）
+
+## 相关卡片
+
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 安全化的经济维度
+- [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security|方菁 & 郭继荣 (2021)]] — 非传统安全的隐喻图景与'中国威胁'话语
+- [[20260624-0061-nathan-scobell-globalization-security-card4-power-gains|全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力]] — 同题对照：全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力
+- [[20260624-0062-nathan-scobell-globalization-security-card5-vulnerabilities|全球化的脆弱性——相互脆弱性的六个维度]] — 同题对照：全球化的脆弱性——相互脆弱性的六个维度

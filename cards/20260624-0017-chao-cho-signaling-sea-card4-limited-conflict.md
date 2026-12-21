@@ -1,9 +1,15 @@
 ---
 tags: [chao, 灰色, 海警, 地带, 对手, 强制, 海洋, 升级, 平民, 准军事]
+links:
+  - {id: 20260622-0060, reason: "灰色地带竞争的海上维度"}
+  - {id: 20260624-0035, reason: "安全困境与升级控制"}
+aliases: ["海上有限冲突与灰色地带"]
 id: 20260624-0017-chao-cho-signaling-sea-card4-limited-conflict
 status: permanent
 created: 2026-06-24T15:25:31+0800
 description: 海上有限冲突——低平民伤亡优势被灰色地带策略复杂化，海警/民兵作为新型信号载体
+source: {type: article, ref: "Chao, B. C., & Cho, H.-B. (2023). Security in the Asia-Pacific and signaling at sea. *International Relations of the Asia-Pacific*, 23(3), 511-539."}
+voice_passed: false
 ---
 # 海上有限冲突与灰色地带——强制外交的海洋变异
 
@@ -59,3 +65,8 @@ Schelling (1966) 指出，国家可以通过施加暴力军事力量甚至参与
 **How to apply**: 用于分析南海（仁爱礁/黄岩岛）和东海（钓鱼岛）的灰色地带博弈——中国海警vs日本海保、中国民兵vs菲律宾渔船的冲突升级潜力。海警法的通过标志着中国从"模糊执法"转向"法律化强制"——这是灰色地带策略的制度化升级。
 
 **跨簇链接**: [[20260622-0060-hu-bo-chen-grey-zone-strategy]]（灰色地带竞争的海上维度）、[[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation]]（安全困境与升级控制）
+
+## 相关卡片
+
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 灰色地带竞争的海上维度
+- [[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation|实施过程——密集信号]] — 安全困境与升级控制

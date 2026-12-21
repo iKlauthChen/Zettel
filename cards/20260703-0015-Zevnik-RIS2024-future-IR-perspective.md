@@ -3,7 +3,7 @@ id: 20260703-0015-Zevnik-RIS2024-future-IR-perspective
 status: permanent
 created: 2026-07-03T15:10:00+0800
 source: {type: article, ref: "Coward, Martin, et al. 'On the horizon: The futures of IR.' Review of International Studies 50.3 (2024): 415-424. Zevnik as co-author."}
-tags: [zevnik, IR-theory, 国际关系理论, 未来, 本体论, 时间性, 拉康, 德勒兹, 政治主体性]
+tags: [Zevnik, IR-theory, 国际关系理论, 未来, 本体论, 时间性, 拉康, 德勒兹, 政治主体性]
 links:
   - {id: 20260703-0011, reason: "IR的未来转向——Zevnik的void ontology支撑着'存在不必然如此'的时间开放前提"}
   - {id: 20260703-0013, reason: "本体政治维度与Zevnik的核心命题——政治排斥是本体论承诺的后果——直接对接"}

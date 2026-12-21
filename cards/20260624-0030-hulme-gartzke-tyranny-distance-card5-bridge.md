@@ -2,10 +2,19 @@
 name: hulme-gartzke-tyranny-distance-card5-bridge
 id: 20260624-0030-hulme-gartzke-tyranny-distance-card5-bridge
 created: 2026-06-24T15:11:18+0800
-tags: [tyranny-of-distance, bridge, Hulme, Gartzke, military-performance, IR]
+tags: [tyranny-of-distance, bridge, hulme, Gartzke, military-performance, IR]
+links:
+  - {id: 20260624-0038, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0056, reason: "Dibb & Brabin-Smith：拒止威慑与预警时间"}
+  - {id: 20260622-0068, reason: "秦立志 & 谭皓宇：地缘位势"}
+  - {id: 20260703-0008, reason: "距离困境的经验量化"}
+  - {id: 20261022-0007, reason: "距离暴政在两战区情形下的极限版本：距离不只削弱一次投送，它禁止第二次投送；该卡另指出报告把一战动员的制度锁定与物理时延混为一谈。"}
+aliases: ["桥接卡：距离的暴政在安全研究谱系中的位置"]
 metadata: 
   node_type: memory
   originSessionId: 6c07cc0a-f306-4c03-9ebc-fa7bec582917
+source: {type: article, ref: "Hulme, M. P., & Gartzke, E. (2021). The Tyranny of Distance: Assessing and Explaining the Apparent Decline in U.S. Military Performance. *International Studies Quarterly*, 65(2), 542-550. 综合桥接。"}
+voice_passed: false
 ---
 
 # 桥接卡："距离的暴政"在安全研究谱系中的位置
@@ -75,6 +84,8 @@ metadata:
 
 ## 相关卡片
 
+- [[20260624-0038-liu-ge-extended-immediate-deterrence-card6-bridge|liu-ge-extended-immediate-deterrence-car]] — 正文内联引用，原句见正文
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — Dibb & Brabin-Smith：拒止威慑与预警时间
+- [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 秦立志 & 谭皓宇：地缘位势
 - [[20260703-0008-hart2026-rerouting-costs|南海中断后的绕行成本]] — 距离困境的经验量化
 - [[20261022-0007-homeland-defense-third-theater-force-swing|本土防御是第三战区]] — 距离暴政在两战区情形下的极限版本：距离不只削弱一次投送，它禁止第二次投送；该卡另指出报告把一战动员的制度锁定与物理时延混为一谈。
-

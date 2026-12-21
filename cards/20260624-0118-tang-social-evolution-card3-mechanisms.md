@@ -1,9 +1,16 @@
 ---
 tags: [tang, 征服, 机制, 现实主义, 国家, 进攻性, 困难性, 规范, 防御性, 主权]
+links:
+  - {id: 20260624-0035, reason: "征服成本计算与威慑可信度"}
+  - {id: 20260622-0081, reason: "主权规范与安全化的关系"}
+  - {id: 20261110-0003, reason: "后续卡：唐世平 2025 把本卡的不利选择与认知学习收进 SNC，并补上「社会权力维持有害生态位」一条"}
+aliases: ["从进攻性到防御性现实主义世界的四重转型机制"]
 id: 20260624-0118-tang-social-evolution-card3-mechanisms
 status: permanent
 created: 2026-06-24T15:41:43+0800
 description: 系统转型的四重机制——征服作为根本机制+不利选择/认知学习/主权民族主义三个辅助机制
+source: {type: article, ref: "唐世平 (2009). 国际政治的社会进化——从米尔斯海默到杰维斯. *当代亚太*, (4), 5-31."}
+voice_passed: false
 ---
 # 从进攻性到防御性现实主义世界的四重转型机制
 
@@ -64,3 +71,9 @@ description: 系统转型的四重机制——征服作为根本机制+不利选
 **How to apply**: 用于分析当前国际体系的未来演化方向——如果防御性现实主义世界是通过征服困难性和规范扩散建构的，那么新技术（如A2/AD、网络战、太空武器）可能改变征服的成本计算，而新规范（如"保护的责任"）可能挑战主权规范。中国在南海的人工岛礁建设和填海造地可视为改变"征服困难性"计算的尝试。
 
 **跨簇链接**: [[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation]]（征服成本计算与威慑可信度）、[[20260622-0081-zhu-ning-copenhagen-school-security]]（主权规范与安全化的关系）
+
+## 相关卡片
+
+- [[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation|实施过程——密集信号]] — 征服成本计算与威慑可信度
+- [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 主权规范与安全化的关系
+- [[20261110-0003-social-power-cumulative-effects-harmful-niches|唐世平 2025：社会权力与有害生态位的持存]] — 后续卡：唐世平 2025 把本卡的不利选择与认知学习收进 SNC，并补上「社会权力维持有害生态位」一条

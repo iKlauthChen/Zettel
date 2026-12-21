@@ -7,6 +7,8 @@ tags: [德勒兹, 时间, 永恒, 艾翁, 柯罗诺斯, 多重性, 本体生成]
 links:
   - {id: 20260715-0017, reason: "Hom的时机理论——Aion是'空的时间形式'的哲学基础，补充了Hom缺失的哲学深度"}
   - {id: 20260621-0440, reason: "Deleuze的虚拟/现实——Aion是虚拟的时间面，Chronos是现实化的时间"}
+  - {id: 20260715-0019, reason: "Aion中的\"永远后来\"是欲望时间的德勒兹版本"}
+  - {id: 20260715-0016, reason: "想象在Aion的层面运作"}
 voice_passed: true
 aliases: ["Luzecky 2022 Deleuze eternity", "德勒兹的永恒——Aion与Chronos"]
 ---

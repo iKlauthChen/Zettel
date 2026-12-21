@@ -1,9 +1,16 @@
 ---
-tags: [liu, 威慑, 即时, 延伸, 进攻方, 盟友, ---------, 维度, 保护国, 保护]
+tags: [liu, 威慑, 即时, 延伸, 进攻方, 盟友, 维度, 保护国, 保护]
+aliases: ["延伸—即时威慑：空间与时间两维交叉的威慑类型"]
+links:
+  - {id: 20260703-0004, reason: "延伸威慑可信度的物质基础"}
+  - {id: 20261029-0005, reason: "后续卡：延伸维度被组织化，即时维度的授权仍悬空"}
+  - {id: 20261029-0007, reason: "后续卡：时间承诺的可信度在领导人更替处显形"}
 id: 20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept
 status: permanent
 created: 2026-06-24T15:05:45+0800
+source: {type: article, ref: "刘霖炜, 葛汉文. 延伸—即时威慑理论：历史案例与当下意义[J]. 世界经济与政治论坛, 2024(1): 43-64.", page: "43-64"}
 description: 延伸—即时威慑的概念谱系——从延伸威慑(空间维度)与即时威慑(时间维度)的交叉中生成
+voice_passed: false
 ---
 # 延伸—即时威慑的概念谱系——时空交叉的独特威慑类型
 
@@ -64,3 +71,5 @@ description: 延伸—即时威慑的概念谱系——从延伸威慑(空间维
 ## 相关卡片
 
 - [[20260703-0004-hart2026-allies-strait-dependence|盟友的海峡依赖]] — 延伸威慑可信度的物质基础
+- [[20261029-0005-semiformal-network-order-not-outsourced|半正式网络]] — 后续卡：延伸维度被组织化，即时维度的授权仍悬空
+- [[20261029-0007-alliance-commitment-no-present-tense|承诺没有现在时]] — 后续卡：时间承诺的可信度在领导人更替处显形

@@ -3,8 +3,15 @@ id: 20260624-0021-gibbs-ussr-grand-strategy-card2-bridge
 status: permanent
 created: 2026-06-24T16:35:44+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, Gibbs, 战略, 案例, 苏联, card1, core, 阿富汗, 卡组, thesis]
+tags: [Gibbs, 战略, 案例, 苏联, card1, core, 阿富汗, 卡组, thesis]
+links:
+  - {id: 20260624-0012, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0086, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0139, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0020, reason: "同题对照：苏联有大战略吗？——重新解释阿富汗入侵"}
+  - {id: 20260624-0115, reason: "同题对照：桥接卡：观念-行动-结果框架的元方法论定位"}
 aliases: ["gibbs-ussr-grand-strategy-card2-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：苏联大战略争论的谱系定位
@@ -24,3 +31,11 @@ aliases: ["gibbs-ussr-grand-strategy-card2-bridge"]
 Gibbs（1987）的阿富汗案例对大战略理论研究提供了一个**方法论的纠正**——大战略研究容易犯的一个错误是"事后归因偏差"：因为结果上苏联入侵了阿富汗，所以推断入侵是长期计划的结果。Gibbs通过重建决策时间线（每一步都是对意外事件的反应）来反驳这一归因。
 
 这一纠正与你库中的方法论卡组直接共鸣——特别是[[20260624-0150-ye-tang-case-selection-card1-core-thesis|link]]中关于"选择性偏差"和"半负面案例"的讨论。
+
+## 相关卡片
+
+- [[20260624-0012-brooks-maritime-strategy-card1-core|海军力量与国家安全：美国海洋战略]] — 正文内联引用，原句见正文
+- [[20260624-0086-qin-land-maritime-card1-core-thesis|陆海复合型国家战略转型]] — 正文内联引用，原句见正文
+- [[20260624-0139-xu-time-strategic-goal-card1-core-thesis|时间维度与战略目标——核心论题]] — 正文内联引用，原句见正文
+- [[20260624-0020-gibbs-ussr-grand-strategy-card1-core|苏联有大战略吗？——重新解释阿富汗入侵]] — 同题对照：苏联有大战略吗？——重新解释阿富汗入侵
+- [[20260624-0115-tang-idea-action-outcome-card4-bridge|桥接卡：观念-行动-结果框架的元方法论定位]] — 同题对照：桥接卡：观念-行动-结果框架的元方法论定位

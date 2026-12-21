@@ -1,9 +1,16 @@
 ---
-tags: [chao, 信号, 平台, 潜艇, ---------, 成本, vs, 水下, 航母, 公开]
+tags: [chao, 信号, 平台, 潜艇, 成本, vs, 水下, 航母, 公开]
+links:
+  - {id: 20260624-0027, reason: "力量投射与平台选择"}
+  - {id: 20260622-0056, reason: "A2/AD如何影响不同平台的有效性"}
+  - {id: 20261022-0006, reason: "平台类型学之后的第二重约束：两个战区同时需要信号时，平台数量本身是零和的，平台类型解决不了\"发不发得出\"。"}
+aliases: ["平台特定的信号逻辑与水下外交"]
 id: 20260624-0018-chao-cho-signaling-sea-card5-platform-specific
 status: permanent
 created: 2026-06-24T15:25:42+0800
 description: 不同海军平台的信号含义差异与水下信号的特殊逻辑
+source: {type: article, ref: "Chao, B. C., & Cho, H.-B. (2023). Security in the Asia-Pacific and signaling at sea. *International Relations of the Asia-Pacific*, 23(3), 511-539."}
+voice_passed: false
 ---
 # 平台特定的信号逻辑与水下外交
 
@@ -69,4 +76,6 @@ description: 不同海军平台的信号含义差异与水下信号的特殊逻�
 
 ## 相关卡片
 
+- [[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms|距离的暴政（Tyranny of Distance）]] — 力量投射与平台选择
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — A2/AD如何影响不同平台的有效性
 - [[20261022-0006-nuclear-signaling-not-transferable-across-theaters|核信号不能跨战区通约]] — 平台类型学之后的第二重约束：两个战区同时需要信号时，平台数量本身是零和的，平台类型解决不了"发不发得出"。

@@ -12,6 +12,7 @@ links:
   - {id: 20260623-1603, reason: "层叠与双重分节——mechanosphere吸收所有层但不等同于去层化"}
   - {id: 20260623-1600, reason: "Saldanha引用本文的mechanosphere概念"}
   - {id: 20260703-0019, reason: "症候分析——人类世的'reverse transcription'是一种症候断裂"}
+  - {id: 20260703-0022, reason: "机械圈提供了一种比吸引子更激进的替代框架"}
 voice_passed: true
 aliases: ["Dukes 2016 mechanosphere", "机械圈概念谱系：德日进-莫诺-阿尔都塞-德勒兹"]
 ---
@@ -39,9 +40,10 @@ Dukes 追踪了"机械圈"（mechanosphere）的思想谱系——DG 在《千�
 ## 相关卡片
 
 - [[20260621-0453-BontaProtevi这本书的独特贡献是把DG地理哲学从隐喻变为可操作的分析框架但其过度依赖DeLanda解读是一个局限|Bonta/Protevi地理哲学]] — 机械圈是地理哲学的关键概念但被低估
-- [[20260623-1603-层叠与双重分节|层叠与双重分节]] — 机械圈吸收所有层，去层化的极限案例
-- [[20260623-1600-Saldanha|Saldanha的大圆筒]] — Saldanha 引用了本文的机械圈概念
-- [[20260703-0022-sustainable-alternative-attractor-bridge|替代秩序与吸引子]] — 机械圈提供了一种比吸引子更激进的替代框架
 - [[20260706-0001-continental-philosophy-complex-science-AI-bridge-prospects|欧陆哲学×复杂科学×AI]] — 机械圈的前沿延伸
 - [[20260709-0004-Shults2020-simulating-machines|Shults：模拟机器]] — 机械圈的计算机模拟验证
 - [[20260731-0001-orbis-spike-1610-colonial-genocide-as-geological-marker|Orbis 1610]] — 机械圈的地质学标记
+- [[20260623-1603-层叠与双重分节|层叠与双重分节]] — 机械圈吸收所有层，去层化的极限案例
+- [[20260623-1600-Saldanha|Saldanha的大圆筒]] — Saldanha 引用了本文的机械圈概念
+- [[20260703-0019-Zevnik2018-symptom-fantasy-Guantanamo|症候分析作为IR方法论]] — 症候分析——人类世的'reverse transcription'是一种症候断裂
+- [[20260703-0022-sustainable-alternative-attractor-bridge|替代秩序与吸引子]] — 机械圈提供了一种比吸引子更激进的替代框架

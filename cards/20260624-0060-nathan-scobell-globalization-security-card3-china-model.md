@@ -1,9 +1,17 @@
 ---
 tags: [nathan, 全球化, 中国, 国家, 援助, 战略, 经济, 控制, 能源, 模式]
+links:
+  - {id: 20260624-0037, reason: "经济深度相互依赖对威慑承诺的约束效应"}
+  - {id: 20260622-0060, reason: "经济联系作为灰色地带杠杆"}
+  - {id: 20260624-0062, reason: "同题对照：全球化的脆弱性——相互脆弱性的六个维度"}
+  - {id: 20260624-0061, reason: "同题对照：全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力"}
+aliases: ["中国模式——有所保留的全球化"]
 id: 20260624-0060-nathan-scobell-globalization-security-card3-china-model
 status: permanent
 created: 2026-06-24T15:20:53+0800
 description: 中国模式：有所保留的全球化——国家主导的市场经济与战略自主的维持
+source: {type: article, ref: "Nathan, A. J., & Scobell, A. (2013). Globalization as a Security Strategy: Power and Vulnerability in the 'China Model'. *Political Science Quarterly*, 128(3), 427-453."}
+voice_passed: false
 ---
 # 中国模式——有所保留的全球化：国家主导+市场机制+战略自主
 
@@ -63,3 +71,10 @@ description: 中国模式：有所保留的全球化——国家主导的市场�
 **How to apply**: 用于分析中国在面对西方"脱钩"压力时的制度韧性和战略选择弹性——中国模式既不是纯粹的国家资本主义也不是自由的市场经济，其混合性使中国比"纯市场经济"（如美国）或"纯计划指令经济"（如朝鲜）更有能力在全球化与安全自主之间导航。
 
 **跨簇链接**: [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan]]（经济深度相互依赖对威慑承诺的约束效应）、[[20260622-0060-hu-bo-chen-grey-zone-strategy]]（经济联系作为灰色地带杠杆）
+
+## 相关卡片
+
+- [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan|历史案例验证与台海危机应用]] — 经济深度相互依赖对威慑承诺的约束效应
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 经济联系作为灰色地带杠杆
+- [[20260624-0062-nathan-scobell-globalization-security-card5-vulnerabilities|全球化的脆弱性——相互脆弱性的六个维度]] — 同题对照：全球化的脆弱性——相互脆弱性的六个维度
+- [[20260624-0061-nathan-scobell-globalization-security-card4-power-gains|全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力]] — 同题对照：全球化的权力收益——经济影响力、军事现代化、软实力与制度性权力

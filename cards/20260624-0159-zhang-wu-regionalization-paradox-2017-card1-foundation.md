@@ -1,9 +1,16 @@
 ---
 tags: [zhang, 区域化, 安全, 同盟, 悖论, 动因, 认知, 区域, 收益]
+links:
+  - {id: 20260701-0029, reason: "区域化悖论的区域主义对话者"}
+  - {id: 20260926-0009, reason: "回链：桥接：区域化的收益是桥位——Paes 的守门人结构与张景全区域化与安全化悖论的对接"}
+  - {id: 20260624-0157, reason: "同题对照：区域化与安全化悖论——核心论题"}
+aliases: ["区域化与安全化悖论——首创论文"]
 id: 20260624-0159-zhang-wu-regionalization-paradox-2017-card1-foundation
 status: permanent
 created: 2026-06-24T16:22:14+0800
 description: 张景全吴昊2017区域化与安全化悖论首创论文——五动因+东北亚国家与同盟角色
+voice_passed: false
+source: {type: article, ref: "张景全、吴昊《区域化与安全化悖论：东北亚区域的国家与同盟角色》，《东北亚论坛》2017年第1期，第100—111页。", page: "第100—111页"}
 ---
 # 区域化与安全化悖论——首创论文
 
@@ -69,3 +76,5 @@ description: 张景全吴昊2017区域化与安全化悖论首创论文——五
 ## 相关卡片
 
 - [[20260701-0029-zhang-yunling-ideal-reality-regional-order|张蕴岭：理想与现实之间]] — 区域化悖论的区域主义对话者
+- [[20260926-0009-paes-bridge-brokerage-rent-zhang-paradox|桥接：区域化的收益是桥位——Paes 的守门人结构与张景全区域化与安全化悖论的对]] — 回链：桥接：区域化的收益是桥位——Paes 的守门人结构与张景全区域化与安全化悖论的对接
+- [[20260624-0157-zhang-regionalization-securitization-card1-core-thesis|区域化与安全化悖论——核心论题]] — 同题对照：区域化与安全化悖论——核心论题

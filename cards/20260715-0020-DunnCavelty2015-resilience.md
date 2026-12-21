@@ -6,6 +6,9 @@ source: {type: article, ref: "Dunn Cavelty, Myriam, Mareile Kaufmann, and Kristi
 tags: [韧性, 不安全, 主体性, 时间性, 安全实践, 批判安全研究]
 links:
   - {id: 20260715-0019, reason: "Solomon的时间-主体性——本文以韧性的时间维度为案例展开"}
+  - {id: 20260715-0009, reason: "韧性和军控都面临\"对未来的不可事先担保\"的结构"}
+  - {id: 20260715-0018, reason: "韧性\"断裂-再恢复\"叙事可能落入断裂时刻陷阱"}
+  - {id: 20260713-0009, reason: "共享的内置失败解释机制：市场→需要更多自由，韧性→需要更多韧性"}
 voice_passed: true
 aliases: ["Dunn Cavelty 2015 resilience temporality", "韧性——安全的时间与主体"]
 ---

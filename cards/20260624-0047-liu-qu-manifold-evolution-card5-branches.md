@@ -1,9 +1,16 @@
 ---
 tags: [liu, 流形, 几何, 黎曼, 拓扑, 微分, 辛几何, 折叠, 测量, 度量]
+links:
+  - {id: 20260624-0044, reason: "黎曼源头"}
+  - {id: 20260623-0018, reason: "空间的折叠"}
+  - {id: 20260623-0017, reason: "单子折叠"}
+aliases: ["流形理论的发展：黎曼几何 / 复几何 / 辛几何"]
 id: 20260624-0047-liu-qu-manifold-evolution-card5-branches
 status: permanent
 created: 2026-06-24T14:54:47+0800
 description: 流形理论三大分支——黎曼几何、复几何、辛几何，空间结构的多重化
+source: {type: article, ref: "刘宇辉 & 曲安京 (2015). 流形概念的历史演变. *自然辩证法研究*, 31(5), 78-82."}
+voice_passed: false
 ---
 # 流形理论的发展：黎曼几何 / 复几何 / 辛几何
 
@@ -52,3 +59,9 @@ description: 流形理论三大分支——黎曼几何、复几何、辛几何�
 **How to apply**: 三种几何结构（可测量长度/可测量面积/全纯性）可类比于知识空间中不同类型的度量/组织原则。在复杂空间地理学的框架中，同一地理空间可以"折叠"为不同的结构空间（拓扑的/度量的/符号的）。链接到德勒兹"折叠"（le pli）概念——不同几何结构是对同一流形的不同折叠方式。
 
 **跨簇链接**: [[20260624-0044-liu-qu-manifold-evolution-card2-riemann]]（黎曼源头）、[[20260623-0018-saldanha-space-after-deleuze-ingest]]（空间的折叠）、[[20260623-0017-richter-politics-of-orientation-ingest|link]]（单子折叠）、[[20260623-0016-charnock-space-form-urbanity-ingest|link]]（空间生产的多重性）
+
+## 相关卡片
+
+- [[20260624-0044-liu-qu-manifold-evolution-card2-riemann|黎曼的 n 维流形：从哲学启发的描述性定义到空间统一]] — 黎曼源头
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 空间的折叠
+- [[20260623-0017-richter-politics-of-orientation-ingest|6 张原子卡，覆盖 Richter 德勒兹-卢曼折叠全貌]] — 单子折叠

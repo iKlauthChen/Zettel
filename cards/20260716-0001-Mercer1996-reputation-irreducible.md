@@ -6,6 +6,8 @@ source: {type: book, ref: "Mercer, J. (1996). Reputation and International Polit
 tags: [Mercer, reputation, deterrence, irreducibility, causal-closure, strategic-qi]
 links:
   - {id: 20260716-0002, reason: "战略奇——声誉效应作为因果结构永不闭合的案例"}
+  - {id: 20260721-0009, reason: "威慑存在效果与战略模糊性"}
+  - {id: 20260624-0037, reason: "战略模糊在延伸威慑中的应用"}
 voice_passed: true
 aliases: ["Mercer声誉不可归因论证"]
 ---
@@ -28,5 +30,6 @@ Mercer的论证独立于德勒兹、独立于Aion/Chronos，却精确地触及�
 
 ## 相关卡片
 
+- [[20260716-0002-Smith2022-Deleuze-sense|Smith 2022 Deleuze sense]] — 战略奇——声誉效应作为因果结构永不闭合的案例
 - [[20260721-0009-Luttwak-paradoxical-logic-strategy|战略奇案例]] — 威慑存在效果与战略模糊性
 - [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan|战略模糊与台湾威慑]] — 战略模糊在延伸威慑中的应用

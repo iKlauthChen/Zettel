@@ -4,9 +4,12 @@ status: permanent
 created: 2026-06-21T04:52:00+0800
 source: {type: book, ref: "Bonta & Protevi (2004). Deleuze and Geophilosophy, Notes to Introduction, p. 192"}
 tags: [deleuze, guattari, register, level, ontology, interdisciplinary]
+aliases: ["DG 使用注册（register）而非层级"]
 links:
   - {id: 20260621-0451, reason: "register 替代 level 是 DeLanda 尺度分析的方法论前"}
   - {id: 20260621-0450, reason: "Olancho 案例展示 register 交错如何构成空间韧性——物质域不是嵌套层级而是平行交织"}
+  - {id: 20260621-0437, reason: "地理哲学整体框架中的注册交错"}
+  - {id: 20260621-0444, reason: "分层/一致性框架作为注册间的分析工具"}
 voice_passed: true
 ---
 
@@ -24,6 +27,7 @@ Bonta 和 Protevi 在注释中（p. 192 n.3）明确指出一个看似细小但�
 
 ## 相关卡片
 
-- [[20260621-0437-Deleuze和Guattari的Geophilosophy是用复杂性理论重新锚定哲学与地理学|link]] — 地理哲学整体框架中的注册交错
 - [[20260621-0451-DeLanda的多层次尺度分析将DG的分层理论转化为跨无机有机社会的统一框架|link]] — 尺度和分层的 DeLanda 分析——与 register 的关系
+- [[20260621-0450-Olancho案例如何运用DG制图学分析复杂空间指出空间的韧性在于空间的缠结而非分治|Olancho 案例证明空间的韧性（resilience）不来自隔离保护而来自不]] — Olancho 案例展示 register 交错如何构成空间韧性——物质域不是嵌套层级而是平行交织
+- [[20260621-0437-Deleuze和Guattari的Geophilosophy是用复杂性理论重新锚定哲学与地理学|link]] — 地理哲学整体框架中的注册交错
 - [[20260621-0444-分层与一致性是两种根本不同的系统模态前者同质冻结后者异质创造|link]] — 分层/一致性框架作为注册间的分析工具

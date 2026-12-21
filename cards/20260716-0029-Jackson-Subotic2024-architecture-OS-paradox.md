@@ -8,6 +8,7 @@ links:
   - {id: 20260713-0003, reason: "Mitzen的OSS——公共建筑是例行化在物理空间的凝固：纪念碑=国家身份的例行化生产"}
   - {id: 20260716-0026, reason: "Shani的记忆场所——公共建筑与记忆场所是同一问题的两端：物质化 vs 去辖域化"}
   - {id: 20260715-0001, reason: "Eberle的幻象OS——建筑是幻象的物质化：通过空间投射国家欲望的完整叙事"}
+  - {id: 20260715-0013, reason: "共享的悖论：同一个安全操作在国内是\"增强\"，在国外是\"威胁\""}
 voice_passed: true
 aliases: ["Jackson-Subotic 2024 architecture OS paradox", "公共建筑的本体论安全寻求悖论"]
 ---

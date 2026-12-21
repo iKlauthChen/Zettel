@@ -4,9 +4,11 @@ status: permanent
 created: 2026-06-23T02:00:00+0800
 source: {type: article, ref: "钱学森, 于景元, 戴汝为 (1990). 一个科学新领域——开放的复杂巨系统及其方法论. 自然杂志, 13(1): 3-10."}
 tags: [qian-xuesen, open-complex-giant-system, metasynthesis, complexity, systems-engineering, china]
+aliases: ["开放复杂巨系统——钱学森的方法论是中国复杂性科学的根基"]
 links:
   - {id: 20260621-0449, reason: "复杂性理论不是混沌理论——钱学森的OCGS与Bonta/Protevi的复杂性本体论共享反还原论前提"}
   - {id: 20260621-0443, reason: "互反因果性——OCGS的'从定性到定量综合集成法'是互反因果性在方法论层面的对应"}
+  - {id: 20260622-0050, reason: "流形范式"}
 voice_passed: true
 ---
 

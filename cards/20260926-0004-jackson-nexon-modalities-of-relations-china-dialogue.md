@@ -10,6 +10,8 @@ links:
   - {id: 20260624-0131, reason: "唐世平大战略桥接卡：和合战略文化与多元治理的理论综合"}
   - {id: 20260714-0009, reason: "关系主义＋全球史作为全球IR的出路——同一次对话的另一议程"}
   - {id: 20260926-0002, reason: "先有位置/过程的坐标，才有'中国争点在别处'这一判断是否成立的问题"}
+  - {id: 20260715-0012, reason: "同题对照：20260715-0012-Markland2026-provincialising-ontological-insec"}
+  - {id: 20260926-0049, reason: "同题对照：两个经验入口：战争是 timing 竞赛，身份是 timing 项目"}
 voice_passed: true
 aliases: ["中英关系主义对话的错位：争点从位置/过程转向关系形态"]
 ---
@@ -18,9 +20,9 @@ aliases: ["中英关系主义对话的错位：争点从位置/过程转向关�
 
 ## 论题展开
 
-作者开篇即声明本项工作的范围：「we make almost no attempt to speak about Chinese relational theorizing」——目标只是提供一份便于与非西方关系传统对话的地形图（p.584）。据本专辑其他文章所呈现的中国关系研究，他们观察到一个错位：中国的关系研究共享类似的社会本体论，却看不到位置与过程的争论，焦点落在别处——「the focus seems to be on what we might call 'modalities of relations'」（p.596）。所谓关系形态，指关系被当作身份、权力与声望的"材料"（stuff），原子式的世界政治理解被拒绝，而争论集中在不同类型的关系与关系性所具有的规范与实践含义。
+作者开篇即声明本项工作的范围：“we make almost no attempt to speak about Chinese relational theorizing”——目标只是提供一份便于与非西方关系传统对话的地形图（p.584）。据本专辑其他文章所呈现的中国关系研究，他们观察到一个错位：中国的关系研究共享类似的社会本体论，却看不到位置与过程的争论，焦点落在别处——“the focus seems to be on what we might call 'modalities of relations'”（p.596）。所谓关系形态，指关系被当作身份、权力与声望的"材料"（stuff），原子式的世界政治理解被拒绝，而争论集中在不同类型的关系与关系性所具有的规范与实践含义。
 
-作者承认这一维度在英语关系主义中并非全然缺席——身份内在于社会纽带、纽带内容的变异（如友爱与敌意之别）都属此列——只是未被强调。他们提出的接合概念是 Tilly 的"剧目"（repertoire）：行为体据以相互提出要求的脚本与展演的库存。在特定文化与历史情境中，行为体「have only a limited number of performances at their disposal」；这些展演之间的互动会把大量技术上可及的索求展演排除在考虑之外，甚至排除在意识之外（Tilly 2003, 46; 2002, 119）；同时行为体会创新，剧目随时间改变。作者建议对展演库存及其产生的"形态"投入更多注意力（p.596）。
+作者承认这一维度在英语关系主义中并非全然缺席——身份内在于社会纽带、纽带内容的变异（如友爱与敌意之别）都属此列——只是未被强调。他们提出的接合概念是 Tilly 的"剧目"（repertoire）：行为体据以相互提出要求的脚本与展演的库存。在特定文化与历史情境中，行为体“have only a limited number of performances at their disposal”；这些展演之间的互动会把大量技术上可及的索求展演排除在考虑之外，甚至排除在意识之外（Tilly 2003, 46; 2002, 119）；同时行为体会创新，剧目随时间改变。作者建议对展演库存及其产生的"形态"投入更多注意力（p.596）。
 
 ## 我的判断
 
@@ -37,3 +39,5 @@ aliases: ["中英关系主义对话的错位：争点从位置/过程转向关�
 - [[20260624-0131-tang-yongsheng-grand-strategy-card6-bridge|唐世平大战略理论综合]] — 和合战略文化与多元治理：关系形态问题的战略侧
 - [[20260714-0009-Barnett-Zarakol2023-essentialism-trap|Barnett-Zarakol：本质主义陷阱]] — 同一次全球 IR 对话中的另一项议程
 - [[20260926-0002-jackson-nexon-fractal-position-process|关系主义内部的分形分化]] — "中国争点在别处"这一判断的坐标来自位置/过程的网格
+- [[20260715-0012-Markland2026-provincialising-ontological-insecurity|20260715-0012-Markland2026-provincialisi]] — 同题对照：20260715-0012-Markland2026-provincialising-ontological-insec
+- [[20260926-0049-hom-war-as-timing-contest-identity-as-timing-project|两个经验入口：战争是 timing 竞赛，身份是 timing 项目]] — 同题对照：两个经验入口：战争是 timing 竞赛，身份是 timing 项目

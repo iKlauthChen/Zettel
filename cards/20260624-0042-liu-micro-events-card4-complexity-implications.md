@@ -1,8 +1,14 @@
 ---
 tags: [liu, 刘慧, 微观, 唐世平, 宋学, 事件, 偶然性, science, CAS, 迪查]
+links:
+  - {id: 20260624-0108, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0109, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0118, reason: "唐世平：社会进化论"}
+aliases: ["liu micro events card4 complexity implicat"]
 id: 20260624-0042-liu-micro-events-card4-complexity-implications
 status: permanent
 created: 2026-06-24T15:43:43+0800
+voice_passed: false
 ---
 --------|-----------------|-----------|
 | 沃尔兹结构现实主义 | **刘慧/杰维斯复杂系统视角**⇐ | 极端建构主义/后现代 |
@@ -63,3 +69,9 @@ CAS理论中Agent的"适应性学习"与刘慧的"随机性微观事件"形成�
 **How to apply**: 在安全分析中，此文的方法论框架可以用作"危机不确定性的分析清单"：(1)识别危机中的关键决策节点（如刘慧识别的迪查）；(2)构建关键节点的反事实情景；(3)评估不同情景的概率——但要求认知到"黑天鹅"可能来自未识别的微观事件。
 
 **跨簇链接**: [[20260624-0108-song-complexity-science-card5-bridge]]、[[20260624-0111-tan-cas-theory-card3-emergence-simulation]]、[[20260624-0118-tang-social-evolution-card3-mechanisms]]、[[20260622-0077-wu-quantum-turn-political-science]]
+
+## 相关卡片
+
+- [[20260624-0108-song-complexity-science-card5-bridge|song-complexity-science-card5-bridge]] — 正文内联引用，原句见正文
+- [[20260624-0109-tan-cas-theory-card1-basics|复杂适应系统（CAS）理论]] — 正文内联引用，原句见正文
+- [[20260624-0118-tang-social-evolution-card3-mechanisms|从进攻性到防御性现实主义世界的四重转型机制]] — 唐世平：社会进化论

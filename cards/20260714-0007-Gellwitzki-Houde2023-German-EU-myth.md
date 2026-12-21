@@ -5,7 +5,7 @@ created: 2026-07-14T14:40:00+0800
 source: {type: article, ref: "Gellwitzki, C. Nicolai L., and Anne-Marie Houde. 'Narratives, Ontological Security, and Unconscious Phantasy: Germany and the European Myth During the So-Called Migration Crisis.' Political Psychology 44.2 (2023): 337–355."}
 tags: [本体论安全, 克莱因, 叙事, 无意识幻想, 德国, 欧洲神话, 移民危机, 防御机制]
 links:
-  - {id: 20260714-0002, reason: "Gellwitzki的2024 Kleinian框架——本文是提前的实证案例研究"}
+  - {id: 20260926-0021, reason: "Gellwitzki的2024 Kleinian框架——本文是提前的实证案例研究"}
   - {id: 20260713-0003, reason: "Mitzen的OSS——本文用Kleinian防御机制补充了Giddens的例行化叙事"}
 voice_passed: true
 aliases: ["Gellwitzki-Houde 2023 German EU myth", "德国欧洲神话与无意识幻想"]
@@ -21,11 +21,11 @@ Gellwitzki & Houde（2023）将克莱因派的防御机制概念与叙事理论�
 
 ## 我的判断
 
-本文的核心方法论贡献在于证明了克莱因派的"部分客体"和"内摄"概念可以在集体层面的政治分析中发挥经验作用，而不仅仅停留在个体临床中。这与 Gellwitzki 的 2024 论文（[[20260714-0002-Gellwitzki2024-Kleinian-ontological-security|link]]）构成了前/后对：2023 版是先行的经验验证，2024 版是后行的理论框架化。
+本文的核心方法论贡献在于证明了克莱因派的"部分客体"和"内摄"概念可以在集体层面的政治分析中发挥经验作用，而不仅仅停留在个体临床中。这与 Gellwitzki 的 2024 论文（[[20260926-0021-gellwitzki-positions-security-insecurity-regression-is-insecurity|link]]）构成了前/后对：2023 版是先行的经验验证，2024 版是后行的理论框架化。
 
 对剩余安全的一个次要但重要的启发：国家安全的等价形式不仅排除某些安全实践（结构性的），还通过在叙事中"内摄"好客体（"我们是 X 的安全保护者"）来管理本体论焦虑。这意味着剩余安全的产生不是简单的等价形式的逻辑后果，而是被**无意识防御**驱动的——不是等价"无法"吸收剩余，而是防御通过排除和投射维护着"好"的自我叙述（"欧洲的、先进的、安全的"），在这个过程中产生剩余。
 
 ## 相关卡片
 
-- [[20260714-0002-Gellwitzki2024-Kleinian-ontological-security|Kleinian OSS两个位置]] — 2024版的理论框架，本文是先行实证
+- [[20260926-0021-gellwitzki-positions-security-insecurity-regression-is-insecurity|Kleinian OSS两个位置]] — 2024版的理论框架，本文是先行实证
 - [[20260713-0003-Mitzen2006-ontological-security-routines|Mitzen的OSS起源]] — 叙事=例行化的防御机制版本

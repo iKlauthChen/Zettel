@@ -3,8 +3,13 @@ id: 20260624-0013-brooks-maritime-strategy-card2-bridge
 status: permanent
 created: 2026-06-24T16:34:14+0800
 source: {type: multiple, ref: "旧格式桥接卡(2026-06批量切卡)标准化补全"}
-tags: [20260624, Brooks, 战略, 海权, 海洋, ------, 1986, 威慑, 海军, 案例]
+tags: [Brooks, 战略, 海权, 海洋, 威慑, 海军, 案例]
+links:
+  - {id: 20260624-0086, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0056, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0014, reason: "正文内联引用，原句见正文"}
 aliases: ["brooks-maritime-strategy-card2-bridge"]
+voice_passed: false
 ---
 
 # 桥接卡：美国海洋战略的谱系定位
@@ -51,3 +56,9 @@ Brooks（1986）与中国当代海洋战略的对比特别值得注意：
 ## 最后
 
 Brooks的文章是你在记忆库中唯一的第一手美国海军**官方战略文本**。它代表的是"战略制定者的视角"——与你的记忆库中大量"战略分析者的视角"（学术论文）形成方法论文献上的互补。两者之间的张力——决策者的"可行"vs分析者的"真实"——是战略研究中最经典的张力之一。
+
+## 相关卡片
+
+- [[20260624-0086-qin-land-maritime-card1-core-thesis|陆海复合型国家战略转型]] — 正文内联引用，原句见正文
+- [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 正文内联引用，原句见正文
+- [[20260624-0014-chao-cho-signaling-sea-card1-continentalism|IR的大陆主义偏见与亚太的海域特性]] — 正文内联引用，原句见正文

@@ -1,9 +1,15 @@
 ---
 tags: [baldauff, KPI, GCAP, 日英, 合作, ACSA, 防务, 英国, 日本, Japan]
+links:
+  - {id: 20260624-0037, reason: "英国印太倾斜与台海安全"}
+  - {id: 20260624-0047, reason: "技术的集成使空间不再是障碍——GCAP作为分布式工业合作网络"}
+aliases: ["日英防务合作——从投资关系向军事工业合作的转型"]
 id: 20260624-0005-baldauff-heng-japan-dcas-card5-uk-case
 status: permanent
 created: 2026-06-24T15:23:43+0800
 description: 日英防务合作——从投资/教育/文化关系转型为尖端军事工业合作，GCAP作为突破
+source: {type: article, ref: "Baldauff, N., & Heng, Y. K. (2023). Evaluating Japan's defense cooperation agreements and their transformative potential."}
+voice_passed: false
 ---
 # 日英防务合作——从投资关系向军事工业合作的转型
 
@@ -62,3 +68,8 @@ ACSA缺位的教训非常生动：
 **How to apply**: GCAP案例可作为"DCA增量效应"的典范——政治意向（KPI 1）→信任+技术（KPI 2+3）→运营后勤（KPI 4）→工业整合（超越KPI的突破）。这也展示了英日关系对日本"脱亚入欧"的安全维度的当代延续。
 
 **跨簇链接**: [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan]]（英国印太倾斜与台海安全）、[[20260624-0047-liu-qu-manifold-evolution-card5-branches]]（技术的集成使空间不再是障碍——GCAP作为分布式工业合作网络）
+
+## 相关卡片
+
+- [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan|历史案例验证与台海危机应用]] — 英国印太倾斜与台海安全
+- [[20260624-0047-liu-qu-manifold-evolution-card5-branches|流形理论的发展：黎曼几何 / 复几何 / 辛几何]] — 技术的集成使空间不再是障碍——GCAP作为分布式工业合作网络

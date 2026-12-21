@@ -10,6 +10,7 @@ links:
   - {id: 20260624-0070, reason: "地缘位势与安全感知——地理作为安全分析的底层变量"}
   - {id: 20260701-0002, reason: "大战略辩论缺失的美国案例——geography prescribes primacy"}
   - {id: 20260701-0001, reason: "系统效应的结构约束——地理作为最持久的系统层面因素"}
+  - {id: 20260624-0121, reason: "回链：地理环境——国家安全环境最重要的决定因素"}
 voice_passed: true
 aliases: ["核时代地理学仍然重要", "Gray 1991 Geography and Grand Strategy"]
 ---
@@ -39,3 +40,4 @@ Gray 的论证在今天面临一个比核武器更棘手的挑战：网络空间
 - [[20260624-0070-original-batch2-geoposition-security-perception|地缘位势与安全感知]] — 地理作为安全分析底层变量
 - [[20260701-0002-friedman-logan-why-washington-no-grand-strategy|华盛顿为什么不争论大战略]] — 地理优势预设了primacy的前提
 - [[20260701-0001-jervis-system-effects-structure-boundary|杰维斯系统效应的结构边界]] — 地理是最持久的系统层面约束
+- [[20260624-0121-tang-system-security-card2-geography|地理环境——国家安全环境最重要的决定因素]] — 回链：地理环境——国家安全环境最重要的决定因素

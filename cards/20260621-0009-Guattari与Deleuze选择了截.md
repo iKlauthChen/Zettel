@@ -3,9 +3,13 @@ id: 20260621-0009-Guattari与Deleuze选择了截
 status: permanent
 created: 2026-06-21T12:40:00+0800
 source: {type: book, ref: "Segovia, Guattari Beyond Deleuze, Ch.4 §4.3 & Conclusion"}
-tags: [guattari, deleuze, history-of-philosophy, leibniz, spinoza, heidegger]
+tags: [guattari, deleuze, history-of-philosophy, Leibniz, Spinoza, heidegger]
+aliases: ["Guattari 与 Deleuze 选择了截然不同的哲学谱系"]
 links:
   - {id: 20260621-0003, reason: "哲学谱系选择的不同直接反映在本体论立场差异——Leibniz vs Spinoza对应dyadism vs monism"}
+  - {id: 20260621-0002, reason: "Guattari独立哲学家——谱系差异是独立性论断的谱系学证据"}
+  - {id: 20260621-0014, reason: "Guattari对《什么是哲学》的手稿贡献——手稿证据补充谱系差异"}
+  - {id: 20260621-0011, reason: "开放性作为间隔——制图学式思想（Guattari）vs否定神学式思想（Deleuze）"}
 voice_passed: true
 ---
 

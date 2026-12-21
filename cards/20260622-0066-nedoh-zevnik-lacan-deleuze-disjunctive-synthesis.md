@@ -1,9 +1,16 @@
 ---
-tags: [nedoh, 德勒, 拉康, 驱力, vs, 语言, 析取, Deleuze, Why]
+tags: [nedoh, 德勒兹, 拉康, 驱力, vs, 语言, 析取, deleuze, Why]
+links:
+  - {id: 20260622-0064, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0072, reason: "正文内联引用，原句见正文"}
+  - {id: 20260622-0075, reason: "正文内联引用，原句见正文"}
+aliases: ["Nedoh & Zevnik"]
 id: 20260622-0066-nedoh-zevnik-lacan-deleuze-disjunctive-synthesis
 status: permanent
 created: 2026-06-22T16:35:30+0800
 description: "Nedoh & Zevnik 编 Lacan and Deleuze: A Disjunctive Synthesis (2017)——12 章切卡"
+source: {type: multiple, ref: "导言 (Nedoh & Zevnik)"}
+voice_passed: false
 ---
 # Nedoh & Zevnik —— Lacan and Deleuze: A Disjunctive Synthesis (全书概览)
 
@@ -357,3 +364,9 @@ egorall x \Phi x$（非所有女人为阳具功能所限）——**非全**（n
    - 退回黑格尔辩证法的前提——以"后结构主义"更新为名，实则前形式思维
 
 **Why:** 关于形式化在当代欧陆哲学中地位的元理论反思——拉康与德勒兹都超越了"结构主义/后结构主义"的常规分期。
+
+## 相关卡片
+
+- [[20260622-0064-mollison-eternal-return-deleuze-nietzsche|Mollison]] — 正文内联引用，原句见正文
+- [[20260622-0072-somers-hall-kant-merleau-ponty-deleuze-synthesis|Somers-Hall]] — 正文内联引用，原句见正文
+- [[20260622-0075-trnka-deleuze-negri-political-time|Trnka：德勒兹与奈格里的政治时间]] — 正文内联引用，原句见正文

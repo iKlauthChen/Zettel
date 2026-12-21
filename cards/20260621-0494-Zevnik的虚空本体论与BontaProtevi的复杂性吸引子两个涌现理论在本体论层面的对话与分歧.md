@@ -3,12 +3,14 @@ id: 20260621-0494-Zevnik的虚空本体论与BontaProtevi的复杂性吸引子�
 status: permanent
 created: 2026-06-21T20:30:00+0800
 source: {type: book, ref: "Synthesis: Zevnik (2016) × Bonta/Protevi (2004)"}
-tags: [zevnik, bonta-protevi, ontology, emergence, void, attractor, complexity, deleuze, novelty]
+tags: [Zevnik, bonta-protevi, ontology, emergence, void, attractor, complexity, deleuze, novelty]
+aliases: ["Zevnik的虚空与BontaProtevi的复杂吸引子"]
 links:
   - {id: 20260621-0487, reason: "Zevnik的虚空本体论是涌现的本体论基础——世界从无中涌现"}
   - {id: 20260621-0440, reason: "DeLanda/BontaProtevi的吸引子理论是涌现的机制论基础——结构从混沌中自组织"}
   - {id: 20260621-0443, reason: "互反因果性作为涌现系统的运作机制架起了虚空到生成的桥梁"}
   - {id: 20260621-0444, reason: "分层与一致性两种模态对应俄狄浦斯法与圣状法的系统论解读"}
+  - {id: 20260621-0493, reason: "Zevnik的总评"}
 voice_passed: true
 ---
 

@@ -1,9 +1,15 @@
 ---
 tags: [bana, 航母, 海军, ADIZ, 辽宁, 中国, 战斗群, 识别区, 投射, A型]
+links:
+  - {id: 20260624-0017, reason: "正文内联引用，原句见正文"}
+  - {id: 20260624-0027, reason: "力量投射的距离对中国的制约"}
+aliases: ["中国航母建设——从续建航母到国产航母"]
 id: 20260624-0008-bana-sea-power-card2-china
 status: permanent
 created: 2026-06-24T15:28:10+0800
 description: 中国航母建设——从辽宁舰到国产001A型，东海防空识别区与南海力量投射
+source: {type: article, ref: "Bana, S. (2015). Sea Power: The Rise of the Aircraft Carrier in the Asia-Pacific. *World Affairs*, 178(3), 43-50."}
+voice_passed: false
 ---
 # 中国航母建设——从续建航母到国产航母
 
@@ -48,3 +54,8 @@ description: 中国航母建设——从辽宁舰到国产001A型，东海防空
 **How to apply**: 2013-2015年作为中国"蓝水海军"转型的加速期——从象征性的辽宁舰到国产航母序列的启动。东海ADIZ的设立是一种新型的海上强制外交工具，与[[20260624-0017-chao-cho-signaling-sea-card4-limited-conflict]]的灰色地带分析直接关联。
 
 **跨簇链接**: [[20260624-0017-chao-cho-signaling-sea-card4-limited-conflict]]（海警/民兵与ADIZ作为灰色地带工具）、[[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms]]（力量投射的距离对中国的制约）
+
+## 相关卡片
+
+- [[20260624-0017-chao-cho-signaling-sea-card4-limited-conflict|海上有限冲突与灰色地带]] — 正文内联引用，原句见正文
+- [[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms|距离的暴政（Tyranny of Distance）]] — 力量投射的距离对中国的制约

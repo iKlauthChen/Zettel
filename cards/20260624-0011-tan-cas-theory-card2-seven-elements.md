@@ -1,9 +1,15 @@
 ---
 tags: [tan, 个体, 多样性, CAS, 标识, 复杂性, 要素, 适应, 对应, 构筑]
+links:
+  - {id: 20260624-0105, reason: "复杂系统的一般特征与CAS七要素的对接"}
+  - {id: 20260624-0108, reason: "复杂性范式对IR方法的启示"}
+aliases: ["CAS的七要素——构建适应性主体世界的核心概念"]
 id: 20260624-0011-tan-cas-theory-card2-seven-elements
 status: permanent
 created: 2026-06-24T15:38:46+0800
 description: CAS七要素——聚集/非线性/流/多样性/标识/内部模型/构筑块
+source: {type: article, ref: "谭跃进, 邓宏钟 (2001). 复杂适应系统理论及其应用研究. *系统工程*, 19(5), 1-6."}
+voice_passed: false
 ---
 # CAS的七要素——构建适应性主体世界的核心概念
 
@@ -55,3 +61,8 @@ Holland认为个体在适应和演化过程中特别注意七个要素：
 **How to apply**: 在国际体系中，"标识"对应国家身份/意识形态/同盟标签、"聚集"对应联盟形成、"流"对应贸易/金融/信息网络、"内部模型"对应战略文化/决策认知框架、"构筑块"对应外交政策工具箱中的既有选项及其新组合。
 
 **跨簇链接**: [[20260624-0105-song-complexity-science-card2-complex-systems]]（复杂系统的一般特征与CAS七要素的对接）、[[20260624-0108-song-complexity-science-card5-bridge]]（复杂性范式对IR方法的启示）
+
+## 相关卡片
+
+- [[20260624-0105-song-complexity-science-card2-complex-systems|复杂系统的定义与六项基本特征]] — 复杂系统的一般特征与CAS七要素的对接
+- [[20260624-0108-song-complexity-science-card5-bridge|song-complexity-science-card5-bridge]] — 复杂性范式对IR方法的启示
