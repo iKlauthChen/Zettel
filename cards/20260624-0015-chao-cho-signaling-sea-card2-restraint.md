@@ -2,6 +2,8 @@
 tags: [chao, 信号, 传递, 强制, 克制, 部署, 地面部队, 威胁, 目标, 危机]
 links:
   - {id: 20260624-0035, reason: "借坚定灵活框架→接撤回保证→合出威胁与克制并存的信号"}
+  - {id: 20260715-0003, reason: "借代价信号合作偏低→接易撤回的升级保证→合出克制信号需再保证"}
+  - {id: 20260624-0018, reason: "借隐蔽降目标观众成本使其退让，接本卡妥协不致升级，合为须告知核实才成保证。"}
 aliases: ["海上信号传递的克制信号"]
 id: 20260624-0015-chao-cho-signaling-sea-card2-restraint
 status: permanent
@@ -15,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：部署海上力量而非地面部队，可以“对目标国造成严重损害威胁，同时传递克制的信号”。海事资产更易撤回，强制保证更强；作者借此回应Gartzke & Lindsay的流动性悲观论。
+要点：海上力量的低沉没成本与易撤回性不只是可靠性缺陷，反而构成强制保证：目标国知道妥协不会招致无止境升级，故海军可同时施压并传递克制信号，反驳Gartzke & Lindsay的流动性悲观论。
 
 ## 我的判断
 
@@ -24,3 +26,5 @@ voice_passed: false
 ## 相关卡片
 
 - [[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation|实施过程——密集信号]] — 借坚定灵活框架→接撤回保证→合出威胁与克制并存的信号
+- [[20260715-0003-Yoder-Haynes2021-signaling-experiment|Yoder-Haynes 2021 signaling experiment]] — 借代价信号合作偏低→接易撤回的升级保证→合出克制信号需再保证
+- [[20260624-0018-chao-cho-signaling-sea-card5-platform-specific|平台特定的信号逻辑与水下外交]] — 借隐蔽降目标观众成本使其退让，接本卡妥协不致升级，合为须告知核实才成保证。

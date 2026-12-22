@@ -17,7 +17,7 @@ aliases: ["Womack multinodal era", "多节点时代概念", "不确定性与连�
 
 ## 原文要点
 
-multinodal异于“多极”与“复合相互依赖”：行动体弥散、不对称对等、确定性真空取代权力真空；“coercion requires compression as well as explosive capacity”。
+要点：multinodal 异于「多极」与「复合相互依赖」，不在极数或制度乐观，而在行动体弥散、不对称对等，且秩序首要问题是确定性真空而非权力真空。
 
 ## 我的判断
 

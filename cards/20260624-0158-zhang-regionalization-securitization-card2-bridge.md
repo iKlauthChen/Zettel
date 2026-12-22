@@ -10,6 +10,7 @@ links:
   - {id: 20260622-0058, reason: "借五类隐喻图景，接本卡压缩空间，合出议题语义化生产机制"}
   - {id: 20260624-0023, reason: "借主体间性的自我他者互动，接本卡意向与现实断裂，对比战略效果来源"}
   - {id: 20260624-0103, reason: "借哲理范式框架，接本卡机制层，合出安全环境变化的解释路径"}
+  - {id: 20260624-0159, reason: "借非宿命政策选择→接未定条件→合出环境压力机制"}
 aliases: ["zhang-regionalization-securitization-card2-bridge"]
 voice_passed: false
 ---
@@ -18,7 +19,7 @@ voice_passed: false
 
 ## 原文要点
 
-张景全（2018）认为：区域化不必然改善安全；不成熟区域化阶段，议题结构性地倾向安全化；周边与中心呈“态叠加”（p.26-27）：「它的形态或状态是叠加的」。
+张景全（2018）提出：区域化不必然改善安全；在不成熟阶段，议题会结构性地转向安全化，周边与中心呈“态叠加”（p.26-27）。
 
 ## 我的判断
 
@@ -31,3 +32,4 @@ voice_passed: false
 - [[20260622-0058-fang-guo-metaphor-scenario-nontraditional-security|方菁 & 郭继荣 (2021)]] — 借五类隐喻图景，接本卡压缩空间，合出议题语义化生产机制
 - [[20260624-0023-hu-liu-geopolitical-intersubjectivity-card2-bridge|桥接卡：地缘战略主体间性的谱系定位]] — 借主体间性的自我他者互动，接本卡意向与现实断裂，对比战略效果来源
 - [[20260624-0103-shi-security-philosophical-paradigms-card2-bridge|桥接卡：国际安全哲理范式的谱系定位]] — 借哲理范式框架，接本卡机制层，合出安全环境变化的解释路径
+- [[20260624-0159-zhang-wu-regionalization-paradox-2017-card1-foundation|区域化与安全化悖论——首创论文]] — 借非宿命政策选择→接未定条件→合出环境压力机制

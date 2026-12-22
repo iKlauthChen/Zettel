@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20260620-0730-巴迪欧论德勒兹是隐秘的柏拉图主义者.md",
+                "file": "20260830-0048-柄谷规则黑暗一跃与综观.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "20260620-0730-巴迪欧论德勒兹是隐秘的柏拉图主义者"
+              "title": "20260830-0048-柄谷规则黑暗一跃与综观"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -164,8 +166,21 @@
               "icon": "lucide-list",
               "title": "20260620-0730-巴迪欧论德勒兹是隐秘的柏拉图主义者 的大纲"
             }
+          },
+          {
+            "id": "8a4c26cc0957771b",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "20260830-0048-柄谷规则黑暗一跃与综观.md"
+              },
+              "icon": "lucide-info",
+              "title": "笔记属性"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -185,10 +200,31 @@
   },
   "active": "62f7ff18591fe78d",
   "lastOpenFiles": [
-    "20260619-1215-事件即意义.md",
-    "20260619-1400-逃逸线不是逃跑而是创造性解域.md",
-    "20260619-1415-装置是异质元素的连接过程.md",
-    "20260619-1101-哲学的本质是创造概念.md",
-    "20260619-1230-战争机器的本质不是战争而是逃逸线.md"
+    "20260624-1043-tang-idea-action-outcome-card3-methodology-implications.md",
+    "20260716-0057-GonzalezGarcia2017-surreal-deleuze-time.md",
+    "20260709-0005-remainder-second-order-dynamics.md",
+    "20260624-1042-tang-system-security-card4-structure-tech-nontraditional.md",
+    "20260624-1041-jiang-land-sea-strategy-card1-core-thesis.md",
+    "20260622-1813-印度前进政策认知失调与精英施压转化为激进集中型战略.md",
+    "20260622-1812-笛卡尔式政治主体制造排斥而非常识.md",
+    "20260622-1811-解域化与解辖域化是对域的不同政治性理解.md",
+    "20260830-0050-王琦陈琛分裂分析与欲望分子的不可计划性.md",
+    "20260627-0003-净评估三类元素已知可能未知.md",
+    "20260627-0005-马汉忽视两栖作战陆海互赖.md",
+    "20260624-0125-tang-system-security-card6-bridge.md",
+    "20260620-1724-动物.md",
+    "20260620-1751-航母将海域从通道变为可移动的国土.md",
+    "20260620-1511-生产是差异的重复而非同一的复现.md",
+    "20260622-0009-平板画面从幻觉之窗到信息桌面Steinberg的平板理论沟通了地图艺术与信息.md",
+    "20260620-1517-症状学是前医学的中性领域属于文学艺术和哲.md",
+    "20260621-0497-恐怖不是游牧战争机器而是第七型战争机器.md",
+    "20260620-1509-资本主义解域化只为更强大的再辖域化.md",
+    "20260620-1507-语言不是被动的而是能动的创造真理.md",
+    "20260620-1513-拉康式对象a的缺失是解放而非悲剧.md",
+    "20260622-0005-疫情不是新自由主义的危机而是其暗黑献祭Adkins论资本的疫情战略.md",
+    "20260620-1520-社会机器本身就是真正的公理.md",
+    "20260620-1518-人是如何欲望自己所受的压迫.md",
+    "20261015-0001-lacan-retroactivity-deleuze-third-synthesis-bridge.md",
+    "20261016-0001-reflexive-coupling-prediction-attribution-gap.md"
   ]
 }

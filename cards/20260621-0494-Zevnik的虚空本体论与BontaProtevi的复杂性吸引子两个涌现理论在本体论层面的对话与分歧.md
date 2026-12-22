@@ -18,7 +18,7 @@ voice_passed: true
 
 ## 原文要点
 
-Zevnik称世界的终极本体论支撑是"a positively charged void"；Bonta/Protevi称吸引子是"singularities in the virtual realm of potentials"，构成相空间结构而不决定结果。
+要点：Zevnik的虚空不引导或偏向任何具象化（非决定论），Bonta/Protevi的吸引子则以吸引子盆地约束轨迹（弱决定论）。
 
 ## 我的判断
 

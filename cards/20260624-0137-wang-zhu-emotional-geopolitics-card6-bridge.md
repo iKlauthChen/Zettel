@@ -8,6 +8,7 @@ links:
   - {id: 20260622-0080, reason: "借无意识加工层，接生理唤醒与目标关联，合出安全感底层机制"}
   - {id: 20260622-0079, reason: "借人格稳定结构→接本卡情感动态驱动→合出互补的意识驱动模型"}
   - {id: 20260622-0081, reason: "借安全化言语行为，接本卡情动氛围前提，合出安全化需情感条件"}
+  - {id: 20260624-0136, reason: "借情动氛围具身传递→接三元框架→补国家认同生成"}
 aliases: ["wang-zhu-emotional-geopolitics-card6-bridge"]
 voice_passed: false
 ---
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：情感地缘政治与心理学交叉，提出「意识-身体-环境」框架，融合政治心理学、心理地理学与神经地理学，为安全研究、国家认同与情感治理提供分析路径。
+要点：情感地缘政治不能还原为纯心理学或纯话语分析，须以「意识-身体-环境」三元框架贯通政治心理学、心理地理学与神经地理学，为安全研究、国家认同与情感治理提供分析路径。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ voice_passed: false
 - [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 借无意识加工层，接生理唤醒与目标关联，合出安全感底层机制
 - [[20260622-0079-yin-liu-national-security-personality-foundations|尹继武 & 刘颖哲 (2025)]] — 借人格稳定结构→接本卡情感动态驱动→合出互补的意识驱动模型
 - [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 借安全化言语行为，接本卡情动氛围前提，合出安全化需情感条件
+- [[20260624-0136-wang-zhu-emotional-geopolitics-card5-affective-atmosphere-nationalism|情动氛围与情感国家主义——集体情感的尺度政治]] — 借情动氛围具身传递→接三元框架→补国家认同生成

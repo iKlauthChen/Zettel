@@ -5,11 +5,10 @@ created: 2026-07-03T14:15:00+0800
 source: {type: article, ref: "Hart, Brian, et al. \"Troubled Straits: Analyzing Trade Chokepoints in the South China Sea.\" CSIS Briefs, July 2026, pp.7-8."}
 tags: [CSIS, trade, chokepoint, strait, taiwan, Japan, maritime, security, deterrence]
 links:
-  - {id: 20260624-0033, reason: "借延伸威慑信用度层→接3-4%低依赖→合出承诺与利益落差"}
-  - {id: 20260624-0061, reason: "借权力四维分配层→接美低依赖成本差→合出不对称投送优势"}
   - {id: 20260624-0124, reason: "借系统脆弱层→接台海单点依赖→合出关键行为者有缓冲的脆弱"}
   - {id: 20260703-0003, reason: "借中国困境镜像→接三方依赖三角→冲突在中方高依赖对美低依赖"}
   - {id: 20261029-0007, reason: "借承诺时钟层→接依赖不对称→合成利益-承诺-时钟三角"}
+  - {id: 20260703-0009, reason: "借港口集中层→接直接暴露不可推介入意愿→补结构脆弱性"}
 voice_passed: true
 aliases: ["美国低依赖度与盟友高依赖度的不对称格局"]
 ---
@@ -18,7 +17,7 @@ aliases: ["美国低依赖度与盟友高依赖度的不对称格局"]
 
 ## 原文要点
 
-要点：马六甲与台湾海峡各仅承载美国总贸易3-4%；2024年日韩菲合计7550亿美元贸易经台海，日本台海占总贸易28%、韩国22%。高市称或构成「生存受威胁状况」。
+要点：台海与马六甲各仅占美国总贸易3-4%，而日韩菲2024年经台海贸易合计7550亿美元、日本占其总贸易28%、韩国22%——海上通道依赖度呈结构性不对称；但占比只度量直接贸易暴露，不能直接推出军事介入意愿或盟友追随/对冲方向。
 
 ## 我的判断
 
@@ -26,8 +25,7 @@ aliases: ["美国低依赖度与盟友高依赖度的不对称格局"]
 
 ## 相关卡片
 
-- [[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept|延伸/立即威慑理论概念]] — 借延伸威慑信用度层→接3-4%低依赖→合出承诺与利益落差
-- [[20260624-0061-nathan-scobell-globalization-security-card4-power-gains|权力四维框架]] — 借权力四维分配层→接美低依赖成本差→合出不对称投送优势
 - [[20260624-0124-tang-system-security-card5-system-properties|系统安全性质：稳定与脆弱]] — 借系统脆弱层→接台海单点依赖→合出关键行为者有缓冲的脆弱
 - [[20260703-0003-hart2026-china-Taiwan-dilemma|中国的台湾海峡困境]] — 借中国困境镜像→接三方依赖三角→冲突在中方高依赖对美低依赖
 - [[20261029-0007-alliance-commitment-no-present-tense|承诺没有现在时]] — 借承诺时钟层→接依赖不对称→合成利益-承诺-时钟三角
+- [[20260703-0009-hart2026-Taiwan-existential|Hart et al. (2026) 台湾：台湾海峡的生存级依赖]] — 借港口集中层→接直接暴露不可推介入意愿→补结构脆弱性

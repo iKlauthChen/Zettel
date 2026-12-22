@@ -7,6 +7,7 @@ tags: [复杂经济学, 非均衡, 正反馈, 路径锁定, 生物学思维, 涌
 links:
   - {id: 20260701-0019, reason: "借系统效应机制→接Arthur内生复杂性→合出路径锁定的平行验证"}
   - {id: 20260624-0039, reason: "借IR引入复杂系统→接本文本体论差异→冲突在可干预性边界"}
+  - {id: 20260703-0022, reason: "借吸引子须物质化自组织，接本卡识别涌现即可干预，合出干预是培育盆地而非给蓝图。"}
 voice_passed: true
 aliases: ["复杂经济学的核心思想", "Arthur complex economics"]
 ---
@@ -15,7 +16,7 @@ aliases: ["复杂经济学的核心思想", "Arthur complex economics"]
 
 ## 原文要点
 
-要点：经济不一定处于均衡；六特征：分散互动、无全局控制、交叉分层、连续适应、永恒创新、非均衡动力学。主体非完全理性，须“构造”问题；正负反馈并存致路径锁定。Arbesman：“纠缠的时代”，复杂系统终成拼凑系统，须先定分辨率。
+要点：复杂性是内生的还是拼凑的，这决定能否干预：经济不以均衡为常态，主体须构造问题，正反馈导致路径锁定，识别涌现机制即可影响演化；Arbesman 所称「纠缠的时代」视复杂系统为历史偶然累积的拼凑，只余局部修补。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["复杂经济学的核心思想", "Arthur complex economics"]
 
 - [[20260701-0019-jervis-system-effects-core-mechanisms|20260701-0019-jervis-system-effects-core-mechanisms]] — 借系统效应机制→接Arthur内生复杂性→合出路径锁定的平行验证
 - [[20260624-0039-liu-micro-events-card1-theory|20260624-0039-liu-micro-events-card1-theory]] — 借IR引入复杂系统→接本文本体论差异→冲突在可干预性边界
+- [[20260703-0022-sustainable-alternative-attractor-bridge|替代秩序的可持续性——吸引子机制]] — 借吸引子须物质化自组织，接本卡识别涌现即可干预，合出干预是培育盆地而非给蓝图。

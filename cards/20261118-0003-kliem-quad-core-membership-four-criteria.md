@@ -5,7 +5,6 @@ created: 2026-11-18T14:59:00+0800
 source: {type: article, ref: "Kliem, Frederick. 2020. 'Why Quasi-Alliances Will Persist in the Indo-Pacific? The Fall and Rise of the Quad.' Journal of Asian Security and International Affairs 7 (3): 271–304. DOI: 10.1177/2347797020962620.", page: "本地 PDF 页码 5、24–25（页码说明同 20261118-0001）。四国民主身份见 p.5；四条判据与侧翼论见 p.25；Quad-Plus 与越南见 p.24。"}
 tags: [小多边, 同盟, 印太, 东南亚, 民主, 威慑]
 links:
-  - {id: 20261030-0001, reason: "借配置判据→接成员属性划界→合出名单门槛与配置可接受性的冲突"}
   - {id: 20261030-0002, reason: "借「谁的威慑」→接越南判据→合出加入理由与被编入拒绝的张力"}
   - {id: 20260624-0003, reason: "借协议阶梯→接日菲进展→检验核心外准同盟是否绕过扩员"}
   - {id: 20260624-0004, reason: "借日澳增量→接核心内准同盟→与日菲澳菲路径对照扩员通道"}
@@ -18,7 +17,7 @@ aliases: ["Quad 核心成员的四项判据与 Quad-Plus 的侧翼地位"]
 
 ## 原文要点
 
-四项判据：四国均担忧中国；经济有韧性不受制；不隶属分散忠诚的地区组织；能投入大量军事与非军事资产（p.25）。民主「几近无关」（p.25）；扩员「注定失败」，Quad-Plus只是「side-show」（p.25）。
+要点：核心成员资格由四项非民主属性门槛划定，民主“几近无关”（p.25）；作者却把这一分类门槛直接当作扩员“注定失败”、Quad-Plus只是“side-show”的预测依据（p.25）。
 
 ## 我的判断
 
@@ -26,7 +25,6 @@ aliases: ["Quad 核心成员的四项判据与 Quad-Plus 的侧翼地位"]
 
 ## 相关卡片
 
-- [[20261030-0001-quad-acceptability-configuration-not-membership|Quad 的可接受性取决于配置，不取决于成员名单]] — 借配置判据→接成员属性划界→合出名单门槛与配置可接受性的冲突
 - [[20261030-0002-vietnam-whose-deterrence-assemblage-position|越南的判据是「谁的威慑」，不是「要不要威慑」]] — 借「谁的威慑」→接越南判据→合出加入理由与被编入拒绝的张力
 - [[20260624-0003-baldauff-heng-japan-dcas-card3-kpi-framework|五维KPI评估框架——系统评估防卫合作协议的转化潜力]] — 借协议阶梯→接日菲进展→检验核心外准同盟是否绕过扩员
 - [[20260624-0004-baldauff-heng-japan-dcas-card4-australia-case|日澳防务合作——从备忘录到RAA的增量路径]] — 借日澳增量→接核心内准同盟→与日菲澳菲路径对照扩员通道

@@ -5,6 +5,7 @@ links:
   - {id: 20260621-0016, reason: "借复杂性共振 → 接时间创造性论证 → 合出非平衡自组织"}
   - {id: 20260622-0069, reason: "借战争机器层 → 接可能性条件讨论 → 合出时间实在论补证"}
   - {id: 20260622-0066, reason: "借裂缝结构 → 接差异化生产 → 合出真实即纯粹运动"}
+  - {id: 20260622-0065, reason: "借耗散熵增→接非平衡自组织→冲突：熵增定向难容绝对新颖"}
 aliases: ["Olkowski"]
 id: 20260622-0067-olkowski-time-real-chaos-complexity
 status: permanent
@@ -17,7 +18,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：Olkowski 反牛顿式时间幻觉论，论证时间真实且创造性。资源：柏格森直觉-绵延（返回、差异、绝对新颖）；皮尔士连续体（连续性/可能性，断裂即实现）；非平衡自组织；德勒兹理念为 n 维连续多重体。
+要点：Olkowski 不止反牛顿式时间幻觉，而正面论证时间真实且具创造性，是差异的持续生产；并以柏格森绵延、皮尔士连续体、非平衡自组织与德勒兹多重体，试图使绝对新颖与断裂相容。
 
 ## 我的判断
 
@@ -28,3 +29,4 @@ Olkowski 的核心主张是把时间从块宇宙、决定论与可逆性的图�
 - [[20260621-0016-deleuze-geophilosophy-ingest|Bonta & Protevi (2004) Deleuze and Geoph]] — 借复杂性共振 → 接时间创造性论证 → 合出非平衡自组织
 - [[20260622-0069-reid-war-machine-ingest|Reid(2003) Deleuze's War Machine]] — 借战争机器层 → 接可能性条件讨论 → 合出时间实在论补证
 - [[20260622-0066-nedoh-zevnik-lacan-deleuze-disjunctive-synthesis|Nedoh & Zevnik]] — 借裂缝结构 → 接差异化生产 → 合出真实即纯粹运动
+- [[20260622-0065-nail-kinetic-theory-time-lucretius|Nail]] — 借耗散熵增→接非平衡自组织→冲突：熵增定向难容绝对新颖

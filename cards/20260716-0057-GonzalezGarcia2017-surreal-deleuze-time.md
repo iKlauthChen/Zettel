@@ -1,5 +1,5 @@
 ---
-id: 20260716-0001-GonzalezGarcia2017-surreal-deleuze-time
+id: 20260716-0057-GonzalezGarcia2017-surreal-deleuze-time
 status: permanent
 created: 2026-07-16T10:00:00+0800
 source: {type: article, ref: "González García, Ignacio. 'Formalización de la ontología del tiempo en Deleuze.' ÉNDOXA: Series Filosóficas 40 (2017): 311–334."}
@@ -7,6 +7,7 @@ tags: [德勒兹, 时间, 康威, 超现实数, 三种综合, 拉康, 西田, �
 links:
   - {id: 20260715-0024, reason: "借三综合框架→接本卡不完备论证→合出第四综合与对象a缺口"}
   - {id: 20260715-0023, reason: "借Aion/Chronos分层→接超现实数左/右切割→合出时间空形式模型"}
+  - {id: 20260715-0019, reason: "借回溯缝合层→接第四综合补闭→冲突：闭合靠回溯而非结构完备。"}
 voice_passed: true
 aliases: ["González García 2017 surreal time", "德勒兹时间本体论的形式化——超现实数"]
 ---
@@ -15,7 +16,7 @@ aliases: ["González García 2017 surreal time", "德勒兹时间本体论的形
 
 ## 原文要点
 
-要点：康威超现实数由左集/右集递归切割，被读作德勒兹的时间结构；三种综合（习惯、记忆、永恒回归）形式不完备，须以第四综合即对象a闭合递归，通向拉康的缺失逻辑与西田的「无的场所」。
+作者异于将三种综合之失效归因于阐释含混的读法，主张其乃递归闭包缺少一个不可还原剩余项；故须引入第四综合即对象a，方能闭合康威左/右集的切割，并通向缺失逻辑与「无的场所」。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["González García 2017 surreal time", "德勒兹时间本体论的形
 
 - [[20260715-0024-Li-Kelin2012-Deleuze-time|李科林的三种综合]] — 借三综合框架→接本卡不完备论证→合出第四综合与对象a缺口
 - [[20260715-0023-Luzecky2022-Deleuze-eternity|Luzecky的Aion/Chronos]] — 借Aion/Chronos分层→接超现实数左/右切割→合出时间空形式模型
+- [[20260715-0019-Solomon2014-time-subjectivity|Solomon 2014 time subjectivity]] — 借回溯缝合层→接第四综合补闭→冲突：闭合靠回溯而非结构完备。

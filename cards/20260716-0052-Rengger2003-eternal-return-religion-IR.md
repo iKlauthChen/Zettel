@@ -7,6 +7,7 @@ tags: [宗教, IR, 神圣, 主权, 流亡, 回归]
 links:
   - {id: 20260716-0039, reason: "借「纳入不重构」层→接本卡安全化回归→合出同一非对称排斥"}
   - {id: 20260716-0037, reason: "借去殖民计划层→接本卡回归即高级埋葬→比出认证权的同构"}
+  - {id: 20260622-0064, reason: "借差异选择层→接纳而不重构→冲突：复归旧框不是永恒回归"}
 voice_passed: true
 aliases: ["Rengger 2003 eternal return religion IR", "宗教在IR中的永恒回归"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Rengger 2003 eternal return religion IR", "宗教在IR中的永恒回
 
 ## 原文要点
 
-宗教在IR中被长期流放后「回归」，但回归的框架是宗教暴力、安全化；宗教被限定为「需要被管理的危险因子」，并非能重构主权、国家、正义的本体论传统（Rengger 2003）。
+要点：宗教在IR中的「回归」并非本体论在场——它经由暴力与安全化框架被重新纳入，仅被限定为需管理的危险因子，主权、国家与正义因此从未被重构（Rengger 2003）。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["Rengger 2003 eternal return religion IR", "宗教在IR中的永恒回
 
 - [[20260716-0039-Blaney-Tickner2017-worlding-decolonial|Blaney-Tickner的世界化]] — 借「纳入不重构」层→接本卡安全化回归→合出同一非对称排斥
 - [[20260716-0037-Kamola2020-decolonising-university|Kamola的去殖民大学]] — 借去殖民计划层→接本卡回归即高级埋葬→比出认证权的同构
+- [[20260622-0064-mollison-eternal-return-deleuze-nietzsche|Mollison]] — 借差异选择层→接纳而不重构→冲突：复归旧框不是永恒回归

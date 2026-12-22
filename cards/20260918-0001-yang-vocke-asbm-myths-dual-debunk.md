@@ -1,6 +1,6 @@
 ---
 id: 20260918-0001-yang-vocke-asbm-myths-dual-debunk
-status: literature
+status: permanent
 created: 2026-09-18T19:30:00+0800
 source: {type: article, ref: "楊仕樂 (Yang, Shih-yueh) & Vocke, William C. Jr. 'Myths about Anti-Ship Ballistic Missiles.' Issues & Studies 47, no. 4 (December 2011): 43-62."}
 tags: [ASBM, aircraft-carrier, deterrence, targeting-chain, Taiwan-strait, escalation-control, myth-debunking, naval-strategy]
@@ -8,9 +8,9 @@ entities: [Shih-yueh Yang, William C. Vocke, DF-21D, Erickson, Kraske, Shlapak, 
 links:
   - {id: 20260623-0005, reason: "借平台经济学层→接本卡意志结构步→合出过时与否冲突"}
   - {id: 20260620-1819, reason: "借平滑空间可见性层→接“有用必被发现”步→合出战术版矛盾"}
-  - {id: 20260623-0006, reason: "借game-changer源头层→接驳论对象步→合出前提之争对撞面"}
   - {id: 20260620-1757, reason: "借地位象征层→接升级触发器步→合出象征即引信命题"}
   - {id: 20260620-1784, reason: "借炒作周期层→接双向去魅步→合出双方同为迷思"}
+  - {id: 20260626-1138, reason: "借越胜翻转决心→接击沉触发意志动员→合出升级反生产机制"}
 voice_passed: true
 aliases: ["ASBM双方都是迷思：反舰弹道导弹改变不了游戏，因为航母本来就不是干预的关键、击沉只会escalate"]
 ---
@@ -19,7 +19,7 @@ aliases: ["ASBM双方都是迷思：反舰弹道导弹改变不了游戏，因�
 
 ## 原文要点
 
-双方共享错误框架：BMD拦截率非100%，航母“bound to be spotted”；美军干预任务可由SSGN、攻击核潜艇、轰炸机完成；击沉航母“创造愤怒”、触发升级，对北京反生产性。
+要点：双方对航母介入的攻防争论共享错误框架——BMD拦截非100%、航母必暴露、任务可由SSGN/攻击核潜艇/轰炸机完成；击沉会制造愤怒、触发升级，对北京反生产。
 
 ## 我的判断
 
@@ -29,6 +29,6 @@ aliases: ["ASBM双方都是迷思：反舰弹道导弹改变不了游戏，因�
 
 - [[20260623-0005-Hendrix论航母的代价在反舰导弹和卫星时代航母正在重蹈战列舰的覆辙昂贵脆弱且过时|Hendrix航母代价论]] — 借平台经济学层→接本卡意志结构步→合出过时与否冲突
 - [[20260620-1819-航母的可见性与脆弱性矛盾是平滑空间中秩序|航母可见性-脆弱性矛盾]] — 借平滑空间可见性层→接“有用必被发现”步→合出战术版矛盾
-- [[20260623-0006-Erickson和Wilson论中国的航母困境在反舰导弹和卫星监视时代中国面临航母还是潜艇的战略抉择|Erickson-Wilson中国航母困境]] — 借game-changer源头层→接驳论对象步→合出前提之争对撞面
 - [[20260620-1757-国家获取航母的首要动机往往是地位象征而非|航母动机=地位象征]] — 借地位象征层→接升级触发器步→合出象征即引信命题
 - [[20260620-1784-军事技术的炒作周期在推高期望的同时也为长|军事技术炒作周期]] — 借炒作周期层→接双向去魅步→合出双方同为迷思
+- [[20260626-1138-lieberman-overextension-trap|过度延伸陷阱：威慑机动必须配套"何时停止"的脱离策略]] — 借越胜翻转决心→接击沉触发意志动员→合出升级反生产机制

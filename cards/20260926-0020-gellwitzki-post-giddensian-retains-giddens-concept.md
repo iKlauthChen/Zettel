@@ -5,11 +5,11 @@ created: 2026-09-26T00:59:13+0800
 source: {type: article, ref: "Gellwitzki, C. Nicolai L. The positions of ontological (in)security in international relations: object relations, unconscious phantasies, and anxiety management. International Theory (2025): 1–33. doi:10.1017/S1752971924000125", page: "2–5, 9"}
 tags: [本体论安全, 元理论, giddens, oss, 概念混淆, 焦虑, 拉康, 存在主义, 回到根源]
 links:
-  - {id: 20260926-0021, reason: "借其四立场表 → 接本卡四立场对照 → 补足诊断细节"}
   - {id: 20260715-0001, reason: "借其拉康式幻象 → 接本卡“保留实质概念”检验 → 得典型实例"}
   - {id: 20260713-0002, reason: "借其“不可达”一支 → 接本卡四立场对照 → 验归并过强"}
   - {id: 20260715-0012, reason: "借其省化批判 → 接本卡元理论诊断 → 比另一条回根源路径"}
   - {id: 20260926-0024, reason: "借抑郁位置正面 → 接本卡焦虑管理轴线 → 合出安全指标对照"}
+  - {id: 20260703-0021, reason: "借焦虑处置二分→接极简共识仅余焦虑处理→合出此为规范重定义"}
 voice_passed: true
 aliases: ["后Giddens文献仍在用Giddens的概念", "本体论安全到底是什么"]
 ---
@@ -18,7 +18,7 @@ aliases: ["后Giddens文献仍在用Giddens的概念", "本体论安全到底是
 
 ## 原文要点
 
-要点：后 Giddens 文献多在讨论相邻概念而非本体论安全本身（pp.2–3）；四取径“保留了 Giddens 本质化的概念化，最多只是用自己的术语重述它”（p.3）；作者另提“极简共识”（p.5）。
+要点：后Giddens四取径并非推进本体论安全研究，而是保留Giddens本质化的安全概念化，至多以自身术语重述（pp.2–3；p.3）。
 
 ## 我的判断
 
@@ -26,8 +26,8 @@ aliases: ["后Giddens文献仍在用Giddens的概念", "本体论安全到底是
 
 ## 相关卡片
 
-- [[20260926-0021-gellwitzki-positions-security-insecurity-regression-is-insecurity|(不)安全即两个克莱因位置；并且：退行本身就是不安全，不是安全与不安全之间的空间]] — 借其四立场表 → 接本卡四立场对照 → 补足诊断细节
 - [[20260715-0001-Eberle2017-fantasy-ontological-security|Eberle：幻象与本体论安全]] — 借其拉康式幻象 → 接本卡“保留实质概念”检验 → 得典型实例
 - [[20260713-0002-Vulovic-Ejdus2024-objet-a-ontological-security|Vulović 与 Ejdus：对象 a]] — 借其“不可达”一支 → 接本卡四立场对照 → 验归并过强
 - [[20260715-0012-Markland2026-provincialising-ontological-insecurity|Markland：省的化本体论不安全]] — 借其省化批判 → 接本卡元理论诊断 → 比另一条回根源路径
 - [[20260926-0024-gellwitzki-depressive-position-reparation-guilt-as-security|抑郁位置的正面：修补、内疚／羞愧是安全的指标，以及"促进本体论安全的实践"]] — 借抑郁位置正面 → 接本卡焦虑管理轴线 → 合出安全指标对照
+- [[20260703-0021-Zevnik2023-anxious-politics|Zevnik 2023 anxious politics statue removal]] — 借焦虑处置二分→接极简共识仅余焦虑处理→合出此为规范重定义

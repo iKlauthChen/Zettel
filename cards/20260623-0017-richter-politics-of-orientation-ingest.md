@@ -4,6 +4,7 @@ tags: [richter, 德勒兹, 卢曼, deleuze, ingest, vs, 折叠, 取向, 最强, 
 links:
   - {id: 20260623-0018, reason: "借空间物质德勒兹，接本卡表面意义德勒兹，对照二者分化"}
   - {id: 20260623-0019, reason: "借逻辑形式化德勒兹，接本卡社会理论德勒兹，合出冲突对照"}
+  - {id: 20260622-0066, reason: "借析取综合保留两支差异，接本卡折叠德勒兹与卢曼，合出跨传统并置不化约的合法性。"}
 aliases: ["6 张原子卡，覆盖 Richter 德勒兹-卢曼折叠全貌"]
 id: 20260623-0017-richter-politics-of-orientation-ingest
 status: permanent
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：通过意义/感知（sense/Sinn）概念，将德勒兹《意义的逻辑》的后结构主义本体论与卢曼社会系统论折叠，形成分析新自由主义下民主政治功能转型的批判政治理论；核心概念为“取向政治”（politics of orientation）。
+要点：作者以意义/感知概念折叠德勒兹后结构主义本体论与卢曼社会系统论，主张新自由主义下民主政治的功能已非有效导向，而是提供复杂性减缩的“取向政治”，后真相民粹为其最有效形式。
 
 ## 我的判断
 
@@ -26,3 +27,4 @@ voice_passed: false
 
 - [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 借空间物质德勒兹，接本卡表面意义德勒兹，对照二者分化
 - [[20260623-0019-shores-logic-deleuze-ingest|9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌]] — 借逻辑形式化德勒兹，接本卡社会理论德勒兹，合出冲突对照
+- [[20260622-0066-nedoh-zevnik-lacan-deleuze-disjunctive-synthesis|Nedoh & Zevnik —— Lacan and Deleuze: A Disjunctive Synthesis (全书概览)]] — 借析取综合保留两支差异，接本卡折叠德勒兹与卢曼，合出跨传统并置不化约的合法性。

@@ -7,6 +7,7 @@ tags: [德勒兹, 加塔利, 装配, 环境, 辖域, 机器, 重复, 地理学]
 links:
   - {id: 20260621-0453, reason: "借其可操作地理框架→补refrain节段→合出装配三态分析"}
   - {id: 20260716-0003, reason: "借相同辖域化/解域化框架→接三态节律调整→冲突在理论纵深"}
+  - {id: 20260716-0041, reason: "借边界即分析终点，反压主卡永不完成说：冲突在边界能否封口，需补暂时稳定化判据。"}
 voice_passed: true
 aliases: ["Abrahams 2025 assemblage geography", "装配的新地理学洞见"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Abrahams 2025 assemblage geography", "装配的新地理学洞见"]
 
 ## 原文要点
 
-要点：Abrahams（2025）诠释《千高原》第11章重复（ritornello）：装配在形成、重新形成、消散三态间节律性转换；环境—机器—重复三重地理学在同一装配中并行运作。
+要点：Abrahams（2025）释《千高原》第11章重复：装配非部件集合或稳定结构，而是在形成、重新形成、消散三态间节律性转换，从不停留于最终态。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["Abrahams 2025 assemblage geography", "装配的新地理学洞见"]
 
 - [[20260621-0453-BontaProtevi这本书的独特贡献是把DG地理哲学从隐喻变为可操作的分析框架但其过度依赖DeLanda解读是一个局限|Bonta-Protevi地理哲学]] — 借其可操作地理框架→补refrain节段→合出装配三态分析
 - [[20260716-0003-Mutabdzija2022-Balkan-geophilosophy|巴尔干地理哲学]] — 借相同辖域化/解域化框架→接三态节律调整→冲突在理论纵深
+- [[20260716-0041-Lenco2014-reintroducing-deleuze-IR|Lenco 2014 re-introducing Deleuze IR]] — 借边界即分析终点，反压主卡永不完成说：冲突在边界能否封口，需补暂时稳定化判据。

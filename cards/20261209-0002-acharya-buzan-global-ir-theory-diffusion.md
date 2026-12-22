@@ -8,6 +8,7 @@ links:
   - {id: 20260714-0010, reason: "借社会多重性层→接本卡理论生产迁移→合出从社会到理论的扩界"}
   - {id: 20260928-0005, reason: "借表征多元经验层→接本卡多样性预测→检验综合是否产生多样"}
   - {id: 20260926-0004, reason: "借对话错位实例→接本卡综合非趋同→合出争点重定位"}
+  - {id: 20260703-0012, reason: "借预象规范调节→接多样兼作预测评价→合出评价与预测可分"}
 voice_passed: true
 aliases: ["IR 思想的扩散不平衡且综合", "后发者有真实的理论能动性"]
 ---
@@ -16,7 +17,7 @@ aliases: ["IR 思想的扩散不平衡且综合", "后发者有真实的理论�
 
 ## 原文要点
 
-IR思想扩散亦不平衡而综合：“uneven and combined... not Waltzian uniformity, but Rosenbergian diversity”(p.11)。
+要点：IR思想扩散呈“uneven and combined”，不是沃尔兹式均质，而是罗森伯格式多样（p.11）。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ IR思想扩散亦不平衡而综合：“uneven and combined... not Waltzian uni
 - [[20260714-0010-Rosenberg2016-IR-prison-political-science|Rosenberg 2016：IR 在政治学的监狱中]] — 借社会多重性层→接本卡理论生产迁移→合出从社会到理论的扩界
 - [[20260928-0005-eun-ir-pluralism-representational-diversity|Eun：IR 的多元主要是表征多元]] — 借表征多元经验层→接本卡多样性预测→检验综合是否产生多样
 - [[20260926-0004-jackson-nexon-modalities-of-relations-china-dialogue|中英关系主义对话的错位]] — 借对话错位实例→接本卡综合非趋同→合出争点重定位
+- [[20260703-0012-Coward2024-four-traditions-future|国际关系未来思考的四种传统]] — 借预象规范调节→接多样兼作预测评价→合出评价与预测可分

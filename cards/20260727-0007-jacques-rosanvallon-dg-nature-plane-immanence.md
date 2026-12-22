@@ -6,10 +6,10 @@ source: {type: article, ref: "Jacques, Vincent & Jérôme Rosanvallon. 2021. 'To
 tags: [德勒兹, 加塔利, 自然, 内在性, 单义性, 蒙特贝洛, 拉图尔, 加西亚, 梅亚苏, 巴迪欧, 思辨实在论, 平面本体论]
 links:
   - {id: 20260727-0006, reason: "借其自然/文化超越层→接本卡单义性区分→合出形而上学深化"}
-  - {id: 20260630-0001, reason: "借实际/强度/虚拟层→接本卡单义性→合出等价表达"}
   - {id: 20260727-0001, reason: "借BP新大地层→接本卡包纳性自然→合出同一单义性预设"}
   - {id: 20260621-0440, reason: "借虚拟替代可能层→接本卡内在性平面→合出基础关联"}
   - {id: 20260716-0041, reason: "借Lenco反碎片化层→接本卡定位步骤→合出同一核心"}
+  - {id: 20260716-0013, reason: "借无端点关系→接内在通信构成平面→合出非物共处的生成平面"}
 voice_passed: true
 aliases: ["D&G单义性自然平面 vs 当代形而上学"]
 ---
@@ -18,7 +18,7 @@ aliases: ["D&G单义性自然平面 vs 当代形而上学"]
 
 ## 原文要点
 
-Montebello：D&G自然是“包纳性的、差异的、复多的、非人类中心论的”。其单义性平面区别于Latour不可化约论、Garcia平面本体论、Meillassoux/Badiou数学复多；赌注是识别存在与思想，拒可思者与存在的首要性。
+Montebello：D&G的单义性自然平面是包纳、差异、复多、非人类中心的，区别于Latour不可化约论、Garcia平面本体论、Meillassoux/Badiou数学复多；赌注是同一存在与思想，拒可思者与存在的首要性。
 
 ## 我的判断
 
@@ -27,7 +27,7 @@ Montebello：D&G自然是“包纳性的、差异的、复多的、非人类中�
 ## 相关卡片
 
 - [[20260727-0006-jacques-rosanvallon-dg-metaphysics-beyond-nature-culture|D&G形而上学已超越自然/文化二元论]] — 借其自然/文化超越层→接本卡单义性区分→合出形而上学深化
-- [[20260630-0001-bonta-protevi-delanda-ontology-actual-intensive-virtual|Bonta-Protevi的DeLanda式本体论重构]] — 借实际/强度/虚拟层→接本卡单义性→合出等价表达
 - [[20260727-0001-bonta-protevi-geophilosophy-new-earth-complexity|Bonta-Protevi导论：地球哲学与复杂性理论]] — 借BP新大地层→接本卡包纳性自然→合出同一单义性预设
 - [[20260621-0440-Deleuze的本体论以虚拟替代可能用吸引子结构解释物质系统的创造性|德勒兹本体论以虚拟替代可能]] — 借虚拟替代可能层→接本卡内在性平面→合出基础关联
 - [[20260716-0041-Lenco2014-reintroducing-deleuze-IR|Lenco 2014重新引入德勒兹到IR]] — 借Lenco反碎片化层→接本卡定位步骤→合出同一核心
+- [[20260716-0013-Thiele2016-immanence-becoming|Thiele 2016 immanence becoming]] — 借无端点关系→接内在通信构成平面→合出非物共处的生成平面

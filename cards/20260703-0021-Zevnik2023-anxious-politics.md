@@ -8,6 +8,7 @@ links:
   - {id: 20260703-0017, reason: "借特刊导言定位 → 接本卡概念展开 → 合出焦虑政治坐标"}
   - {id: 20260703-0019, reason: "借症候断裂分析 → 接本卡焦虑时刻 → 合出模式与情感双层"}
   - {id: 20260703-0020, reason: "借anxious gaze → 接本卡系统焦虑政治 → 合出凝视到框架升级"}
+  - {id: 20260716-0032, reason: "借幻象管理焦虑→接开放性再制度化风险→合出共处被可控叙事吸纳"}
 voice_passed: true
 aliases: ["Zevnik 2023 anxious politics statue removal"]
 ---
@@ -16,7 +17,7 @@ aliases: ["Zevnik 2023 anxious politics statue removal"]
 
 ## 原文要点
 
-Zevnik（2023）以推倒奴隶制与邦联雕像为案例，借拉康焦虑理论提出“焦虑政治”：焦虑是主体构成的基础构件而非情感；分析分“对抗焦虑”（重建旧叙事幻象）与“与焦虑共处”（损毁disfigurement使雕像成为开放争议场域）。
+要点：Zevnik（2023）不按进步/保守立场区分雕像行动，而按如何处置焦虑：拆除若重建旧叙事幻象属「对抗焦虑」，损毁若使对象保持开放、争议可见属「与焦虑共处」。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ Zevnik（2023）以推倒奴隶制与邦联雕像为案例，借拉康焦虑理�
 - [[20260703-0017-Zevnik-Mandelbaum-ISQ2023-lacanian-IR|拉康在IR中的缺席与回归]] — 借特刊导言定位 → 接本卡概念展开 → 合出焦虑政治坐标
 - [[20260703-0019-Zevnik2018-symptom-fantasy-Guantanamo|link]] — 借症候断裂分析 → 接本卡焦虑时刻 → 合出模式与情感双层
 - [[20260703-0020-Zevnik2016-face-politics|面孔政治]] — 借anxious gaze → 接本卡系统焦虑政治 → 合出凝视到框架升级
+- [[20260716-0032-Jacobsen-Norgaard2024-fantasies-explainable-AI|Jacobsen-Nørgaard 2024 fantasies explainable AI]] — 借幻象管理焦虑→接开放性再制度化风险→合出共处被可控叙事吸纳

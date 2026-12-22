@@ -8,6 +8,7 @@ description: Brooks1986海军力量与国家安全——美国海洋战略的冷
 links:
   - {id: 20260624-0067, reason: "借内部政治驱动，接本卡理性前提，检验扩张动因的冲突点"}
   - {id: 20260624-0065, reason: "借其他大国海军战略，接本卡美国官方一手版本，合出横向比较框架"}
+  - {id: 20260624-0089, reason: "借其苏联转型靠防御学说与连贯决策，接本卡案例边界，合出对华不能照搬苏联假设。"}
 voice_passed: false
 source: {type: article, ref: "Linton F. Brooks, 'Naval Power and National Security: The Case for the Maritime Strategy,' *International Security* 11:2 (Fall 1986), pp. 58–88.", page: "pp. 58–88"}
 ---
@@ -16,7 +17,7 @@ source: {type: article, ref: "Linton F. Brooks, 'Naval Power and National Securi
 
 ## 原文要点
 
-「在冲突初期、以强力、全球性、前沿部署的方式使用海上力量」，以威慑苏联并在威慑失败后实现战争目标（p.58-59）。三阶段以「战争终止杠杆」收尾，即威胁SSBN、改变核力量对比（p.64-66）。
+要点：作者主张海上力量在冲突初期以强力、全球性、前沿部署使用以威慑苏联，并在威慑失败后实现战争目标；其差异在于三阶段以威胁SSBN、改变核力量对比的「战争终止杠杆」收尾（p.58-59、p.64-66）。
 
 ## 我的判断
 
@@ -26,3 +27,4 @@ source: {type: article, ref: "Linton F. Brooks, 'Naval Power and National Securi
 
 - [[20260624-0067-original-batch1-naval-politics|海军政治学]] — 借内部政治驱动，接本卡理性前提，检验扩张动因的冲突点
 - [[20260624-0065-original-batch1-great-power-naval-strategy|大国海军战略比较]] — 借其他大国海军战略，接本卡美国官方一手版本，合出横向比较框架
+- [[20260624-0089-qin-land-maritime-card4-soviet-china|苏联成功转型与中国面临的挑战]] — 借其苏联转型靠防御学说与连贯决策，接本卡案例边界，合出对华不能照搬苏联假设。

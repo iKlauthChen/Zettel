@@ -6,6 +6,8 @@ source: {type: article, ref: "Mutabdžija, Goran. 'Deleuze and Guattari Geophilo
 tags: [地理哲学, 巴尔干, 辖域化, 解域化, 再辖域化, 层, 叙事]
 links:
   - {id: 20260621-0453, reason: "借其可操作框架 → 接本卡巴尔干层叠分析 → 校验经验可追踪性"}
+  - {id: 20260716-0026, reason: "借再辖域化仍部分解域→限定回返旧层为闭合型→补时间折叠类型判据"}
+  - {id: 20261020-0002, reason: "借体积非固定容量→质疑“过小空间”的容量判据→过密改按动态体积计量"}
 voice_passed: true
 aliases: ["Mutabdžija 2022 Balkan geophilosophy", "巴尔干的地理哲学"]
 ---
@@ -14,7 +16,7 @@ aliases: ["Mutabdžija 2022 Balkan geophilosophy", "巴尔干的地理哲学"]
 
 ## 原文要点
 
-要点：以辖域化—解域化—再辖域化读巴尔干"层叠体"：罗马道路、奥斯曼米利特、民族-宗教迁移、20世纪国界层层叠加；每次解域化后的再辖域化常回到过时旧层，形成"时间折叠"（Mutabdžija 2022）。
+要点：与“再辖域化生成新秩序”的线性预期不同，巴尔干层叠体中每次解域化后的再辖域化常回返到已过时的旧层，形成“时间折叠”（Mutabdžija 2022）。
 
 ## 我的判断
 
@@ -23,3 +25,5 @@ aliases: ["Mutabdžija 2022 Balkan geophilosophy", "巴尔干的地理哲学"]
 ## 相关卡片
 
 - [[20260621-0453-BontaProtevi这本书的独特贡献是把DG地理哲学从隐喻变为可操作的分析框架但其过度依赖DeLanda解读是一个局限|Bonta-Protevi地理哲学]] — 借其可操作框架 → 接本卡巴尔干层叠分析 → 校验经验可追踪性
+- [[20260716-0026-Shani2025-deterritorialising-memory|Shani 2025 deterritorialising lieux de memoire]] — 借再辖域化仍部分解域→限定回返旧层为闭合型→补时间折叠类型判据
+- [[20261020-0002-volume-not-container-seawater-volume-mutable|体积不是容器：海水的体积是变量，所以争夺有深度]] — 借体积非固定容量→质疑“过小空间”的容量判据→过密改按动态体积计量

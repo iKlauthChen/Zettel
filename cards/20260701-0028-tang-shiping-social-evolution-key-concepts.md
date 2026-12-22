@@ -5,10 +5,10 @@ created: 2026-07-01T19:05:00+0800
 source: {type: book, ref: "唐世平《国际政治的社会演化》"}
 tags: [唐世平, 社会演化, 变异选择遗传, 进攻性现实主义, 防御性现实主义, 和平制度化]
 links:
-  - {id: 20260624-0116, reason: "借先驱论文的米尔斯海默→杰维斯论证，接本卡阶段论，核对来源"}
   - {id: 20260701-0011, reason: "借2019秩序变迁应用，接本卡演化框架，看五渠道如何展开"}
   - {id: 20260701-0015, reason: "借战略透支机制，接本卡征服愈难—学习链，检验扩张不可持续"}
   - {id: 20261110-0001, reason: "借2025生态位建构，接权力选择变量，对读机制扩容是否冲突"}
+  - {id: 20261110-0003, reason: "借人工选择与遗传→接权力选择变量→合出存续非进步"}
 voice_passed: true
 aliases: ["国际政治的社会演化核心概念", "Tang social evolution"]
 ---
@@ -17,7 +17,7 @@ aliases: ["国际政治的社会演化核心概念", "Tang social evolution"]
 
 ## 原文要点
 
-要点：“变异—选择—遗传”为核心机制，非目的论；社会演化具物质+观念双重基因，观念突变非随机，学习为遗传机制，“权力是关键选择变量”；系统影响国家有五渠道，和平制度化需四条件；学者任务在揭示制度伪善与不公。
+要点：以“变异—选择—遗传”统一解释社会演化，物质与观念双重基因并存，学习即遗传、权力为关键选择变量，且明言非目的论。
 
 ## 我的判断
 
@@ -25,7 +25,7 @@ aliases: ["国际政治的社会演化核心概念", "Tang social evolution"]
 
 ## 相关卡片
 
-- [[20260624-0116-tang-social-evolution-card1-core-thesis|20260624-0116-tang-social-evolution-card1-core-thesis]] — 借先驱论文的米尔斯海默→杰维斯论证，接本卡阶段论，核对来源
 - [[20260701-0011-tang-shiping-international-order-change|20260701-0011-tang-shiping-international-order-change]] — 借2019秩序变迁应用，接本卡演化框架，看五渠道如何展开
 - [[20260701-0015-strategic-overextension-analysis|20260701-0015-strategic-overextension-analysis]] — 借战略透支机制，接本卡征服愈难—学习链，检验扩张不可持续
 - [[20261110-0001-nct-critique-and-snc-human-exception|唐世平 2025：NCT 的批评与 SNC 的人类例外辩护]] — 借2025生态位建构，接权力选择变量，对读机制扩容是否冲突
+- [[20261110-0003-social-power-cumulative-effects-harmful-niches|社会权力、累积效应与有害生态位的持存]] — 借人工选择与遗传→接权力选择变量→合出存续非进步

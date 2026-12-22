@@ -9,6 +9,7 @@ id: 20260622-0070-sheldahl-thomason-deleuze-foucault-time
 status: permanent
 created: 2026-06-22T16:34:40+0800
 description: Sheldahl-Thomason——德勒兹与福柯：时间与不合时宜，新之生产的两种途径
+source: {type: article, ref: "Sheldahl-Thomason——德勒兹与福柯：时间与不合时宜，新之生产的两种途径（卡面未记年卷期）"}
 voice_passed: false
 ---
 
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：德勒兹从时间总体（三综合，第三综合为空形式、caesura）走向普遍历史；福柯拒绝先验时间，以档案与历史先验做经验分析，不连续性为工作概念。两条路径共享尼采血统，形式与实证性构成对称张力。
+要点：德勒兹以时间总体（三综合、空形式）走向普遍历史；福柯拒绝先验时间，以档案与历史先验做经验分析、不连续性为工作概念。两者共享尼采血统，差别在形式与实证性的对称张力。
 
 ## 我的判断
 

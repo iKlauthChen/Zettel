@@ -7,6 +7,7 @@ tags: [战争, 写作, 良知, 伦理, 德里达, 德国, 小说]
 links:
   - {id: 20260716-0046, reason: "借Kant道德律批判→接好良知装置→合出理性义务与自我说服同源"}
   - {id: 20260716-0040, reason: "借战争本体论→接小说如何写战争→合出写作即争夺战争界定权"}
+  - {id: 20260624-0053, reason: "借心内法西斯→接好良知装置内化→合出战争可思的欲望条件"}
 voice_passed: true
 aliases: ["Zehfuss 2004 writing war", "战争写作——反好良知"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Zehfuss 2004 writing war", "战争写作——反好良知"]
 
 ## 原文要点
 
-「好良知」是使战争可被思考、被正当化的伦理装置，也是战争得以持续的伦理条件。Zehfuss 以 Ledig《斯大林管风琴》与 Walser《飞泉池》为例，追问「写战争」的伦理（Zehfuss 2004）。
+要点：Zehfuss（2004）所谓「好良知」不是战争之后的辩解，而是使战争可被思考、被正当化并得以持续的伦理装置。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["Zehfuss 2004 writing war", "战争写作——反好良知"]
 
 - [[20260716-0046-Behnke2008-eternal-peace-graveyard|Behnke的Kant批判]] — 借Kant道德律批判→接好良知装置→合出理性义务与自我说服同源
 - [[20260716-0040-Nordin-Oberg2015-targeting-ontology-war|Nordin-Öberg的战争本体论]] — 借战争本体论→接小说如何写战争→合出写作即争夺战争界定权
+- [[20260624-0053-luan-dong-deleuze-creation-card5-schizoanalysis|分裂分析——对精神分析学的颠覆与欲望的政治经济学]] — 借心内法西斯→接好良知装置内化→合出战争可思的欲望条件

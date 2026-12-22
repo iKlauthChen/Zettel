@@ -3,6 +3,7 @@ tags: [baldauff, KPI, 日本, 防务, 日澳, ACSA, 合作, 签署, RAA]
 links:
   - {id: 20260624-0037, reason: "借台海协同命题→接互操作性一步→检验增量路径能否用于危机情境"}
   - {id: 20260622-0056, reason: "借澳拒止威慑中日本角色→接同盟外基准→对照其战略位置是否匹配"}
+  - {id: 20260624-0005, reason: "借GCAP例→接潜艇失败经验转化→合出产业与政治匹配条件"}
 aliases: ["日澳防务合作——从备忘录到RAA的增量路径"]
 id: 20260624-0004-baldauff-heng-japan-dcas-card4-australia-case
 status: permanent
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：日澳防务合作由2003年防务交流备忘录起步，经ISA、ACSA，至2022年RAA逐级推进，形成从政治意向到互操作性的增量路径；2014年潜艇DET&TCA因工业生态与政治意志不足而失败。
+要点：日澳2003至2022的防务合作呈逐级增量，但2014年潜艇DET&TCA虽已签署仍失败——增量路径并非自动推进，须产业生态与政治意志匹配。
 
 ## 我的判断
 
@@ -26,3 +27,4 @@ voice_passed: false
 
 - [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan|历史案例验证与台海危机应用]] — 借台海协同命题→接互操作性一步→检验增量路径能否用于危机情境
 - [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 借澳拒止威慑中日本角色→接同盟外基准→对照其战略位置是否匹配
+- [[20260624-0005-baldauff-heng-japan-dcas-card5-uk-case|日英防务合作——从投资关系向军事工业合作的转型]] — 借GCAP例→接潜艇失败经验转化→合出产业与政治匹配条件

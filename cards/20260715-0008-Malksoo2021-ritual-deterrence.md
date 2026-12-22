@@ -6,6 +6,8 @@ source: {type: article, ref: "Mälksoo, Maria. 'A ritual approach to deterrence:
 tags: [威慑, 仪式, 述行性, 本体论安全, 身份, 战略实践]
 links:
   - {id: 20260713-0003, reason: "借例行化层 → 接威慑身份固化步 → 合出「威慑即身份」变体"}
+  - {id: 20261209-0009, reason: "借演习周期替代条文→接身份宣告的共享意义→合出承诺靠仪式维持"}
+  - {id: 20260715-0014, reason: "借俄信号被误读检验，接本卡仪式失败未刻画，合出共享意义破裂即失效。"}
 voice_passed: true
 aliases: ["Mälksoo 2021 ritual deterrence", "我威慑故我在"]
 ---
@@ -14,7 +16,7 @@ aliases: ["Mälksoo 2021 ritual deterrence", "我威慑故我在"]
 
 ## 原文要点
 
-「I am, therefore I deter」：威慑非理性计算，而是述行性仪式实践，威慑构成行为体身份。三功能：约束（锁定行为轨道）、释放（军力展示获正当性）、抑制（惯例刹车）；本质为共享意义共同体（Mälksoo 2021）。
+要点：威慑不是行为体权衡后选出的手段，而是述行性仪式实践，构成行为体身份（「我威慑故我在」）；约束、释放、抑制三功能有条件的组合（Mälksoo 2021）。
 
 ## 我的判断
 
@@ -23,3 +25,5 @@ aliases: ["Mälksoo 2021 ritual deterrence", "我威慑故我在"]
 ## 相关卡片
 
 - [[20260713-0003-Mitzen2006-ontological-security-routines|Mitzen的OSS]] — 借例行化层 → 接威慑身份固化步 → 合出「威慑即身份」变体
+- [[20261209-0009-ritualized-commitment-without-treaty|无条约的承诺靠重复执行：可信度的第四条路径]] — 借演习周期替代条文→接身份宣告的共享意义→合出承诺靠仪式维持
+- [[20260715-0014-Adamsky2025-Russian-deterrence|Adamsky 2025 Russian deterrence]] — 借俄信号被误读检验，接本卡仪式失败未刻画，合出共享意义破裂即失效。

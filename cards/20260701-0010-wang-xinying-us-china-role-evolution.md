@@ -8,6 +8,7 @@ links:
   - {id: 20260701-0002, reason: "借primacy共识层 → 核对四阶段演变 → 合出共识的具体化"}
   - {id: 20260701-0004, reason: "借Boggs矛盾批评 → 对比各阶段强度 → 冲突在矛盾是否内嵌"}
   - {id: 20260701-0008, reason: "借杨原理论层 → 为四阶段补理论定位 → 合出策略演化"}
+  - {id: 20260624-0162, reason: "借方向性非进步史观→接结构性矛盾积累→合出阶段内并存张力"}
 voice_passed: true
 aliases: ["美国对华认知四阶段", "王新影2021"]
 ---
@@ -16,7 +17,7 @@ aliases: ["美国对华认知四阶段", "王新影2021"]
 
 ## 原文要点
 
-要点：四阶段：1987–1993合作对话为主；1994–2000接触+遏制；2001–2015「负责任的利益攸关者」；2017年后列为「修正主义国家」「战略竞争者」。认知恶化系结构性矛盾积累，防范从未放弃。
+要点：以17份NSS报告划分四阶段，只表明美国战略认知的制度化表达，不能当中立认知记录；其“结构性矛盾积累、防范从未放弃”的连续性，须以每阶段合作与防范并存的张力可见为前提，否则会被阶段标签掩盖。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ aliases: ["美国对华认知四阶段", "王新影2021"]
 - [[20260701-0002-friedman-logan-why-washington-no-grand-strategy|20260701-0002-friedman-logan-why-washington-no-grand-strategy]] — 借primacy共识层 → 核对四阶段演变 → 合出共识的具体化
 - [[20260701-0004-boggs-us-grand-strategy-contradictions|20260701-0004-boggs-us-grand-strategy-contradictions]] — 借Boggs矛盾批评 → 对比各阶段强度 → 冲突在矛盾是否内嵌
 - [[20260701-0008-yang-yuan-rise-concede-or-confront|20260701-0008-yang-yuan-rise-concede-or-confront]] — 借杨原理论层 → 为四阶段补理论定位 → 合出策略演化
+- [[20260624-0162-zhao-time-temporality-card3-four-powers-temporal|四种竞争性权力的不同时间性]] — 借方向性非进步史观→接结构性矛盾积累→合出阶段内并存张力

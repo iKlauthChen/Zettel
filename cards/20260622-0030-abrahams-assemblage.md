@@ -18,7 +18,7 @@ aliases: ["装配是从混沌到宇宙之间的运动"]
 
 ## 原文要点
 
-「from chaos…intra-assemblage…interassemblage…all three at once.」装配非固定实体，出现即在途中；批「一切皆装配」为空能指（第11 plateau）。
+要点：装配不是可定位的固定实体，而是混沌、装配内与装配间三重运动同时展开的生成过程；它一出现便已在途中，故批「一切皆装配」为空能指（第11 plateau）。
 
 ## 我的判断
 

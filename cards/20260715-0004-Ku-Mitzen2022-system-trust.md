@@ -6,6 +6,8 @@ source: {type: article, ref: "Ku, Minseon, and Jennifer Mitzen. 'The Dark Matter
 tags: [本体论安全, 系统信任, 峰会, 国家人格, 外交, 暗物质]
 links:
   - {id: 20260713-0003, reason: "借OSS例行化→接系统信任生产→合出被动防御与主动构成之别"}
+  - {id: 20261209-0009, reason: "借仪式重复→接峰会展演确认人格→合出承诺可信度靠周期仪式维系"}
+  - {id: 20260715-0008, reason: "借述行仪式构成身份，接峰会确认国家人格，合出制度展演维系系统信任。"}
 voice_passed: true
 aliases: ["Ku-Mitzen 2022 system trust", "世界政治的暗物质——系统信任"]
 ---
@@ -14,7 +16,7 @@ aliases: ["Ku-Mitzen 2022 system trust", "世界政治的暗物质——系统�
 
 ## 原文要点
 
-要点：系统信任是对国际社会秩序及其排序原则的信心，其索引是国家人格；峰会作为制度场域，展演并确认国家人格，从而维系信任，构成外交运作的“暗物质”。
+要点：信任的对象不是国家对国家的人格化信任，而是对国际社会秩序及其排序原则的信心，其索引是国家人格；峰会不只谈判，而是展演、确认国家人格并维系系统信任的制度场域。
 
 ## 我的判断
 
@@ -23,3 +25,5 @@ aliases: ["Ku-Mitzen 2022 system trust", "世界政治的暗物质——系统�
 ## 相关卡片
 
 - [[20260713-0003-Mitzen2006-ontological-security-routines|Mitzen的OSS起源]] — 借OSS例行化→接系统信任生产→合出被动防御与主动构成之别
+- [[20261209-0009-ritualized-commitment-without-treaty|无条约的承诺靠重复执行：可信度的第四条路径]] — 借仪式重复→接峰会展演确认人格→合出承诺可信度靠周期仪式维系
+- [[20260715-0008-Malksoo2021-ritual-deterrence|Mälksoo 2021 ritual deterrence]] — 借述行仪式构成身份，接峰会确认国家人格，合出制度展演维系系统信任。

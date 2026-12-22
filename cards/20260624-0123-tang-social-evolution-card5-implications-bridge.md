@@ -1,6 +1,7 @@
 ---
 name: tang-social-evolution-card5-implications-bridge
 id: 20260624-0123-tang-social-evolution-card5-implications-bridge
+status: permanent
 created: 2026-06-24T15:42:24+0800
 source: {type: multiple, ref: "综合卡：旧格式桥接卡 批次合成，原卡未记单一出处"}
 tags: [social-evolution, bridge, tang, evolution, IR]
@@ -19,7 +20,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：唐世平社会进化论是CAS在国际关系中的具体化应用，并增加精神力量维度；国家作为适应性主体，通过社会拉马克遗传从历史学习，征服困难促使其从进攻性转向防御性战略。
+要点：唐世平社会进化论将国家视为适应性主体，强调其经社会拉马克遗传从历史学习、由征服困难驱动从进攻性转向防御性战略的内生变革，异于外部冲击转型论。
 
 ## 我的判断
 

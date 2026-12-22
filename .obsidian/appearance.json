@@ -1,7 +1,11 @@
 {
-  "cssTheme": "Underwater",
+  "cssTheme": "Mokume",
   "showRibbon": true,
   "baseFontSizeAction": false,
   "translucency": true,
-  "nativeMenus": false
+  "nativeMenus": false,
+  "interfaceFontFamily": "PingFang SC",
+  "enabledCssSnippets": [
+    "mokume-fixes"
+  ]
 }

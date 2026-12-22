@@ -8,6 +8,7 @@ links:
   - {id: 20260624-0022, reason: "借执假为真机制→接彼得大帝案例→合出主体间性解释"}
   - {id: 20260624-0147, reason: "借客观局限维度→补彼得案例的主观故意→合出完整来源谱系"}
   - {id: 20260624-0157, reason: "借区域化意向→接Fennoscandia想象→合出超越国界的区域建构"}
+  - {id: 20260624-0132, reason: "借自下而上草根话语→接虚构驱动的接受层→补情感动员机制"}
 aliases: ["marklund-kjellen-geopolitics-soft-power-card2-bridge"]
 voice_passed: false
 ---
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：Marklund（2015）重读Kjellén，认为其既非地理决定论也非纯话语建构论，而在两者间建立相互构成关系；“软权力”百年前已被论述，“硬-软”二分具误导性，地缘政治想象具有建构性。
+要点：Marklund（2015）重读Kjellén，主张地理强制与地缘想象相互构成，故其既不属地理决定论也不属话语建构论；据此“软权力”百年前已获论述，“硬-软”二分具误导性。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ Kjellén的价值在于不把地理与话语二分：地理强制与地缘想象
 - [[20260624-0022-hu-liu-geopolitical-intersubjectivity-card1-core-thesis|论地缘战略的主体间性]] — 借执假为真机制→接彼得大帝案例→合出主体间性解释
 - [[20260624-0147-yang-complex-system-card5-false-as-true|执假为真——国际政治复合系统中的虚假意象及其生产]] — 借客观局限维度→补彼得案例的主观故意→合出完整来源谱系
 - [[20260624-0157-zhang-regionalization-securitization-card1-core-thesis|区域化与安全化悖论——核心论题]] — 借区域化意向→接Fennoscandia想象→合出超越国界的区域建构
+- [[20260624-0132-wang-zhu-emotional-geopolitics-card1-turn|地缘政治的"情感转向"——反理性、个体化、日常生活化]] — 借自下而上草根话语→接虚构驱动的接受层→补情感动员机制

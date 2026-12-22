@@ -9,6 +9,7 @@ description: Retaillé2000历史中的地缘政治——三种模型家族(帝�
 links:
   - {id: 20260624-0099, reason: "借其法国传统定位，接本卡三模型划分，校正英美IR框架的适用边界"}
   - {id: 20260624-0057, reason: "借Kjellén谱系，接国家模型一节，检验核心-边缘说的当代延续"}
+  - {id: 20260624-0069, reason: "借过度积累→接本卡自我实现→冲突：物质根源非模型制造"}
 voice_passed: false
 ---
 
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：地缘政治以非常意识形态的方式组合科学知识片段，以合法化某种政治论点（p.35）。模型是定时的，包含大量作为第二层正当化的历史话语。
+要点：地缘政治以意识形态方式组合科学知识片段来合法化政治论点，而非中性再现；历史话语只作第二层正当化（p.35）。
 
 ## 我的判断
 
@@ -26,3 +27,4 @@ voice_passed: false
 
 - [[20260624-0099-retaille-geopolitics-history-card2-bridge|retaille-geopolitics-history-card2-bridg]] — 借其法国传统定位，接本卡三模型划分，校正英美IR框架的适用边界
 - [[20260624-0057-marklund-kjellen-geopolitics-soft-power-card2-bridge|marklund-kjellen-geopolitics-soft-power-]] — 借Kjellén谱系，接国家模型一节，检验核心-边缘说的当代延续
+- [[20260624-0069-original-batch2-capital-space-war|资本主义、空间与战争]] — 借过度积累→接本卡自我实现→冲突：物质根源非模型制造

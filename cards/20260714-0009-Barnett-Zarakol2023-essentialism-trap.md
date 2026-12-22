@@ -7,6 +7,7 @@ tags: [全球国际关系, 本质主义陷阱, 关系主义, 全球史, 学科�
 links:
   - {id: 20260926-0004, reason: "借其关系形态争点→接本卡关系主义出路→合出对陷阱的回应"}
   - {id: 20260714-0010, reason: "借其制度位置说→接本卡本质主义诊断→并置两种病因"}
+  - {id: 20260926-0003, reason: "借关系本体无方法蕴含→接关系起点需反思→合出防再本质化"}
 voice_passed: true
 aliases: ["Barnett-Zarakol 2023 essentialism trap", "全球IR的本质主义陷阱"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Barnett-Zarakol 2023 essentialism trap", "全球IR的本质主义陷�
 
 ## 原文要点
 
-要点：全球IR在全球化核心概念时易落入本质主义陷阱——批判者用“西方/非西方”等固定范畴，反而强化其所欲推翻之物。出路为关系主义＋全球史：以关系而非实体为起点，追踪跨地区交叉过程。
+要点：全球IR批判“西方中心”时若以“西方/非西方”等固定范畴为分析单位，便预设所欲拆解者为有边界实体，反而强化其所欲推翻之物；出路是以关系而非实体为起点，以全球史追踪跨地区交叉过程。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["Barnett-Zarakol 2023 essentialism trap", "全球IR的本质主义陷�
 
 - [[20260926-0004-jackson-nexon-modalities-of-relations-china-dialogue|中英关系主义对话的错位：争点从位置/过程转向关系形态]] — 借其关系形态争点→接本卡关系主义出路→合出对陷阱的回应
 - [[20260714-0010-Rosenberg2016-IR-prison-political-science|Rosenberg 2016 IR prison of political sc]] — 借其制度位置说→接本卡本质主义诊断→并置两种病因
+- [[20260926-0003-jackson-nexon-ontology-no-method|关系主义的社会本体论不携带方法论含义]] — 借关系本体无方法蕴含→接关系起点需反思→合出防再本质化

@@ -9,6 +9,7 @@ id: 20260622-0064-mollison-eternal-return-deleuze-nietzsche
 status: permanent
 created: 2026-06-22T16:33:58+0800
 description: Mollison——德勒兹解读永恒回归的演变：从《尼采与哲学》到《差异与重复》
+source: {type: article, ref: "Mollison——德勒兹解读永恒回归的演变：从《尼采与哲学》到《差异与重复》（卡面未记年卷期）"}
 voice_passed: false
 ---
 
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-《尼采与哲学》：权力意志=评估的类型学，肯定/否定为单边对立，永恒回归是伦理与本体论选择；《差异与重复》：永恒回归成先验经验论原理，权力意志→差异本身，回归者只有新（future）。
+要点：德勒兹从《尼采与哲学》到《差异与重复》发生根本转换：权力意志由评估的类型学转为差异本身，永恒回归由伦理与本体论选择转为先验经验论原理，回归者只有新。
 
 ## 我的判断
 

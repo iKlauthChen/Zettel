@@ -1,6 +1,6 @@
 ---
 id: 20260626-1146-lieberman-october-7-failure-mechanism
-status: literature
+status: permanent
 created: 2026-06-26T11:46:00+0800
 source:
   type: article
@@ -21,7 +21,7 @@ voice_passed: true
 
 ## 原文要点
 
-要点：哈马斯预期以色列重演“cumulative deterrence”式回应，欲以消耗战拖入伊朗与真主党；铁穹与电子栅栏制造虚假安全感，以色列既缺可信进攻性威慑，也缺边境防御兵力。
+要点：哈马斯并非低估以色列的报复能力，而是预期以色列沿用十五年累积威慑模式（空袭、有限地面行动、停火），故以大规模突击拖入消耗战；铁穹与电子栅栏同时消解了可信的进攻性威慑与边境防御兵力。
 
 ## 我的判断
 

@@ -8,8 +8,8 @@ links:
   - {id: 20260714-0004, reason: "借其权力盲区层→接本卡情感地理改写→合出焦虑分布不均"}
   - {id: 20260714-0005, reason: "借地位非普遍论证→接本卡焦虑非普遍→合出同一批评谱系"}
   - {id: 20260714-0009, reason: "借本质主义陷阱诊断→接本卡“单数国家”之问→合出OSS个案"}
-  - {id: 20260926-0004, reason: "借关系形态争点→接本卡省级化追问→合出对话层的错位"}
   - {id: 20261209-0003, reason: "借越出产地方向→接本卡退回产地→冲突在理论普遍性主张"}
+  - {id: 20260624-0134, reason: "借多尺度环境塑造情感→接焦虑流通地方化→合出差异化机制"}
 voice_passed: true
 aliases: ["Markland 2026 provincialising ontological insecurity", "谁的焦虑时代——去地方化本体论不安全"]
 ---
@@ -18,7 +18,7 @@ aliases: ["Markland 2026 provincialising ontological insecurity", "谁的焦虑�
 
 ## 原文要点
 
-Markland（2026）追问“谁的本体论不安全被当作全球人类状况来研究”，指OSS“焦虑时代”论是概念殖民；他借Chakrabarty“省级化欧洲”，把焦虑地方化：安全定义、焦虑流通、情感地理皆非普遍。
+Markland（2026）不判OSS「焦虑时代」命题有误，而指其把特定历史地理条件下的焦虑抽象为普遍人类状况，是概念殖民；并借Chakrabarty「省级化欧洲」将安全定义、焦虑流通、情感地理地方化。
 
 ## 我的判断
 
@@ -29,5 +29,5 @@ Markland（2026）追问“谁的本体论不安全被当作全球人类状况�
 - [[20260714-0004-Bilgic2025-queering-ontological-security|Bilgic的酷儿OSS]] — 借其权力盲区层→接本卡情感地理改写→合出焦虑分布不均
 - [[20260714-0005-Bilgic-Pilcher2023-postcolonial-status-anxiety|后殖民地位焦虑]] — 借地位非普遍论证→接本卡焦虑非普遍→合出同一批评谱系
 - [[20260714-0009-Barnett-Zarakol2023-essentialism-trap|Barnett-Zarakol的本质主义陷阱]] — 借本质主义陷阱诊断→接本卡“单数国家”之问→合出OSS个案
-- [[20260926-0004-jackson-nexon-modalities-of-relations-china-dialogue|中英关系主义对话的错位：争点从位置/过程转向"关系形态"]] — 借关系形态争点→接本卡省级化追问→合出对话层的错位
 - [[20261209-0003-acharya-buzan-global-ir-pluralization-boundary|Global IR 的去地方化]] — 借越出产地方向→接本卡退回产地→冲突在理论普遍性主张
+- [[20260624-0134-wang-zhu-emotional-geopolitics-card3-mind-body-environment|"意识-身体-环境"情感地缘政治分析框架]] — 借多尺度环境塑造情感→接焦虑流通地方化→合出差异化机制

@@ -7,6 +7,7 @@ tags: [艾利森, 决策, 理性行为体, 组织行为, 政府政治, 李特哈
 links:
   - {id: 20260701-0014, reason: "借大战略标准层→校准本卡间接路线层→合出目的—手段平衡判据"}
   - {id: 20260701-0016, reason: "借中国案例层→检验三模型叠加→看解释缝隙是否落在政府政治"}
+  - {id: 20260716-0028, reason: "借速度预设压缩纠错→接三模型比较缝隙→合出加速吞噬差异"}
 voice_passed: true
 aliases: ["Allison three models", "Liddell Hart indirect approach", "决策本质三模型"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Allison three models", "Liddell Hart indirect approach", "决策本�
 
 ## 原文要点
 
-艾利森三模型：模式I理性行为体、模式II组织行为（SOP限定选项）、模式III政府政治，价值在“同一事件从不同视角得出不同归因和结论”。李特哈德间接路线：使对手失去平衡而非硬碰硬；大战略求“不战而屈人之兵”。
+要点：三模型的价值不在替换理性行为体模型，而在三者叠加比较——同一事件从理性选择、组织程序、政府博弈三视角推演得出不同归因与结论；缝隙即决策的政治内容。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["Allison three models", "Liddell Hart indirect approach", "决策本�
 
 - [[20260701-0014-grand-strategy-theory-basics|20260701-0014-grand-strategy-theory-basics]] — 借大战略标准层→校准本卡间接路线层→合出目的—手段平衡判据
 - [[20260701-0016-china-grand-strategy-debate|20260701-0016-china-grand-strategy-debate]] — 借中国案例层→检验三模型叠加→看解释缝隙是否落在政府政治
+- [[20260716-0028-Reynolds2025-speed-war-AI|Reynolds 2025 speed war AI]] — 借速度预设压缩纠错→接三模型比较缝隙→合出加速吞噬差异

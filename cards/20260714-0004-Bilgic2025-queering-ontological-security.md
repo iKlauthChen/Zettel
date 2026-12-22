@@ -8,6 +8,7 @@ links:
   - {id: 20260713-0002, reason: "借其拉康式OSS基底→对照本卡权力盲区批评→定位缺权力分析。"}
   - {id: 20260926-0021, reason: "借其二元位置/情感→接酷儿补他者化机制→补权力维度。"}
   - {id: 20260714-0003, reason: "借其土耳其享乐分析→接政治恐同案例→合出替代性安全幻象。"}
+  - {id: 20260713-0008, reason: "借误归因他者窃取→接谁被置反常担牺牲→合出牺牲选择机制"}
 voice_passed: true
 aliases: ["Bilgic 2025 queering ontological security", "酷儿本体论安全——恐同的权力分析"]
 ---
@@ -16,7 +17,7 @@ aliases: ["Bilgic 2025 queering ontological security", "酷儿本体论安全—
 
 ## 原文要点
 
-要点：Bilgic（2025）批评拉康式OSS（含Vulović-Ejdus）未处理权力，借酷儿研究补他者化二元机制、情感研究补正常性体制，将欲望分析转为权力分析；以土耳其2023年政治恐同为例。
+要点：Bilgic（2025）指出拉康式OSS的结构盲区：未解释为何总是某些性别化、性欲化、种族化主体被置于反常位置并承担牺牲；须以酷儿与情感研究把欲望分析转为权力分析（土耳其2023政治恐同为例）。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ Bilgic（2025）的贡献不在扩展OSS的应用范围，而在指出其结构�
 - [[20260713-0002-Vulovic-Ejdus2024-objet-a-ontological-security|Vulović-Ejdus对象a与OSS]] — 借其拉康式OSS基底→对照本卡权力盲区批评→定位缺权力分析。
 - [[20260926-0021-gellwitzki-positions-security-insecurity-regression-is-insecurity|Kleinian OSS的两个位置]] — 借其二元位置/情感→接酷儿补他者化机制→补权力维度。
 - [[20260714-0003-Adisonmez-Oztig2025-jouissance-Turkey|link]] — 借其土耳其享乐分析→接政治恐同案例→合出替代性安全幻象。
+- [[20260713-0008-theft-of-enjoyment-security|theft of enjoyment in security discourse]] — 借误归因他者窃取→接谁被置反常担牺牲→合出牺牲选择机制

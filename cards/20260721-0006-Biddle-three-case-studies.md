@@ -16,7 +16,7 @@ aliases: ["Biddle three case studies", "Michael 1918", "Goodwood 1944", "Desert 
 
 ## 原文要点
 
-要点：Biddle（2004）以三个最利于物质主义的案例检验：Michael德军物质劣势却靠渗透战术突破；Goodwood英军物质优势受挫于现代系统防御；Desert Storm胜负机制取决于技术×兵力运用互动。
+要点：Biddle（2004）以三个最利物质主义的案例检验现代系统理论：物质优势不能替代兵力运用，极劣势可借渗透战术突破，同胜案例机制有别。
 
 ## 我的判断
 

@@ -1,6 +1,6 @@
 ---
 id: 20260721-0019-Hart-et-al-SCS-trade-chokepoints
-status: seedling
+status: permanent
 created: 2026-07-21T00:00:00+0800
 source: {ref: 'Brian Hart, Matthew P. Funaiole, David Peng, Jasper Verschuur, Bonny Lin, Leon Li, "Troubled Straits: Analyzing Trade Chokepoints in the South China Sea," CSIS Brief, July 2026', type: article}
 tags: [CSIS, 南海, 贸易咽喉点, 马六甲海峡, 台湾海峡, 供应链, 定量分析]
@@ -9,6 +9,7 @@ links:
   - {id: 20260721-0017, reason: "借地理锁定层→接本卡依赖度结构→合出港口效率的边界"}
   - {id: 20260721-0018, reason: "借三层竞争框架→接本卡海峡优先级→合出港口争夺次序"}
   - {id: 20260721-0009, reason: "借悖论逻辑→接本卡不对称依赖→合出控制者亦被锁定的冲突"}
+  - {id: 20260703-0003, reason: "借转陆路成本增三倍→接台海自伤推论→合出中国自损可量化"}
 voice_passed: false
 ---
 
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：CSIS Hart等（2026）估算：马六甲与台湾海峡2024年各承载2.4万亿美元以上，各占全球海运贸易21%；中国对台海依赖（33%进口/16%出口）高于马六甲（21%/14%）；美国直接依赖仅3–4%。
+要点：CSIS Hart等（2026）把依赖度算到国家—海峡层面：中国对台海依赖（33%进口/16%出口）高于马六甲（21%/14%），美国直接依赖仅3–4%——台海阻塞首先是中国的自伤风险，而非美国的直接暴露。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ voice_passed: false
 - [[20260721-0017-Ma-Mao-smart-port-seapower-four-mechanisms|马赟菲和毛维准论智慧港口作为海权支点：效率/数据/标准/关系四重战略价值]] — 借地理锁定层→接本卡依赖度结构→合出港口效率的边界
 - [[20260721-0018-Ma-Mao-pan-securitization-three-layer-competition|马赟菲和毛维准论美国对华智慧港口的三层"泛安全化"竞争：设备层/数据层/标准层]] — 借三层竞争框架→接本卡海峡优先级→合出港口争夺次序
 - [[20260721-0009-Luttwak-paradoxical-logic-strategy|Luttwak paradoxical logic]] — 借悖论逻辑→接本卡不对称依赖→合出控制者亦被锁定的冲突
+- [[20260703-0003-hart2026-china-Taiwan-dilemma|Hart et al. (2026) 中国的"台湾海峡困境"：数据驱动的战略重新评估]] — 借转陆路成本增三倍→接台海自伤推论→合出中国自损可量化

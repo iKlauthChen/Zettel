@@ -1,6 +1,6 @@
 ---
 id: 20260626-1142-lieberman-hamas-deterrable-organization
-status: literature
+status: permanent
 created: 2026-06-26T11:42:00+0800
 source:
   type: article
@@ -20,7 +20,7 @@ voice_passed: true
 
 ## 原文要点
 
-Abu Marzouk承认："If it was expected that what happened would happen, there wouldn't have been October 7"（Rasgon, 2025）。
+要点：Abu Marzouk承认若预知结局就不会有十月七日攻击（Rasgon, 2025）——作者据此主张哈马斯依错误预期作理性计算，宗教动机并非不可威慑。
 
 ## 我的判断
 

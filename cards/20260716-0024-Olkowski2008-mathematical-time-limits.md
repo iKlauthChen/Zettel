@@ -7,6 +7,7 @@ tags: [德勒兹, 数学时间, 钟表时间, 绵延, 柏格森, 差异与重复
 links:
   - {id: 20260716-0015, reason: "借其柏格森线索→对照同质化/空间化批评→合出绵延去数学化路径"}
   - {id: 20260715-0023, reason: "借Aion/Chronos区分→接时间极限论→Aion为剩余"}
+  - {id: 20260830-0046, reason: "借潜能实在而不现实，接未现实化故数学缺席，合出剩余具本体实在性。"}
 voice_passed: true
 aliases: ["Olkowski 2008 limits mathematical time", "德勒兹与数学时间的极限"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Olkowski 2008 limits mathematical time", "德勒兹与数学时间的
 
 ## 原文要点
 
-要点：Olkowski（2008）指出数学时间三极限：同质化、空间殖民、非生成性；绵延是数学无法形式化的本体论剩余，非数学尚不先进。
+要点：Olkowski（2008）的数学时间三极限（同质化、空间殖民、非生成性）表明，绵延溢出形式化并非数学尚不先进，而是形式化无法吸收的本体论剩余。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["Olkowski 2008 limits mathematical time", "德勒兹与数学时间的
 
 - [[20260716-0015-Ventzislavov2011-Deleuze-Bergsonism|Ventzislavov的柏格森主义]] — 借其柏格森线索→对照同质化/空间化批评→合出绵延去数学化路径
 - [[20260715-0023-Luzecky2022-Deleuze-eternity|Luzecky的Aion/Chronos]] — 借Aion/Chronos区分→接时间极限论→Aion为剩余
+- [[20260830-0046-德勒兹柏格森主义潜能与可能|德勒兹：柏格森主义——潜能/可能之辨与本性差异]] — 借潜能实在而不现实，接未现实化故数学缺席，合出剩余具本体实在性。

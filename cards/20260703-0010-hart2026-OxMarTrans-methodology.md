@@ -7,6 +7,7 @@ tags: [CSIS, trade, chokepoint, maritime, methodology, empirical-research]
 links:
   - {id: 20260624-0041, reason: "借反事实演绎层，接本卡实证路径，合出归纳—演绎互补边界"}
   - {id: 20260703-0001, reason: "借总览框架层，接本卡方法论，合成批次发现与模型基础"}
+  - {id: 20260703-0009, reason: "借进口集中→接价值估计非战略重要性→合出脆弱性须叠加孤立条件"}
 voice_passed: true
 aliases: ["Verschuur-OxMarTrans海运追踪方法论"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Verschuur-OxMarTrans海运追踪方法论"]
 
 ## 原文要点
 
-要点：CSIS简报采用Verschuur等方法，以CEPII-BACI商品级数据做模态分离，经OxMarTrans拆至次国家，再用AIS海运网络路由及地理多边形截取八条南海海峡，以货币价值衡量贸易重要性；数据更新至2024年。
+要点：CSIS简报以贸易货币价值而非船舶次数或吨位衡量八条南海海峡的重要性，并借商品级数据、次国家拆解与AIS路由使该价值在次国家与海峡尺度同时成立（数据更新至2024年）。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["Verschuur-OxMarTrans海运追踪方法论"]
 
 - [[20260624-0041-liu-micro-events-card3-counterfactual-method|反事实方法]] — 借反事实演绎层，接本卡实证路径，合出归纳—演绎互补边界
 - [[20260703-0001-hart2026-scs-trade-overview|CSIS南海咽喉要道贸易总览]] — 借总览框架层，接本卡方法论，合成批次发现与模型基础
+- [[20260703-0009-hart2026-Taiwan-existential|Hart et al. (2026) 台湾：台湾海峡的生存级依赖]] — 借进口集中→接价值估计非战略重要性→合出脆弱性须叠加孤立条件

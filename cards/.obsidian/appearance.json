@@ -1,1 +1,8 @@
-{}
+{
+  "showRibbon": true,
+  "cssTheme": "Mokume",
+  "enabledCssSnippets": [
+    "mokume-fixes"
+  ],
+  "nativeMenus": false
+}

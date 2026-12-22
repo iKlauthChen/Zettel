@@ -6,6 +6,7 @@ links:
   - {id: 20260624-0058, reason: "借战略转向主张→接经济相关性→合出自给到依赖的论证"}
   - {id: 20260624-0059, reason: "借入世安全策略→接合规与规则塑造→合出自缚机制证据"}
   - {id: 20260624-0063, reason: "借约束效应→接非修正主义判断→合出对威胁论的回应"}
+  - {id: 20260624-0027, reason: "借距离衰减→接军事投射维度→限定四维权重评估"}
 aliases: ["全球化的权力收益——经济影响力"]
 id: 20260624-0061-nathan-scobell-globalization-security-card4-power-gains
 status: permanent
@@ -19,7 +20,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：经济相关性使西方制裁不再可信；军事现代化与软实力同步扩张；加入国际机制后守规程度与其他成员大致相同，且兼为规则塑造者（如多哈回合谈判破裂）。
+要点：中国加入国际机制后的守规程度与其他成员大致相同，并兼为规则塑造者（如多哈回合谈判破裂），故更像深度嵌入既有秩序者而非颠覆者。
 
 ## 我的判断
 
@@ -32,3 +33,4 @@ voice_passed: false
 - [[20260624-0058-nathan-scobell-globalization-security-card1-thesis|全球化作为安全战略——中国从自给自足到相互依赖的战略转向]] — 借战略转向主张→接经济相关性→合出自给到依赖的论证
 - [[20260624-0059-nathan-scobell-globalization-security-card2-wto-strategy|"越陷越深以脱身"——加入WTO作为安全策略]] — 借入世安全策略→接合规与规则塑造→合出自缚机制证据
 - [[20260624-0063-nathan-scobell-globalization-security-card6-china-threat-conclusion|重新审视"中国威胁"——全球化的约束效应]] — 借约束效应→接非修正主义判断→合出对威胁论的回应
+- [[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms|距离的暴政（Tyranny of Distance）——三重机制解释]] — 借距离衰减→接军事投射维度→限定四维权重评估

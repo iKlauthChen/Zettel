@@ -3,6 +3,7 @@ tags: [baldauff, DCAs, 日本, 同盟, 安全, FOIP, 驱动, 盟友, 四重, 现
 links:
   - {id: 20260624-0037, reason: "借台海危机案例→接台湾约束推论→检验约束在危机中是否成立"}
   - {id: 20260622-0081, reason: "借安全化理论→接驱动三FOIP→解释DCAs如何建构安全共识"}
+  - {id: 20260624-0005, reason: "借GCAP军工合作→接伙伴网络叠加→合出英国愿景驱动组合"}
 aliases: ["日本推动DCAs的四重驱动力"]
 id: 20260624-0002-baldauff-heng-japan-dcas-card2-motivations
 status: permanent
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：四重驱动（现代化需求、威胁趋同、愿景驱动、同盟保险）解释日本推动DCAs；「DCAs是同盟可信度担忧国家的'保险'形式。」
+要点：日本推动DCAs并非单一威胁驱动，而是现代化需求、威胁趋同、愿景驱动、同盟保险四重驱动；核心定位是同盟可信度担忧国家的「保险」。
 
 ## 我的判断
 
@@ -26,3 +27,4 @@ voice_passed: false
 
 - [[20260624-0037-liu-ge-extended-immediate-deterrence-card5-cases-and-taiwan|历史案例验证与台海危机应用]] — 借台海危机案例→接台湾约束推论→检验约束在危机中是否成立
 - [[20260622-0081-zhu-ning-copenhagen-school-security|朱宁 (2003)]] — 借安全化理论→接驱动三FOIP→解释DCAs如何建构安全共识
+- [[20260624-0005-baldauff-heng-japan-dcas-card5-uk-case|日英防务合作——从投资关系向军事工业合作的转型]] — 借GCAP军工合作→接伙伴网络叠加→合出英国愿景驱动组合

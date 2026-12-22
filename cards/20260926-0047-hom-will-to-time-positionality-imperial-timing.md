@@ -9,6 +9,7 @@ links:
   - {id: 20260715-0021, reason: "借战略节奏 → 接 will to time → 验大国竞争中的强加联结"}
   - {id: 20260715-0022, reason: "借战略时间差 → 接位置性论证 → 检中国战略中的非对称"}
   - {id: 20260713-0003, reason: "借例行实践机制 → 接被动 timing → 比稳定化与病理评价"}
+  - {id: 20260624-0165, reason: "借四种时间性类型→接位置性缺权力刻度→合出区分支配的判准"}
 voice_passed: true
 aliases: ["timing的意志", "will to time", "位置性与帝国式时间"]
 ---
@@ -17,7 +18,7 @@ aliases: ["timing的意志", "will to time", "位置性与帝国式时间"]
 
 ## 原文要点
 
-timing标准不必自然一致；主动经知识传递可沉积为自我繁衍的“无主过程”（Jackson and Nexon）；光谱不稳定；timing即政治，是“timing的意志”，且总是位置性的（pp.9–12）。
+要点：关键不在谁控制钟表，而在谁有权把动态杂多整合为连贯情境、强加联结使接受者承担代价，此即位置性的“timing的意志”；标准不必自然一致，经知识传递可沉积为自我繁衍的“无主过程”（Jackson and Nexon）（pp.9–12）。
 
 ## 我的判断
 
@@ -29,3 +30,4 @@ timing标准不必自然一致；主动经知识传递可沉积为自我繁衍�
 - [[20260715-0021-Cao-Dejun2023-strategic-rhythm|曹德军：战略节奏]] — 借战略节奏 → 接 will to time → 验大国竞争中的强加联结
 - [[20260715-0022-Hu-Jian2022-strategic-time-differential|胡键：战略时间差]] — 借战略时间差 → 接位置性论证 → 检中国战略中的非对称
 - [[20260713-0003-Mitzen2006-ontological-security-routines|Mitzen：本体论安全与例行实践]] — 借例行实践机制 → 接被动 timing → 比稳定化与病理评价
+- [[20260624-0165-zhao-time-temporality-card6-bridge|桥接卡：时间本体论的社会学建构与跨领域对话]] — 借四种时间性类型→接位置性缺权力刻度→合出区分支配的判准

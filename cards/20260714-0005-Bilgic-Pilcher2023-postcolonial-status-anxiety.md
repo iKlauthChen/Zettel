@@ -8,6 +8,7 @@ links:
   - {id: 20260713-0002, reason: "借对象a缺失层→接后殖民主体缝合→合出地位幻象机制"}
   - {id: 20260713-0003, reason: "借例行化层→接地位=填充缺失→合出例行化与幻象张力"}
   - {id: 20260714-0003, reason: "借享乐处置缺失层→接土耳其还债案例→合出享乐与地位同枚硬币"}
+  - {id: 20260703-0021, reason: "借焦虑处置二分→接地位幻象缝合缺失→合出追求完整性即对抗焦虑"}
 voice_passed: true
 aliases: ["Bilgic-Pilcher 2023 postcolonial status anxiety", "后殖民地位焦虑与本体论安全"]
 ---
@@ -16,7 +17,7 @@ aliases: ["Bilgic-Pilcher 2023 postcolonial status anxiety", "后殖民地位焦
 
 ## 原文要点
 
-要点：后殖民地位焦虑源于未完成的主体产生——地位非工具，而是缝合殖民创伤之原初缺失的幻象；土耳其还清IMF贷款成为“独立”“完整”的物化能指。
+要点：后殖民地位焦虑源于未完成的主体产生，而非地位可带来的资源或影响力；地位不是工具，而是缝合殖民创伤原初缺失、指向完整性的幻象。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ aliases: ["Bilgic-Pilcher 2023 postcolonial status anxiety", "后殖民地位焦
 - [[20260713-0002-Vulovic-Ejdus2024-objet-a-ontological-security|Vulović-Ejdus对象a与本体论安全]] — 借对象a缺失层→接后殖民主体缝合→合出地位幻象机制
 - [[20260713-0003-Mitzen2006-ontological-security-routines|Mitzen的OSS起源]] — 借例行化层→接地位=填充缺失→合出例行化与幻象张力
 - [[20260714-0003-Adisonmez-Oztig2025-jouissance-Turkey|土耳其享乐分析]] — 借享乐处置缺失层→接土耳其还债案例→合出享乐与地位同枚硬币
+- [[20260703-0021-Zevnik2023-anxious-politics|Zevnik 2023 anxious politics statue removal]] — 借焦虑处置二分→接地位幻象缝合缺失→合出追求完整性即对抗焦虑

@@ -17,7 +17,7 @@ aliases: ["时空互相加厚", "pace-direction-site-scope", "四个时空框"]
 
 ## 原文要点
 
-要点：时间转向少论时空互构；引Bakhtin“Time...thickens...space becomes charged”；四框以节奏/方向×场所/范围双轴；框为语境性叙事装置（pp.1–6, Table 1）。
+要点：四框须以节奏/方向与场所/范围的双轴交叉来用，而非按四框名称并列；框是语境性叙事装置（pp.1–6, Table 1）。
 
 ## 我的判断
 

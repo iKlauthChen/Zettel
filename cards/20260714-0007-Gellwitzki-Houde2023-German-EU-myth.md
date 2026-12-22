@@ -7,6 +7,7 @@ tags: [本体论安全, 克莱因, 叙事, 无意识幻想, 德国, 欧洲神话
 links:
   - {id: 20260926-0021, reason: "借2024框架，接本卡集体层实证，合成前后对并检验理论化"}
   - {id: 20260713-0003, reason: "借Mitzen例行化层，接本卡内摄叙事，比出防御机制的差异"}
+  - {id: 20260624-0071, reason: "借为自我叙事牺牲利益→接欧洲性内摄→合出非权衡决策"}
 voice_passed: true
 aliases: ["Gellwitzki-Houde 2023 German EU myth", "德国欧洲神话与无意识幻想"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Gellwitzki-Houde 2023 German EU myth", "德国欧洲神话与无意�
 
 ## 原文要点
 
-要点：德国将EU的“欧洲性”作为好部分客体内摄，以管理本体论不安全；EU叙事不是政策叙事，而是作为政治神话与集体无意识幻想运作，引导决策。
+要点：德国把欧盟“欧洲性”内摄为好部分客体以缓解本体论不安全；故欧盟叙事并非可供权衡的政策叙事，而是引导决策的政治神话与集体无意识幻想。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["Gellwitzki-Houde 2023 German EU myth", "德国欧洲神话与无意�
 
 - [[20260926-0021-gellwitzki-positions-security-insecurity-regression-is-insecurity|link]] — 借2024框架，接本卡集体层实证，合成前后对并检验理论化
 - [[20260713-0003-Mitzen2006-ontological-security-routines|Mitzen的OSS起源]] — 借Mitzen例行化层，接本卡内摄叙事，比出防御机制的差异
+- [[20260624-0071-original-batch2-ontological-security|本体安全理论的三条进路]] — 借为自我叙事牺牲利益→接欧洲性内摄→合出非权衡决策

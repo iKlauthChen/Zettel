@@ -4,6 +4,7 @@ links:
   - {id: 20260624-0021, reason: "借其谱系定位，接本卡大战略学派与凯南的对立框架，界定本案位置"}
   - {id: 20260624-0022, reason: "借主体间性视角，接修辞与行为的区分，合出对宣称意图的解读边界"}
   - {id: 20260701-0005, reason: "借紧急战略概念，接本卡时间线证据，与大战略预设冲突：行为是否先于计划"}
+  - {id: 20260624-0096, reason: "借避免夸大威胁→接有限防御判定→合出误读扩张加剧安全困境"}
 aliases: ["苏联有大战略吗？——重新解释阿富汗入侵"]
 id: 20260624-0020-gibbs-ussr-grand-strategy-card1-core
 status: permanent
@@ -17,7 +18,7 @@ source: {type: article, ref: "David Gibbs, 'Does the USSR Have a 'Grand Strategy
 
 ## 原文要点
 
-「苏联是以有限的、基本上是防御性的目标入侵阿富汗的。」（p.376）要点：入侵出于防叛乱夺权、保面子、清阿明三因，非主动扩张；1929–1954年长期无兴趣（p.365–376）。
+要点：苏联入侵阿富汗出于防叛乱夺权、保面子、清阿明三因，属有限的防御性目标而非主动扩张；且1929–1954年长期无兴趣（p.365–376），故非有计划扩张（p.376）。
 
 ## 我的判断
 
@@ -28,3 +29,4 @@ source: {type: article, ref: "David Gibbs, 'Does the USSR Have a 'Grand Strategy
 - [[20260624-0021-gibbs-ussr-grand-strategy-card2-bridge|桥接卡：苏联大战略争论的谱系定位]] — 借其谱系定位，接本卡大战略学派与凯南的对立框架，界定本案位置
 - [[20260624-0022-hu-liu-geopolitical-intersubjectivity-card1-core-thesis|论地缘战略的主体间性——核心论题]] — 借主体间性视角，接修辞与行为的区分，合出对宣称意图的解读边界
 - [[20260701-0005-popescu-grand-strategy-vs-emergent-strategy|大战略与紧急战略——Popescu (2018)]] — 借紧急战略概念，接本卡时间线证据，与大战略预设冲突：行为是否先于计划
+- [[20260624-0096-qin-strategic-uncertainty-card6-strategic-stability|战略稳定机制与政策启示]] — 借避免夸大威胁→接有限防御判定→合出误读扩张加剧安全困境

@@ -4,6 +4,7 @@ tags: [unwin, 伏尔, space, 列斐, ingest, 批判, Waste, Towards, critique, S
 links:
   - {id: 20260623-0016, reason: "借 Charnock 正面阐释，接本卡“浪费空间”判断，合出列斐伏尔接受的两极张力"}
   - {id: 20260623-0018, reason: "借德勒兹的空间拜物教风险，接本卡物化批判，检验批判能否迁移至德勒兹进路"}
+  - {id: 20260623-2000, reason: "借其把概念批评升为政治承诺落空，接本卡以变革效果判实践失效，合出可操作路径判准。"}
 aliases: ["2 张原子卡，覆盖 Unwin 五重批判"]
 id: 20260623-0020-unwin-waste-space-ingest
 status: permanent
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：Unwin（2000）五重批判：语言晦涩作为学术权力；时空分离制造不对称；生产过程物化使人消失；政治转化缺失；场所概念混淆。核心论点“浪费空间”：从实施激进变革角度看，列斐伏尔及追随者的理论徒劳。
+要点：Unwin（2000）判列斐伏尔一脉的空间生产理论在推动激进变革的意义上徒劳；其尺度是实践失效，而非描述不准确。
 
 ## 我的判断
 
@@ -26,3 +27,4 @@ Unwin 的批判立场是负面的：列斐伏尔一脉的空间生产理论，�
 
 - [[20260623-0016-charnock-space-form-urbanity-ingest|3 张原子卡，覆盖 Charnock 对列斐伏尔空间批判理论的系统审视]] — 借 Charnock 正面阐释，接本卡“浪费空间”判断，合出列斐伏尔接受的两极张力
 - [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 借德勒兹的空间拜物教风险，接本卡物化批判，检验批判能否迁移至德勒兹进路
+- [[20260623-2000-昂温五重批判|Unwin's fivefold critique of Lefebvre's *The Production of Space*: language, time, production process, empowerment, and place]] — 借其把概念批评升为政治承诺落空，接本卡以变革效果判实践失效，合出可操作路径判准。

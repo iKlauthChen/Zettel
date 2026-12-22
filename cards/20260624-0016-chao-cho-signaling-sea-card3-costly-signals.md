@@ -3,6 +3,7 @@ tags: [chao, 信号, 潜艇, 成本, 海军, 航母, 地面部队, 部署, 发�
 links:
   - {id: 20260624-0027, reason: "借力量梯度损失，接本卡快速部署增强段，查远距投射能否抵消"}
   - {id: 20260624-0035, reason: "借即时军力优势，接绑手反向机制，看密集信号能否补隐蔽之短"}
+  - {id: 20260624-0018, reason: "借其告知与核实条件，接主卡潜艇私下后退边界，补出信号失效条件。"}
 aliases: ["海上昂贵信号——沉没成本与绑手机制的海洋差异"]
 id: 20260624-0016-chao-cho-signaling-sea-card3-costly-signals
 status: permanent
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：海上动员成本低，信号可靠性弱化（「如果海上动员成本低于陆上动员，发送方本可以选择地面部队却没有」）；但低政治反对、低预期伤亡与快速改变当地力量平衡可反向增强可信度；潜艇隐蔽允许目标私下后退。
+要点：海上信号并非天然更弱：低政治反对与低预期伤亡可抵消低成本对沉没成本信号的削弱，潜艇隐蔽还允许目标私下后退。
 
 ## 我的判断
 
@@ -26,3 +27,4 @@ voice_passed: false
 
 - [[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms|距离的暴政（Tyranny of Distance）]] — 借力量梯度损失，接本卡快速部署增强段，查远距投射能否抵消
 - [[20260624-0035-liu-ge-extended-immediate-deterrence-card3-implementation|实施过程——密集信号]] — 借即时军力优势，接绑手反向机制，看密集信号能否补隐蔽之短
+- [[20260624-0018-chao-cho-signaling-sea-card5-platform-specific|平台特定的信号逻辑与水下外交]] — 借其告知与核实条件，接主卡潜艇私下后退边界，补出信号失效条件。

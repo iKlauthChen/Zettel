@@ -8,6 +8,7 @@ links:
   - {id: 20260721-0005, reason: "借其机制层 → 接本卡放大与替代判断 → 合出现代系统理论内核"}
   - {id: 20260721-0006, reason: "借三案例经验证据 → 接本卡2→48损失跃升 → 合出仿真与史例互证"}
   - {id: 20260721-0002, reason: "借多节点非线性 → 接本卡交互效应论 → 合出跨领域方法对比"}
+  - {id: 20260627-0011, reason: "借一般与特殊关系→接案例比较到一般化→合出边界化条件命题"}
 voice_passed: true
 aliases: ["Biddle technology-force-employment interaction", "技术×兵力运用非线性互动", "技术放大效应"]
 ---
@@ -16,7 +17,7 @@ aliases: ["Biddle technology-force-employment interaction", "技术×兵力运�
 
 ## 原文要点
 
-直引：技术放大（amplifies）而非替代（substitutes）兵力运用——好对手面前技术不能拯救你。Janus仿真73 Easting：伊拉克转现代系统，联军损失2→48；无敌现代防御则40→16→2。
+>技术放大而非替代兵力运用，其战场效果非线性取决于对手是否暴露缺陷：Janus 73 Easting仿真中，对手转现代系统时联军损失2→48；无现代防御则40→16→2。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ aliases: ["Biddle technology-force-employment interaction", "技术×兵力运�
 - [[20260721-0005-Biddle-modern-system-force-employment|Biddle现代系统理论]] — 借其机制层 → 接本卡放大与替代判断 → 合出现代系统理论内核
 - [[20260721-0006-Biddle-three-case-studies|Biddle三案例：Michael Goodwood Desert Storm]] — 借三案例经验证据 → 接本卡2→48损失跃升 → 合出仿真与史例互证
 - [[20260721-0002-Womack-multinodal-era-characteristics|Womack多节点时代的特征]] — 借多节点非线性 → 接本卡交互效应论 → 合出跨领域方法对比
+- [[20260627-0011-历史学家理论家分裂一般性特殊性张力|历史学家与理论家的方法论分裂——一般性知识与针对性知识的张力恰好是战略思维的培养皿]] — 借一般与特殊关系→接案例比较到一般化→合出边界化条件命题

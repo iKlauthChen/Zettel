@@ -7,6 +7,7 @@ tags: [biddle, military-power, force-employment, modern-system, capability, stra
 links:
   - {id: 20260805-0003, reason: "借其谱系定位 → 接现代系统操作化层 → 合出常规战略坐标"}
   - {id: 20260620-1501, reason: "借装置界域层 → 接有限性本体论追问 → 合出空间约束生成"}
+  - {id: 20260721-0007, reason: "借仿真对手转现代系统损失骤升，接本卡阻尼杀伤命题，合出阻尼系相对能力差。"}
 voice_passed: true
 aliases: ["Biddle modern system", "现代系统理论", "force employment theory", "Biddle Military Power"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Biddle modern system", "现代系统理论", "force employment theory
 
 ## 原文要点
 
-Biddle（2004）：兵力运用比人数、技术更能解释二十世纪战役胜负；“现代系统”以隐蔽、分散、协同与纵深降低暴露，掌握者能“阻尼”技术杀伤增长，能力差距随之扩大。
+要点：Biddle（2004）主张战役胜负的关键在兵力运用而非人数或技术：现代系统以隐蔽、分散、协同与纵深降低暴露，阻尼技术杀伤增长并扩大能力差距。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ Biddle的论证在可证伪性与操作化程度上处于现代常规战略理�
 
 - [[20260805-0003-strategic-theory-literature-map|文献清单与论文映射]] — 借其谱系定位 → 接现代系统操作化层 → 合出常规战略坐标
 - [[20260620-1501-装置创造界域而非只是占据空间|装置创造界域而非只是占据空间]] — 借装置界域层 → 接有限性本体论追问 → 合出空间约束生成
+- [[20260721-0007-Biddle-technology-employment-interaction|Biddle technology-force-employment interaction]] — 借仿真对手转现代系统损失骤升，接本卡阻尼杀伤命题，合出阻尼系相对能力差。

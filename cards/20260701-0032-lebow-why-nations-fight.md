@@ -8,6 +8,7 @@ links:
   - {id: 20260701-0008, reason: "借荣誉/地位动机 → 接本卡地位命题 → 合出安全困境修正"}
   - {id: 20260716-0049, reason: "借权力/说服/正义 → 接本卡荣誉地位层 → 合出权力概念谱系"}
   - {id: 20260701-0028, reason: "借征服难度上升 → 接本卡利益驱动力减弱 → 合出战争性质转变"}
+  - {id: 20260624-0096, reason: "借威胁预期层→接地位何时优先→合出以预期夸大定条件"}
 voice_passed: true
 aliases: ["Lebow why nations fight", "战争的四种动机"]
 ---
@@ -16,7 +17,7 @@ aliases: ["Lebow why nations fight", "战争的四种动机"]
 
 ## 原文要点
 
-要点：数据库58%的战争因地位引发；恐惧是信任的反面；全球化下占领收益下降、利益驱动力减弱；复仇与地位并存；战争频率降而烈度升。
+要点：数据库显示58%的战争由地位引发，地位应被提升为战争的首要动机，与以安全和利益为中心的解释相竞争。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ aliases: ["Lebow why nations fight", "战争的四种动机"]
 - [[20260701-0008-yang-yuan-rise-concede-or-confront|20260701-0008-yang-yuan-rise-concede-or-confront]] — 借荣誉/地位动机 → 接本卡地位命题 → 合出安全困境修正
 - [[20260716-0049-Lebow2005-power-persuasion-justice|Lebow2005：权力、说服与正义]] — 借权力/说服/正义 → 接本卡荣誉地位层 → 合出权力概念谱系
 - [[20260701-0028-tang-shiping-social-evolution-key-concepts|20260701-0028-tang-shiping-social-evolution-key-concepts]] — 借征服难度上升 → 接本卡利益驱动力减弱 → 合出战争性质转变
+- [[20260624-0096-qin-strategic-uncertainty-card6-strategic-stability|战略稳定机制与政策启示]] — 借威胁预期层→接地位何时优先→合出以预期夸大定条件

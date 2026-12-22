@@ -1,5 +1,8 @@
 {
   "promptDelete": false,
   "spellcheck": true,
-  "smartIndentList": true
+  "smartIndentList": true,
+  "propertiesInDocument": "hidden",
+  "livePreview": true,
+  "alwaysUpdateLinks": true
 }

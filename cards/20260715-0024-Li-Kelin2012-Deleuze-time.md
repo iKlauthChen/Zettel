@@ -8,6 +8,7 @@ links:
   - {id: 20260715-0023, reason: "借Aion与Chronos之分层，接三种综合的操作细化，合出时间机制对照"}
   - {id: 20260715-0019, reason: "借欲望延迟这一层，接习惯与记忆综合，合出身体与心理重复的分工"}
   - {id: 20260716-0016, reason: "借Aion无意识与死亡驱力，接永恒回归的差异确认，查出冲突"}
+  - {id: 20260923-0003, reason: "借回返是运动非共同形式→接主卡防同一循环→合出差异回返判准"}
 voice_passed: true
 aliases: ["李科林 2012 德勒兹时间", "Deleuze three syntheses of time"]
 ---
@@ -16,7 +17,7 @@ aliases: ["李科林 2012 德勒兹时间", "Deleuze three syntheses of time"]
 
 ## 原文要点
 
-要点：李科林（2012）以德勒兹批判康德「空洞抽象形式」的时间为入口，阐述三种综合：习惯性（现在的重复，身体收缩）、记忆性（纯粹过去面并存）、永恒回归（「差异的回来」），时间由此成为生命本身的绵延与涌动。
+要点：李科林（2012）指出，德勒兹以习惯、记忆、永恒回归三种综合反驳康德把时间当作空洞先验形式，主张时间内含生命自身的溢出与绵延。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ aliases: ["李科林 2012 德勒兹时间", "Deleuze three syntheses of time"]
 - [[20260715-0023-Luzecky2022-Deleuze-eternity|Luzecky的Aion/Chronos]] — 借Aion与Chronos之分层，接三种综合的操作细化，合出时间机制对照
 - [[20260715-0019-Solomon2014-time-subjectivity|Solomon的欲望时间]] — 借欲望延迟这一层，接习惯与记忆综合，合出身体与心理重复的分工
 - [[20260716-0016-Bergsma2022-Chronos-Aion-unconscious|Bergsma的Aion无意识]] — 借Aion无意识与死亡驱力，接永恒回归的差异确认，查出冲突
+- [[20260923-0003-yang-kailin-difference-return-dynamic-time-space|杨凯麟：差异回返的同一性是运动而非形式]] — 借回返是运动非共同形式→接主卡防同一循环→合出差异回返判准

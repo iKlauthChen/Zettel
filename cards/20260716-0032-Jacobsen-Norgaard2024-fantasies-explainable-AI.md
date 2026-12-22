@@ -9,6 +9,7 @@ links:
   - {id: 20260715-0001, reason: "借共享拉康幻象框架→接焦虑管理装置→合出军事AI应用"}
   - {id: 20260713-0009, reason: "借自由市场三件套→接欲望对象—失败—享乐→合出同构机制"}
   - {id: 20260715-0005, reason: "借AI升级因果链→接幻象维度→补出话语持续而非仅升级"}
+  - {id: 20260703-0021, reason: "借对抗焦虑/共处二分→接XAI焦虑管理→合出对抗焦虑型幻象"}
 voice_passed: true
 aliases: ["Jacobsen-Nørgaard 2024 fantasies explainable AI", "军事AI的幻象——损失、欲望与享乐"]
 ---
@@ -17,7 +18,7 @@ aliases: ["Jacobsen-Nørgaard 2024 fantasies explainable AI", "军事AI的幻象
 
 ## 原文要点
 
-原文称XAI的军事追求是“拉康意义上的‘幻象’”，即“通过‘如果我们做到XAI，一切都会被控制’的叙事来管理焦虑的装置”；并析出损失—欲望—享乐三重结构。
+要点：军事界追求可解释AI并非技术功能不足的反映，而是拉康意义上的“幻象”——借“做到XAI则一切可控”的叙事管理焦虑；其功能不在达成目标，而在把不可完全控制的处境知觉为可控。
 
 ## 我的判断
 
@@ -29,3 +30,4 @@ aliases: ["Jacobsen-Nørgaard 2024 fantasies explainable AI", "军事AI的幻象
 - [[20260715-0001-Eberle2017-fantasy-ontological-security|Eberle的幻象OS]] — 借共享拉康幻象框架→接焦虑管理装置→合出军事AI应用
 - [[20260713-0009-Maher2023-free-market-fantasy|Maher的自由市场幻象]] — 借自由市场三件套→接欲望对象—失败—享乐→合出同构机制
 - [[20260715-0005-Johnson2022-inadvertent-escalation-AI|Johnson的AI升级]] — 借AI升级因果链→接幻象维度→补出话语持续而非仅升级
+- [[20260703-0021-Zevnik2023-anxious-politics|Zevnik 2023 anxious politics statue removal]] — 借对抗焦虑/共处二分→接XAI焦虑管理→合出对抗焦虑型幻象

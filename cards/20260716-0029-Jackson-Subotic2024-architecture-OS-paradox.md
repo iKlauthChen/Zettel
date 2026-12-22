@@ -9,6 +9,7 @@ links:
   - {id: 20260716-0026, reason: "借去辖域化记忆 → 接空间闭合步 → 对照锚固与离散记忆。"}
   - {id: 20260715-0001, reason: "借幻象层 → 接叙事锚固步 → 合出空间投射完整叙事。"}
   - {id: 20260715-0013, reason: "借尺度不对称 → 接悖论运作步 → 对照内外反向效果。"}
+  - {id: 20260624-0094, reason: "借求确定反致冲突→接空间闭合的国内确定→合出跨尺度自反"}
 voice_passed: true
 aliases: ["Jackson-Subotic 2024 architecture OS paradox", "公共建筑的本体论安全寻求悖论"]
 ---
@@ -17,7 +18,7 @@ aliases: ["Jackson-Subotic 2024 architecture OS paradox", "公共建筑的本体
 
 ## 原文要点
 
-要点：建筑以自我叙事锚固、时间连续性、空间闭合三层服务国家叙事，却同时把未被代表者排斥为可视化历史、使层叠时间成争议节点、令使馆被读作堡垒；故本体论安全寻求是自我矛盾实践，其不安全源于安全化操作本身。
+要点：建筑通过自我叙事锚固、时间连续与空间闭合服务国家叙事，却由同一物质装置同时生产国内身份连贯与国际威胁感知，故本体论不安全源于安全化操作本身而非外部威胁。
 
 ## 我的判断
 
@@ -29,3 +30,4 @@ aliases: ["Jackson-Subotic 2024 architecture OS paradox", "公共建筑的本体
 - [[20260716-0026-Shani2025-deterritorialising-memory|Shani的记忆场所]] — 借去辖域化记忆 → 接空间闭合步 → 对照锚固与离散记忆。
 - [[20260715-0001-Eberle2017-fantasy-ontological-security|Eberle的幻象OS]] — 借幻象层 → 接叙事锚固步 → 合出空间投射完整叙事。
 - [[20260715-0013-Vaha2025-AUKUS-ontological-insecurity|Vaha的太平洋岛国AUKUS]] — 借尺度不对称 → 接悖论运作步 → 对照内外反向效果。
+- [[20260624-0094-qin-strategic-uncertainty-card4-uncertainty-paradox|战略不确定性悖论]] — 借求确定反致冲突→接空间闭合的国内确定→合出跨尺度自反

@@ -3,6 +3,8 @@ source: {type: book, ref: "Luzecky, Robert W. & Smith, Daniel W. (eds). Deleuze 
 tags: [luzecky, 时间, deleuze, 德勒兹, 化约, multiplicity, 全书, 单一, 哲学, 定位]
 links:
   - {id: 20260621-0016, reason: "借复杂性理论层，接本卡动态多重体，合出时间—地理的对读"}
+  - {id: 20260622-0065, reason: "借物质耗散动力学→接时间自主于运动→冲突：时间是否仍自主"}
+  - {id: 20260622-0062, reason: "借其相互蕴含≠相继的绵延块，接本卡时间多重体，合出时间创造而非线性相继。"}
 aliases: ["Luzecky & Smith 编 Deleuze and Time 导论"]
 id: 20260622-0063-luzecky-smith-deleuze-time-intro
 status: permanent
@@ -15,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：德勒兹时间观非单一，不可化约于单一思想家，须经Bergson、Nietzsche、Spinoza等多元谱系建构；时间是'unity of a multiplicity'，自主于运动，是'cosmic dice throw'。
+要点：德勒兹时间观不是可归约于某一思想家的单一理论，而须经Bergson、Nietzsche、Spinoza等多元谱系建构为自主于运动的“unity of a multiplicity”与“cosmic dice throw”。
 
 ## 我的判断
 
@@ -24,3 +26,5 @@ voice_passed: false
 ## 相关卡片
 
 - [[20260621-0016-deleuze-geophilosophy-ingest|Bonta & Protevi (2004) Deleuze and Geoph]] — 借复杂性理论层，接本卡动态多重体，合出时间—地理的对读
+- [[20260622-0065-nail-kinetic-theory-time-lucretius|Nail]] — 借物质耗散动力学→接时间自主于运动→冲突：时间是否仍自主
+- [[20260622-0062-luzecky-cinema-time-bergson-film|Luzecky]] — 借其相互蕴含≠相继的绵延块，接本卡时间多重体，合出时间创造而非线性相继。

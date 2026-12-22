@@ -9,6 +9,7 @@ links:
   - {id: 20260714-0009, reason: "借本质主义警戒 → 接去殖民不可完成性 → 合出反本质化边界"}
   - {id: 20260716-0033, reason: "借萨赫勒空间分析 → 接多元世界起点 → 合出世界化的经验实践"}
   - {id: 20260715-0012, reason: "借去地方化方案 → 接本体论政治 → 合出被压抑世界恢复"}
+  - {id: 20260703-0012, reason: "借尚未到来的调节形象→接不可完成性→合出当下部分实现"}
 voice_passed: true
 aliases: ["Blaney-Tickner 2017 worlding decolonial IR", "世界化——本体论政治与去殖民IR的可能"]
 ---
@@ -17,7 +18,7 @@ aliases: ["Blaney-Tickner 2017 worlding decolonial IR", "世界化——本体�
 
 ## 原文要点
 
-要点：去殖民IR第一步不是添加经验案例，而是使多元世界及其本体论政治成为分析起点；“世界”是被持续制造的本体论实践，殖民性在于抹除多元世界。
+要点：去殖民IR的起点不是增补经验案例，而是把「世界」当作被持续制造的本体论实践，并把殖民性重定为对多元世界的抹除。
 
 ## 我的判断
 
@@ -29,3 +30,4 @@ aliases: ["Blaney-Tickner 2017 worlding decolonial IR", "世界化——本体�
 - [[20260714-0009-Barnett-Zarakol2023-essentialism-trap|Barnett-Zarakol的本质主义陷阱]] — 借本质主义警戒 → 接去殖民不可完成性 → 合出反本质化边界
 - [[20260716-0033-Niang2022-space-geopolitical|Niang的空间]] — 借萨赫勒空间分析 → 接多元世界起点 → 合出世界化的经验实践
 - [[20260715-0012-Markland2026-provincialising-ontological-insecurity|Markland的去地方化]] — 借去地方化方案 → 接本体论政治 → 合出被压抑世界恢复
+- [[20260703-0012-Coward2024-four-traditions-future|国际关系未来思考的四种传统]] — 借尚未到来的调节形象→接不可完成性→合出当下部分实现

@@ -8,6 +8,7 @@ links:
   - {id: 20260701-0008, reason: "借杨原预期机制一层 → 接入本卡“理性国家如何选策”一步 → 合出生存目标下的策略条件"}
   - {id: 20260701-0023, reason: "借Jervis错误知觉一层 → 接入本卡理性边界一步 → 冲突在认知制约如何不损可信性"}
   - {id: 20260701-0033, reason: "借西蒙有限理性一层 → 接入本卡“评估受认知约束”一步 → 合出理性与满意原则的未决分界"}
+  - {id: 20260716-0028, reason: "借压缩纠错窗口→接审议纠错条件→合出理性须保留纠错窗口"}
 voice_passed: true
 aliases: ["Mearsheimer How States Think", "国家理性的标准"]
 ---
@@ -16,7 +17,7 @@ aliases: ["Mearsheimer How States Think", "国家理性的标准"]
 
 ## 原文要点
 
-治国理性定义：战略基于可信理论并经过审议（p.10），决策者是“理论人”；“只有一条不可违背的原则：生存是首要的，其他一切目标都必须服务于生存目标。”（p.251）；预期效用最大化只适用于小世界（p.97）。
+要点：治国理性不是预期效用最大化（后者仅适用于小世界，p.97），而是依可信理论审议、受生存优先约束的“理论人”决策（p.10、p.251）。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ aliases: ["Mearsheimer How States Think", "国家理性的标准"]
 - [[20260701-0008-yang-yuan-rise-concede-or-confront|20260701-0008-yang-yuan-rise-concede-or-confront]] — 借杨原预期机制一层 → 接入本卡“理性国家如何选策”一步 → 合出生存目标下的策略条件
 - [[20260701-0023-jervis-perception-misperception-mechanisms|20260701-0023-jervis-perception-misperception-mechanisms]] — 借Jervis错误知觉一层 → 接入本卡理性边界一步 → 冲突在认知制约如何不损可信性
 - [[20260701-0033-xia-tong-bounded-rationality-decision|20260701-0033-xia-tong-bounded-rationality-decision]] — 借西蒙有限理性一层 → 接入本卡“评估受认知约束”一步 → 合出理性与满意原则的未决分界
+- [[20260716-0028-Reynolds2025-speed-war-AI|Reynolds 2025 speed war AI]] — 借压缩纠错窗口→接审议纠错条件→合出理性须保留纠错窗口

@@ -18,7 +18,7 @@ aliases: ["体积不是容器：海水的体积是变量，所以争夺有深度
 
 ## 原文要点
 
-原文引：“Volume is the capacity of a container”（p.254）；海水反之：“volume of water moves... cannot be pinned down”（p.254），故争夺有深度（p.253）。
+作者异于常识处：volume并非容器容量（p.254）；海水体积随分子排列、密度及潮汐风流的整体位移而变，不能被围定或固定（p.254），故领土的计量单位本身不稳定，争夺由此具有深度（p.253）。
 
 ## 我的判断
 

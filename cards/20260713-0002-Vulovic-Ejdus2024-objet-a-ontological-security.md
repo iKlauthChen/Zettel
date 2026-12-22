@@ -17,7 +17,7 @@ aliases: ["Vulović-Ejdus 2024 object-cause ontological security", "对象a与�
 
 ## 原文要点
 
-Vulović & Ejdus（2024）以拉康对象a重构OSS：「本体论不安全才是常态，本体论安全是一个幻象」；科索沃是塞尔维亚话语中「不可占有但不可放弃」的结构性对象a。
+要点：Vulović & Ejdus（2024）以拉康对象a把本体论不安全而非安全设为常态，并将本体论安全从可获致状态改写为围绕缺失展开的幻象性结构操作。
 
 ## 我的判断
 

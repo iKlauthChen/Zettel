@@ -8,6 +8,7 @@ links:
   - {id: 20260701-0031, reason: "借西蒙有限理性层→接国家理性判断环节→合出认识论基础"}
   - {id: 20260701-0023, reason: "借知觉错误机制层→接镜像思维偏差环节→合出理论根源"}
   - {id: 20260701-0030, reason: "借语言建构层→接镜像思维符号环节→合出符号根源"}
+  - {id: 20260716-0028, reason: "借速度压缩纠错窗口→接偏差生成机制→合出时间压力致陷阱"}
 voice_passed: true
 aliases: ["有限理性与情报分析", "Simon bounded rationality"]
 ---
@@ -16,7 +17,7 @@ aliases: ["有限理性与情报分析", "Simon bounded rationality"]
 
 ## 原文要点
 
-西蒙：主观期望不在真实世界，人的决策模型非完全理性，理性有限，靠分解问题。情报偏差：镜像思维（误以己之"理性"为通则）、愿望思维、维持现状偏见。"专业知识无助于避免思考过程中的分析陷阱"，"整体不是部分之和，取舍即误差"。
+要点：与“专业知识可补思维偏差”的常识相反，西蒙式有限理性与情报偏差清单共同表明，决策局限是理性常态而非偶发失误，故“专业知识无助于避免思考过程中的分析陷阱”。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ aliases: ["有限理性与情报分析", "Simon bounded rationality"]
 - [[20260701-0031-mearsheimer-how-states-think|20260701-0031-mearsheimer-how-states-think]] — 借西蒙有限理性层→接国家理性判断环节→合出认识论基础
 - [[20260701-0023-jervis-perception-misperception-mechanisms|20260701-0023-jervis-perception-misperception-mechanisms]] — 借知觉错误机制层→接镜像思维偏差环节→合出理论根源
 - [[20260701-0030-language-autonomous-shapes-reality|20260701-0030-language-autonomous-shapes-reality]] — 借语言建构层→接镜像思维符号环节→合出符号根源
+- [[20260716-0028-Reynolds2025-speed-war-AI|Reynolds 2025 speed war AI]] — 借速度压缩纠错窗口→接偏差生成机制→合出时间压力致陷阱

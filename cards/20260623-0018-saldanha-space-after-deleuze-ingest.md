@@ -5,6 +5,7 @@ links:
   - {id: 20260621-0016, reason: "借复杂性理论层，接 scale 辩论，冲突在模型化是否取代内在性"}
   - {id: 20260622-0069, reason: "借战争机器层，接安全化一步，合出差异性包容而非排斥的分析"}
   - {id: 20260622-0075, reason: "借政治时间层，接本卡政治性论述，冲突在时间综合能否承载政治"}
+  - {id: 20260716-0007, reason: "借逃逸线须接入新装配→接弥赛亚约束不足→合出新地球须防毁灭线"}
 aliases: ["20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路"]
 id: 20260623-0018-saldanha-space-after-deleuze-ingest
 status: permanent
@@ -17,7 +18,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：Saldanha 以 Earth/Flows/Places/Maps 四进路梳理德勒兹空间哲学；强在 scale 辩论与对 Bergson“空间取消时间”的诊断，弱在欧洲中心批评与弥赛亚色彩约束不足。
+要点：Saldanha 借 Bergson 指出空间并非时间之外的中性容器，而是取消时间；其强处在 scale 辩论，弱在对欧洲中心主义的批评与对弥赛亚色彩的约束不足。
 
 ## 我的判断
 
@@ -28,3 +29,4 @@ voice_passed: false
 - [[20260621-0016-deleuze-geophilosophy-ingest|Bonta & Protevi (2004) Deleuze and Geoph]] — 借复杂性理论层，接 scale 辩论，冲突在模型化是否取代内在性
 - [[20260622-0069-reid-war-machine-ingest|Reid(2003) Deleuze's War Machine]] — 借战争机器层，接安全化一步，合出差异性包容而非排斥的分析
 - [[20260622-0075-trnka-deleuze-negri-political-time|Trnka：德勒兹与奈格里的政治时间]] — 借政治时间层，接本卡政治性论述，冲突在时间综合能否承载政治
+- [[20260716-0007-Thornton2020-line-of-flight|Thornton 2020 line of flight]] — 借逃逸线须接入新装配→接弥赛亚约束不足→合出新地球须防毁灭线

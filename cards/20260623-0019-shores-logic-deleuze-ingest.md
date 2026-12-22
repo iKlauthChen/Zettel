@@ -4,6 +4,7 @@ tags: [shores, 德勒兹, deleuze, dialetheic, 形式化, 异质性, 析取, 进
 links:
   - {id: 20260623-0018, reason: "借空间化层 → 接本卡逻辑形式 → 合出空间-逻辑互补读法"}
   - {id: 20260622-0069, reason: "借战争机器结构 → 接肯定性析取 → 检验「非战非和」能否成立"}
+  - {id: 20260623-1702, reason: "借胶子非传递同一→接灰色地带联盟迁移→合出矛盾聚合建模"}
 aliases: ["9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌"]
 id: 20260623-0019-shores-logic-deleuze-ingest
 status: permanent
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：Shores 主张把德勒兹的「逻辑」形式化为允许真值过剩的 dialetheic 多值系统（依 Priest）；直接用真值表与谓词逻辑论证，但德勒兹未接触多值逻辑，全书是假设性重构。
+要点：Shores 用 Priest 式允真值过剩的 dialetheic 多值逻辑形式化德勒兹的「逻辑」，但德勒兹从未接触多值逻辑，故这只是「若他知道」的假设性重构，而非文本内证。
 
 ## 我的判断
 
@@ -26,3 +27,4 @@ voice_passed: false
 
 - [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 借空间化层 → 接本卡逻辑形式 → 合出空间-逻辑互补读法
 - [[20260622-0069-reid-war-machine-ingest|Reid(2003) Deleuze's War Machine]] — 借战争机器结构 → 接肯定性析取 → 检验「非战非和」能否成立
+- [[20260623-1702-异质性组合的胶子逻辑|The "gluon" (non-transitive identity) binds heterogeneous parts into a consistent whole without homogenizing them — Deleuze's "special logic" of fuzzy aggregates]] — 借胶子非传递同一→接灰色地带联盟迁移→合出矛盾聚合建模

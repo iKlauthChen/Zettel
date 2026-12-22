@@ -9,6 +9,7 @@ links:
   - {id: 20260701-0009, reason: "借三层论→接本卡建构命题→把单向建构拆成思想/实践/宣传"}
   - {id: 20260701-0004, reason: "借Boggs大战略矛盾→接美国小多边转向→看矛盾如何投射区域"}
   - {id: 20261029-0005, reason: "借小多边操作清单→接Tow少边主义判断→补工具箱、检验是否空心"}
+  - {id: 20260716-0050, reason: "借交互差异生成身份→接中国反建构缺席→合出印太意义双向生成"}
 voice_passed: true
 aliases: ["印太——地缘政治建构", "印太多国战略"]
 ---
@@ -17,7 +18,7 @@ aliases: ["印太——地缘政治建构", "印太多国战略"]
 
 ## 原文要点
 
-Pan (2014)：「印太」非中性地理描述，是对中国崛起的地缘政治想象，以阻击中国为中心的区域秩序。Chacko (2014)：印度接受印太偏离不结盟传统又延续经济优先。Tow (2018)：美联盟转向灵活小多边。
+要点：「印太」并非中性的地理描述，而是以阻击中国为中心的地缘政治想象与区域秩序建构（Pan 2014）。
 
 ## 我的判断
 
@@ -29,3 +30,4 @@ Pan (2014)：「印太」非中性地理描述，是对中国崛起的地缘政�
 - [[20260701-0009-gao-cheng-geopolitics-three-layers|20260701-0009-gao-cheng-geopolitics-three-layers]] — 借三层论→接本卡建构命题→把单向建构拆成思想/实践/宣传
 - [[20260701-0004-boggs-us-grand-strategy-contradictions|20260701-0004-boggs-us-grand-strategy-contradictions]] — 借Boggs大战略矛盾→接美国小多边转向→看矛盾如何投射区域
 - [[20261029-0005-semiformal-network-order-not-outsourced|半正式网络]] — 借小多边操作清单→接Tow少边主义判断→补工具箱、检验是否空心
+- [[20260716-0050-Ong2004-Nishida-Kitaro-emptiness-IR|Ong 2004 Nishida Kitaro emptiness IR]] — 借交互差异生成身份→接中国反建构缺席→合出印太意义双向生成

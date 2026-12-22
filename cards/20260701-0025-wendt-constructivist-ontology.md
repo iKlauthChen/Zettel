@@ -7,6 +7,7 @@ tags: [温特, 建构主义, 理念主义, 共有观念, 身份, 利益, 因果�
 links:
   - {id: 20260701-0022, reason: "借布赞谱系定位 → 接四否定划界 → 合出温特理论坐标"}
   - {id: 20260624-0116, reason: "借唐世平社会演化 → 接断裂带处 → 合出观念胜出条件的缺口"}
+  - {id: 20260713-0003, reason: "借例行化维系身份→接共有知识支配缺机制→合出支配持续机制"}
 voice_passed: true
 aliases: ["Wendt constructivism", "温特建构主义本体论"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Wendt constructivism", "温特建构主义本体论"]
 
 ## 原文要点
 
-要点：理念主义非规范理论、不设人性向善、不否定观念客观性、不认社会变化轻易；国际结构「不是物质现象，而是观念现象」，「结构是知识的分配」；因果与建构关系不同而不排斥。
+要点：国际结构「不是物质现象，而是观念现象」，「结构是知识的分配」——观念并非物质力量的附带产物，共有观念具有客观实在性；因果与建构关系不同而不排斥。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["Wendt constructivism", "温特建构主义本体论"]
 
 - [[20260701-0022-buzan-security-studies-spectrum|20260701-0022-buzan-security-studies-spectrum]] — 借布赞谱系定位 → 接四否定划界 → 合出温特理论坐标
 - [[20260624-0116-tang-social-evolution-card1-core-thesis|20260624-0116-tang-social-evolution-card1-core-thesis]] — 借唐世平社会演化 → 接断裂带处 → 合出观念胜出条件的缺口
+- [[20260713-0003-Mitzen2006-ontological-security-routines|Mitzen 2006 ontological security routines]] — 借例行化维系身份→接共有知识支配缺机制→合出支配持续机制

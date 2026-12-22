@@ -6,6 +6,8 @@ source: {type: article, ref: "Baker, Joshua. 'The Empathic Foundations of Securi
 tags: [安全困境, 同理心, 去升级, 认识论, 方法论]
 links:
   - {id: 20260713-0003, reason: "借例行化减免→接本卡同理心补隙处→对照两条减免路径"}
+  - {id: 20260624-0112, reason: "借客体本体先定→接认知与结构裂隙区分→合出限定同理心范围"}
+  - {id: 20260703-0019, reason: "借“例外内在于秩序”层，接结构性裂隙难消一问，合出同理心适用边界。"}
 voice_passed: true
 aliases: ["Baker 2019 empathy security dilemma", "同理心与安全困境去升级"]
 ---
@@ -14,7 +16,7 @@ aliases: ["Baker 2019 empathy security dilemma", "同理心与安全困境去升
 
 ## 原文要点
 
-要点：Baker（2019）指出安全困境理论承认同理心却未系统理论化；区分自动/直觉同理心与深思反思性同理心，后者重构对方战略世界，通过调节投入、重新解释事件、发现让步空间促进去升级。
+要点：Baker（2019）的差异命题是：安全困境中的同理心不是道德呼吁，而是可分析的战略认知能力；推动去升级的是深思反思性同理心（重构对方战略世界、调节投入、重释事件、发现让步空间），非自动直觉同理心。
 
 ## 我的判断
 
@@ -23,3 +25,5 @@ Baker 的工作属于安全困境理论的认识论—心理修补：它接受�
 ## 相关卡片
 
 - [[20260713-0003-Mitzen2006-ontological-security-routines|Mitzen的OSS]] — 借例行化减免→接本卡同理心补隙处→对照两条减免路径
+- [[20260624-0112-tang-idea-action-outcome-card1-core-thesis|观念、行动和结果——核心论题]] — 借客体本体先定→接认知与结构裂隙区分→合出限定同理心范围
+- [[20260703-0019-Zevnik2018-symptom-fantasy-Guantanamo|症候分析作为IR方法论]] — 借“例外内在于秩序”层，接结构性裂隙难消一问，合出同理心适用边界。

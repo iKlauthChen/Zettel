@@ -18,7 +18,7 @@ voice_passed: true
 
 ## 原文要点
 
-要点：Segovia 主张 Guattari 的原创性见其独著 S11–S103；其本体论为二元建构论，Deleuze 则为深渊单义论。
+要点：Segovia 主张 Guattari 的原创性不在共享概念，而在独著 S11–S103 以二元建构论对立于 Deleuze 的深渊单义论。
 
 ## 我的判断
 

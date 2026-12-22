@@ -3,6 +3,7 @@ tags: [baldauff, KPI, RAA, ISA, ACSA, 日本, 约束力, 合作, 后勤, 运营]
 links:
   - {id: 20260624-0033, reason: "借承诺可信度的制度基础，接KPI 4核查RAA能否增信"}
   - {id: 20260622-0056, reason: "借澳日战略计算→接RAA(KPI 4)→解释澳日深度合作动机"}
+  - {id: 20260715-0003, reason: "借信号效力有限→接信任/信息KPI→合出协议需前序信任"}
 aliases: ["五维KPI评估框架——系统评估防卫合作协议的转化潜力"]
 id: 20260624-0003-baldauff-heng-japan-dcas-card3-kpi-framework
 status: permanent
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：作者以五维KPI（政治、信任/信息、经济/工业、运营/后勤、互操作性）取代Kinne的单一“DCAs”类别，按深化程度细分防务协议；KPI为定性指标，RAA目前仅英美澳。
+要点：以五维定性KPI（政治、信任/信息、经济/工业、运营/后勤、互操作性）取代Kinne的单一“DCAs”类别，按深化程度而非有无定位防务协议；RAA（KPI 4）为日本当前上限，仅英美澳达到。
 
 ## 我的判断
 
@@ -26,3 +27,4 @@ voice_passed: false
 
 - [[20260624-0033-liu-ge-extended-immediate-deterrence-card1-concept|延伸—即时威慑：空间与时间两维交叉的威慑类型]] — 借承诺可信度的制度基础，接KPI 4核查RAA能否增信
 - [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 借澳日战略计算→接RAA(KPI 4)→解释澳日深度合作动机
+- [[20260715-0003-Yoder-Haynes2021-signaling-experiment|Yoder-Haynes 2021 signaling experiment]] — 借信号效力有限→接信任/信息KPI→合出协议需前序信任

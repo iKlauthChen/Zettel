@@ -7,6 +7,7 @@ tags: [biddle, IR-theory, capability, material-preponderance, realism, power]
 links:
   - {id: 20260721-0005, reason: "借现代系统结论→接能力不可通约批判→显出替代方案缺口"}
   - {id: 20260805-0003, reason: "借论文清单→接物质主义能力观批判→核对对话对象与页码"}
+  - {id: 20260623-0009, reason: "借框架非实质理论→接最优实践缺学习解释→合出工具不能补机制"}
 voice_passed: true
 aliases: ["Biddle IR theory critique", "Biddle material preponderance critique", "Biddle capability critique"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Biddle IR theory critique", "Biddle material preponderance critique",
 
 ## 原文要点
 
-要点：Biddle以COW数据检验GNP、人口、兵力、军费等五项物质指标，对战争胜负预测力均不高于抛硬币且不显著；能力不可通约，分杀伤/占地/耗时三维；竞争压力未驱使各国趋同（p.193-194）。
+要点：Biddle以COW数据检验GNP、人口、兵力、军费五项指标，发现其对战争胜负的预测力不高于抛硬币且不显著；能力不可通约，应分杀伤、占地、耗时三维（p.193-194）。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ aliases: ["Biddle IR theory critique", "Biddle material preponderance critique",
 
 - [[20260721-0005-Biddle-modern-system-force-employment|Biddle现代系统理论]] — 借现代系统结论→接能力不可通约批判→显出替代方案缺口
 - [[20260805-0003-strategic-theory-literature-map|文献清单与论文映射]] — 借论文清单→接物质主义能力观批判→核对对话对象与页码
+- [[20260623-0009-左希迎和唐世平论理解战略行为框架战略评估决策动员执行四阶段刘慧将复杂系统引入IR|理解战略行为——左希迎和唐世平的四阶段分析框架为战略研究提供过程分解，刘慧将复杂系统引入国际关系]] — 借框架非实质理论→接最优实践缺学习解释→合出工具不能补机制

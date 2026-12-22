@@ -8,6 +8,7 @@ links:
   - {id: 20260928-0005, reason: "借表征/本体论多元之分→接本卡去地方化→比理论并存与多元之别"}
   - {id: 20260716-0039, reason: "借世界化之本体论前提→接本卡理论内多元→显经验容纳与前提冲突"}
   - {id: 20260715-0012, reason: "借省级化反向用法→接本卡去地方化→比越出产地与退回产地"}
+  - {id: 20260703-0015, reason: "借秩序暂时固化→接可迁移判真值→冲突：迁移成功不等于普遍"}
 voice_passed: true
 aliases: ["Global IR 要理论内部的多元化", "多样须能去地方化，否则碎片化"]
 ---
@@ -16,7 +17,7 @@ aliases: ["Global IR 要理论内部的多元化", "多样须能去地方化，�
 
 ## 原文要点
 
-Global IR 是重整学科而非理论；核心是「pluralization within theories」(p.15)，排除相对主义、理论并存、综合与折衷；多样须去地方化，能越出原生情境(p.21)。
+要点：Global IR 并非又一理论，而是重整学科，故多元只能是「理论内部的多元」(p.15)，排除相对主义、理论并存、综合与折衷，且多样须去地方化、能越出原生情境(p.21)。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ Global IR 是重整学科而非理论；核心是「pluralization within theorie
 - [[20260928-0005-eun-ir-pluralism-representational-diversity|Eun：表征多元与本体论多元]] — 借表征/本体论多元之分→接本卡去地方化→比理论并存与多元之别
 - [[20260716-0039-Blaney-Tickner2017-worlding-decolonial|Blaney 与 Tickner：世界化]] — 借世界化之本体论前提→接本卡理论内多元→显经验容纳与前提冲突
 - [[20260715-0012-Markland2026-provincialising-ontological-insecurity|Markland：省级化本体论不安全]] — 借省级化反向用法→接本卡去地方化→比越出产地与退回产地
+- [[20260703-0015-Zevnik-RIS2024-future-IR-perspective|Zevnik在未来IR中的立场]] — 借秩序暂时固化→接可迁移判真值→冲突：迁移成功不等于普遍

@@ -17,7 +17,7 @@ aliases: ["Satoor 2017：虚拟—实际作为问题现实化"]
 
 ## 原文要点
 
-Satoor重构Hallward：创造须逃离具体世界（pp.29–35）。反驳：虚拟是前个体问题场，实际化生成新解答；引“the production of the new”（p.45）。
+要点：反驳Hallward（pp.29–35）「创造须逃离具体世界」之说：虚拟并非另一个世界，而是前个体问题场，实际化即在其内部生成新解答，引"the production of the new"（p.45）。
 
 ## 我的判断
 

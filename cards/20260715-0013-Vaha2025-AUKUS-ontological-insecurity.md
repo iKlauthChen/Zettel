@@ -6,6 +6,8 @@ source: {type: article, ref: 'Vaha, Milla Emilia. "Responsibility and anxiety in
 tags: [本体论安全, AUKUS, 太平洋岛国, 核遗产, 气候安全, 责任]
 links:
   - {id: 20260713-0003, reason: "借Mitzen常规化层→接本卡身份分裂→合出焦虑常态例证。"}
+  - {id: 20261209-0009, reason: "借仪式化重复生产可承认性→接充分承认判据缺口→合出磋商周期"}
+  - {id: 20260715-0012, reason: "借其焦虑地方化一层→接本卡单方定义安全处→补出承认判据须按太平洋情感地理校准。"}
 voice_passed: true
 aliases: ["Vaha 2025 AUKUS ontological insecurity", "AUKUS与太平洋岛国的本体论不安全"]
 ---
@@ -14,7 +16,7 @@ aliases: ["Vaha 2025 AUKUS ontological insecurity", "AUKUS与太平洋岛国的�
 
 ## 原文要点
 
-“你说你是我的家人，但你却将对我最大的威胁来源引入我们的家园”——澳大利亚引入核技术（即使只是核潜艇）“不是增加了安全，而是激活了被压抑的创伤”，构成身份分裂与责任赤字。
+要点：引入核技术（即使只是核潜艇）“不是增加了安全，而是激活了被压抑的创伤”；故“家人”身份话语与安全决策之间的分裂是结构性的，而非关心不足。
 
 ## 我的判断
 
@@ -23,3 +25,5 @@ aliases: ["Vaha 2025 AUKUS ontological insecurity", "AUKUS与太平洋岛国的�
 ## 相关卡片
 
 - [[20260713-0003-Mitzen2006-ontological-security-routines|Mitzen的OSS]] — 借Mitzen常规化层→接本卡身份分裂→合出焦虑常态例证。
+- [[20261209-0009-ritualized-commitment-without-treaty|无条约的承诺靠重复执行：可信度的第四条路径]] — 借仪式化重复生产可承认性→接充分承认判据缺口→合出磋商周期
+- [[20260715-0012-Markland2026-provincialising-ontological-insecurity|Markland 2026 provincialising ontological insecurity]] — 借其焦虑地方化一层→接本卡单方定义安全处→补出承认判据须按太平洋情感地理校准。

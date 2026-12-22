@@ -6,6 +6,8 @@ source: {type: article, ref: "Yoder, Brandon K., and Kyle Haynes. 'Signaling und
 tags: [安全困境, 信号, 实验, 信任, 合作, 进攻性现实主义]
 links:
   - {id: 20260715-0002, reason: "借同理心修补层→接信号有限证据→合出修补的结构性限制"}
+  - {id: 20260624-0015, reason: "借低成本保证机制→接代价信号合作低效→合出效力另有条件"}
+  - {id: 20260715-0010, reason: "借其威胁感知免疫说服层，接本卡合作低于预测，合出信号有限的结构性替代解释。"}
 voice_passed: true
 aliases: ["Yoder-Haynes 2021 signaling experiment", "安全困境信号实验"]
 ---
@@ -14,7 +16,7 @@ aliases: ["Yoder-Haynes 2021 signaling experiment", "安全困境信号实验"]
 
 ## 原文要点
 
-要点：Yoder & Haynes（2021）实验检验Kydd安全困境信号模型：代价信号提高感知可信度，但合作频率显著低于预测，且再保证可行性高度敏感于先前信任度。
+要点：Yoder & Haynes（2021）实验显示，代价信号虽提高感知可信度，合作频率却显著低于模型预测且再保证可行性高度依赖先前信任，故支持的是信号效力有限而非效力确认。
 
 ## 我的判断
 
@@ -23,3 +25,5 @@ aliases: ["Yoder-Haynes 2021 signaling experiment", "安全困境信号实验"]
 ## 相关卡片
 
 - [[20260715-0002-Baker2019-empathy-security-dilemma|同理心与安全困境]] — 借同理心修补层→接信号有限证据→合出修补的结构性限制
+- [[20260624-0015-chao-cho-signaling-sea-card2-restraint|海上信号传递的克制信号——既有实力展示又有克制保障]] — 借低成本保证机制→接代价信号合作低效→合出效力另有条件
+- [[20260715-0010-Bell-Quek2026-intractable-dilemma|Bell-Quek 2026 intractable security dilemma]] — 借其威胁感知免疫说服层，接本卡合作低于预测，合出信号有限的结构性替代解释。

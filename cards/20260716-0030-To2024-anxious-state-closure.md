@@ -8,6 +8,7 @@ links:
   - {id: 20260715-0012, reason: "借去地方化层→接本卡对闭合特权的批判→合出焦虑不均分布"}
   - {id: 20260714-0005, reason: "借地位焦虑层→接本卡不可封闭诊断→合出殖民遗产下双重困境"}
   - {id: 20260713-0003, reason: "借例行化闭合前提→反证本卡第三状态→冲突在闭合可否追求"}
+  - {id: 20260624-0024, reason: "借三重尺度去自然化→接封闭前提追问→合出比较尺度"}
 voice_passed: true
 aliases: ["To 2024 anxious state closure", "焦虑国家——后殖民国家的封闭不可能性"]
 ---
@@ -16,7 +17,7 @@ aliases: ["To 2024 anxious state closure", "焦虑国家——后殖民国家的
 
 ## 原文要点
 
-要点：后殖民国家是「未完成的项目」，殖民划界与去殖民暴力使身份缝合不可完成；To借Fanon、Bhabha提出第三种状态——「本体论的不可封闭」，焦虑是国家存在的基本条件而非不安全感（原文未标页码）。
+要点：To借Fanon、Bhabha称后殖民国家的身份缝合因殖民划界与去殖民暴力而不可完成，故「本体论的不可封闭」使焦虑成为国家存在的基本条件，而非不安全感（原文未标页码）。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ aliases: ["To 2024 anxious state closure", "焦虑国家——后殖民国家的
 - [[20260715-0012-Markland2026-provincialising-ontological-insecurity|Markland的去地方化OSS]] — 借去地方化层→接本卡对闭合特权的批判→合出焦虑不均分布
 - [[20260714-0005-Bilgic-Pilcher2023-postcolonial-status-anxiety|Bilgic-Pilcher的后殖民地位焦虑]] — 借地位焦虑层→接本卡不可封闭诊断→合出殖民遗产下双重困境
 - [[20260713-0003-Mitzen2006-ontological-security-routines|Mitzen的OSS]] — 借例行化闭合前提→反证本卡第三状态→冲突在闭合可否追求
+- [[20260624-0024-hu-lu-critical-geopolitics-card1-core|基于批判地缘政治学解读经典地缘政治理论]] — 借三重尺度去自然化→接封闭前提追问→合出比较尺度

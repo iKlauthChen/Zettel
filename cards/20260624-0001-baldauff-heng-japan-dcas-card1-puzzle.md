@@ -3,6 +3,7 @@ tags: [baldauff, DCAs, 合作, 日本, 防务, 同盟, 签署, 协议, 安全, H
 links:
   - {id: 20260622-0056, reason: "借澳日合作维度→接累积序列→合出日澳升级路径"}
   - {id: 20260622-0060, reason: "借灰色地带视角→接战略模糊判断→检验DCAs在灰色地带的功能"}
+  - {id: 20260624-0005, reason: "借GCAP超同盟军工项目→接累积增量序列→合出第三空间实质化"}
 aliases: ["日本防卫合作协议的激增"]
 id: 20260624-0001-baldauff-heng-japan-dcas-card1-puzzle
 status: permanent
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-DCAs定义为「建立日常防务合作制度框架的正式双边协议」（Kinne 2018, p.803）。其特征包括框架条约、制度机制，且不含正式共同防御承诺。日本自2006年起每年签署DCAs，2008年后显著加速。
+要点：DCAs以框架条约和制度机制建立日常防务合作，却不含正式共同防御承诺（Kinne 2018, p.803），故不能归入“同盟 vs 无同盟”二元，而应视为二者之间的第三空间。
 
 ## 我的判断
 
@@ -26,3 +27,4 @@ Baldauff & Heng 将DCAs理论化为位于正式同盟与空泛宣言之间的第
 
 - [[20260622-0056-dibb-brabin-deterrence-denial-warning|Dibb & Brabin-Smith (2021)]] — 借澳日合作维度→接累积序列→合出日澳升级路径
 - [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 借灰色地带视角→接战略模糊判断→检验DCAs在灰色地带的功能
+- [[20260624-0005-baldauff-heng-japan-dcas-card5-uk-case|日英防务合作——从投资关系向军事工业合作的转型]] — 借GCAP超同盟军工项目→接累积增量序列→合出第三空间实质化

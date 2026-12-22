@@ -9,6 +9,7 @@ id: 20260622-0072-somers-hall-kant-merleau-ponty-deleuze-synthesis
 status: permanent
 created: 2026-06-22T16:35:00+0800
 description: Somers-Hall——康德、梅洛-庞蒂、德勒兹：对称综合 vs 非对称综合的经验构成
+source: {type: article, ref: "Somers-Hall——康德、梅洛-庞蒂、德勒兹：对称综合 vs 非对称综合的经验构成（卡面未记年卷期）"}
 voice_passed: false
 ---
 
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：Somers-Hall 论证康德对称综合（判断模型、离散时间点、现成要素）被梅洛-庞蒂的图形-背景非对称综合与德勒兹的强度胚胎模型取代；康德失误在于将时间理解为离散瞬间的序列。
+要点：Somers-Hall 论证康德综合的根本失误在于把时间还原为离散瞬间序列，使综合只能以判断模型碎片化地操作现成且完全规定的要素；梅洛-庞蒂与德勒兹分别以图形-背景非对称综合与强度胚胎模型取而代之。
 
 ## 我的判断
 

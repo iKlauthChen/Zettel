@@ -7,6 +7,7 @@ tags: [德勒兹, chronos, aion, 无意识, 无时间性, 死亡驱力, 弗洛�
 links:
   - {id: 20260715-0023, reason: "借其Aion/Chronos分梳→接本卡无时间性→补精神分析层"}
   - {id: 20260716-0008, reason: "借其悖论准因果→接本卡双向同时→合出旗的效力机制"}
+  - {id: 20260724-0002, reason: "借条件化涌现→接单向箭头维持步骤→合出方向性非先验"}
 voice_passed: true
 aliases: ["Bergsma 2022 Chronos Aion unconscious", "双向同时——Aion即无意识的无时间性"]
 ---
@@ -15,7 +16,7 @@ aliases: ["Bergsma 2022 Chronos Aion unconscious", "双向同时——Aion即无
 
 ## 原文要点
 
-Bergsma（2022）将Chronos/Aion读作弗洛伊德“无意识无时间性”的延伸：Chronos以共通感、良知维持过去→未来的单向箭头，即意识秩序；Aion是双向同时的死亡驱力，撕开该箭头。
+要点：Bergsma（2022）将Chronos/Aion读作弗洛伊德“无意识无时间性”的延伸：Chronos以共通感、良知维持过去→未来的单向箭头（意识秩序），Aion是双向同时的死亡驱力，撕开该箭头。
 
 ## 我的判断
 
@@ -25,3 +26,4 @@ Bergsma（2022）将Chronos/Aion读作弗洛伊德“无意识无时间性”的
 
 - [[20260715-0023-Luzecky2022-Deleuze-eternity|Luzecky的Aion/Chronos]] — 借其Aion/Chronos分梳→接本卡无时间性→补精神分析层
 - [[20260716-0008-Sholtz2020-paradox-quasi-cause|Sholtz的悖论准因果]] — 借其悖论准因果→接本卡双向同时→合出旗的效力机制
+- [[20260724-0002-Deng-H6P-time-arrow-emergence-Aion-Chronos|从Aion到Chronos的中介涌现——邓煜H6P方案的时间哲学意涵]] — 借条件化涌现→接单向箭头维持步骤→合出方向性非先验

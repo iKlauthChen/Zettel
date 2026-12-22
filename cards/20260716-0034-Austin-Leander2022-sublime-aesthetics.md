@@ -8,6 +8,7 @@ links:
   - {id: 20260715-0016, reason: "借制度想象层→接美学协议编码→合出可见—情感层。"}
   - {id: 20260716-0005, reason: "借情感调制层→接崇高激发敬畏/恐惧→合出阈限管理。"}
   - {id: 20260716-0029, reason: "借建筑OSS层→接物理空间投射→合出物化崇高与国家身份。"}
+  - {id: 20260624-0073, reason: "借欲望投资→接崇高感知编码→合出未使用而持存机制"}
 voice_passed: true
 aliases: ["Austin-Leander 2022 sublime aesthetics", "崇高美学与全球安全"]
 ---
@@ -16,7 +17,7 @@ aliases: ["Austin-Leander 2022 sublime aesthetics", "崇高美学与全球安全
 
 ## 原文要点
 
-要点：引入“崇高”分析全球安全治理的美学协议：核威慑、边境墙等以恐惧与敬畏被感知；美学协议编码何谓安全/威胁，并生产而非仅表征安全。
+要点：引入“崇高”分析全球安全治理：核威慑、边境墙等以恐惧与敬畏被感知，何谓安全/威胁由美学协议编码，故美学生产而非仅表征安全。
 
 ## 我的判断
 
@@ -27,3 +28,4 @@ aliases: ["Austin-Leander 2022 sublime aesthetics", "崇高美学与全球安全
 - [[20260715-0016-Biegon2026-imaginary-turn|Biegon的想象转向]] — 借制度想象层→接美学协议编码→合出可见—情感层。
 - [[20260716-0005-Baranzoni2024-governing-affect|Baranzoni的情感治理]] — 借情感调制层→接崇高激发敬畏/恐惧→合出阈限管理。
 - [[20260716-0029-Jackson-Subotic2024-architecture-OS-paradox|Jackson-Subotic的建筑OSS]] — 借建筑OSS层→接物理空间投射→合出物化崇高与国家身份。
+- [[20260624-0073-original-batch3-desire-machine-state|国家、欲望与安全体制的欲望逻辑]] — 借欲望投资→接崇高感知编码→合出未使用而持存机制

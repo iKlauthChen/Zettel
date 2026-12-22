@@ -7,7 +7,6 @@ tags: [bonta, protevi, 地理学, 景观文本, 德里达, 后现代, 大陆哲�
 links:
   - {id: 20260727-0001, reason: "借导言纲领定位起点，接本卡困境诊断，合出地球哲学问题域"}
   - {id: 20260727-0002, reason: "借物质触发与混合符号态，接地理学困境出路，合出符号本体论方案"}
-  - {id: 20260630-0001, reason: "借DeLanda本体论重构，接哲学困境根源，合出科学反感的预设诊断"}
   - {id: 20260716-0041, reason: "借Lenco的IR谱系，接本卡结构同源，合出跨域僵局的迁移检验"}
   - {id: 20260727-0004, reason: "借身体政治构架，接唯物主义政治层，合出符号触发的应用出口"}
 voice_passed: true
@@ -18,7 +17,7 @@ aliases: ["Bonta-Protevi对1990年代地理学与哲学困境的诊断"]
 
 ## 原文要点
 
-1990年代地理学困于文本主义与朴素实在论，哲学困于后现象学「对科学的过敏」；Bonta-Protevi称D&G以符号作为物质触发、混合符号态与唯物主义崩解张力。
+要点：Bonta-Protevi 将地理学（文本主义与朴素实在论间）与哲学（后现象学对科学的过敏）的困局判为同一种摆动，而非两个问题；出路非折中，而是换提问层面——借D&G以符号作物质触发、混合符号态取代表征之争。
 
 ## 我的判断
 
@@ -28,6 +27,5 @@ aliases: ["Bonta-Protevi对1990年代地理学与哲学困境的诊断"]
 
 - [[20260727-0001-bonta-protevi-geophilosophy-new-earth-complexity|Bonta-Protevi导论：地球哲学与复杂性理论]] — 借导言纲领定位起点，接本卡困境诊断，合出地球哲学问题域
 - [[20260727-0002-bonta-protevi-signs-material-trigger-mixed-semiotics|意义作为物质触发与混合符号态]] — 借物质触发与混合符号态，接地理学困境出路，合出符号本体论方案
-- [[20260630-0001-bonta-protevi-delanda-ontology-actual-intensive-virtual|Bonta-Protevi的DeLanda式本体论重构]] — 借DeLanda本体论重构，接哲学困境根源，合出科学反感的预设诊断
 - [[20260716-0041-Lenco2014-reintroducing-deleuze-IR|Lenco 2014重新引入德勒兹到IR]] — 借Lenco的IR谱系，接本卡结构同源，合出跨域僵局的迁移检验
 - [[20260727-0004-bonta-protevi-bodies-politic-ethical-structural-axes|身体政治的分析构架]] — 借身体政治构架，接唯物主义政治层，合出符号触发的应用出口

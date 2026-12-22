@@ -1,6 +1,7 @@
 ---
 name: hulme-gartzke-tyranny-distance-card5-bridge
 id: 20260624-0030-hulme-gartzke-tyranny-distance-card5-bridge
+status: permanent
 created: 2026-06-24T15:11:18+0800
 tags: [tyranny-of-distance, bridge, hulme, Gartzke, military-performance, IR]
 links:
@@ -9,6 +10,7 @@ links:
   - {id: 20260622-0068, reason: "借地缘位势结构压力→接本卡近距优势→推出距离即结构压力"}
   - {id: 20260703-0008, reason: "借南海绕行成本量化→接本卡距离衰减→检验远海力量梯度"}
   - {id: 20261022-0007, reason: "借两战区禁二次投送→接本卡距离衰减→界定距离效应的极限版本"}
+  - {id: 20260624-0027, reason: "借三机制→接距离系统效应→合出后勤利益信息劣化链"}
 aliases: ["桥接卡：距离的暴政在安全研究谱系中的位置"]
 metadata: 
   node_type: memory
@@ -21,7 +23,7 @@ voice_passed: false
 
 ## 原文要点
 
-要点：比较美国与其他国家的国家间冲突绩效，发现胜率下滑并非美国独有；距离比时间和能力更能预测结果，机制包括力量梯度损失、利益衰减与选择性替代。
+要点：距离不是固定背景，而是能预测国家间冲突结果的积极原因变量，其作用超过时间与能力；胜率下滑亦非美国独有。
 
 ## 我的判断
 
@@ -34,3 +36,4 @@ voice_passed: false
 - [[20260622-0068-qin-tan-geostrategy-ingest|秦立志、谭皓宇(2025)地缘位势/安全感知与陆海复合型强国已切6张原子卡]] — 借地缘位势结构压力→接本卡近距优势→推出距离即结构压力
 - [[20260703-0008-hart2026-rerouting-costs|南海中断后的绕行成本]] — 借南海绕行成本量化→接本卡距离衰减→检验远海力量梯度
 - [[20261022-0007-homeland-defense-third-theater-force-swing|本土防御是第三战区]] — 借两战区禁二次投送→接本卡距离衰减→界定距离效应的极限版本
+- [[20260624-0027-hulme-gartzke-tyranny-distance-card2-distance-mechanisms|距离的暴政（Tyranny of Distance）——三重机制解释]] — 借三机制→接距离系统效应→合出后勤利益信息劣化链

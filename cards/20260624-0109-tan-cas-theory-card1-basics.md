@@ -3,6 +3,7 @@ tags: [tan, CAS, 个体, 适应性, 环境, 复杂性, 复杂, 演化, 交互, H
 links:
   - {id: 20260624-0104, reason: "借定义框架，校准本卡“适应性”起源论的概念边界"}
   - {id: 20260624-0107, reason: "借格局定位，核对SFI背景下CAS的学科位置"}
+  - {id: 20260624-0111, reason: "借价格局部交互涌现→接均势制度涌现→合出无中央秩序"}
 aliases: ["复杂适应系统（CAS）理论"]
 id: 20260624-0109-tan-cas-theory-card1-basics
 status: permanent
@@ -16,7 +17,7 @@ voice_passed: false
 
 ## 原文要点
 
-“CAS的复杂性起源于其中的个体（Active Agent）的适应性——正是这些个体与环境以及与其他个体间的相互作用，不断改变着它们自身，同时也改变着环境。”底层个体交互可在整体层次突现新结构。
+要点：CAS的复杂性源于个体的适应性，即个体与环境及彼此互动时改变自身与环境，并在整体层次突现新结构，而非由外部冲击或随机扰动造成。
 
 ## 我的判断
 
@@ -26,3 +27,4 @@ voice_passed: false
 
 - [[20260624-0104-song-complexity-science-card1-definitions|复杂性的概念辨析——从日常用语到科学定义]] — 借定义框架，校准本卡“适应性”起源论的概念边界
 - [[20260624-0107-song-complexity-science-card4-research-landscape|复杂性科学研究图景——国际前沿与国内发展]] — 借格局定位，核对SFI背景下CAS的学科位置
+- [[20260624-0111-tan-cas-theory-card3-emergence-simulation|多智能体仿真——均衡价格如何从局部交互中涌现]] — 借价格局部交互涌现→接均势制度涌现→合出无中央秩序

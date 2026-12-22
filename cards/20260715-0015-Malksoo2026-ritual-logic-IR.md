@@ -6,6 +6,8 @@ source: {type: article, ref: "Mälksoo, Maria. 'The Logic of Ritual Action in In
 tags: [仪式, 国际关系理论, 符号, 情感, 互动仪式链]
 links:
   - {id: 20260715-0008, reason: "借威慑应用层→接本卡一般逻辑→合出层次差"}
+  - {id: 20260624-0132, reason: "借反理性立场→接二分失效→冲突：情感仍被对立于理性"}
+  - {id: 20260624-0134, reason: "借其目标关联与情动氛围→接本卡战略与情感如何互构→合出符号认同的集体化机制。"}
 voice_passed: true
 aliases: ["Mälksoo 2026 ritual action", "国际关系中的仪式行动逻辑"]
 ---
@@ -14,7 +16,7 @@ aliases: ["Mälksoo 2026 ritual action", "国际关系中的仪式行动逻辑"]
 
 ## 原文要点
 
-Mälksoo（2026，GSQ特辑引言）将仪式行动界定为"既是战略性的，也是情感-象征性的"，综合Bell仪式化、Collins互动仪式链、Goffman互动秩序，超越理性/非理性二分。
+要点：Mälksoo（2026，GSQ特辑引言）把仪式行动界定为「既是战略性的，也是情感-象征性的」，两种属性同时在场，因此理性与非理性的二分失效。
 
 ## 我的判断
 
@@ -23,3 +25,5 @@ Mälksoo 的贡献在于把仪式行动确立为国际政治中一种可独立�
 ## 相关卡片
 
 - [[20260715-0008-Malksoo2021-ritual-deterrence|Mälksoo仪式威慑]] — 借威慑应用层→接本卡一般逻辑→合出层次差
+- [[20260624-0132-wang-zhu-emotional-geopolitics-card1-turn|地缘政治的"情感转向"——反理性、个体化、日常生活化]] — 借反理性立场→接二分失效→冲突：情感仍被对立于理性
+- [[20260624-0134-wang-zhu-emotional-geopolitics-card3-mind-body-environment|"意识-身体-环境"情感地缘政治分析框架]] — 借其目标关联与情动氛围→接本卡战略与情感如何互构→合出符号认同的集体化机制。

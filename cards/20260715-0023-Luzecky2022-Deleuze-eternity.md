@@ -17,7 +17,7 @@ aliases: ["Luzecky 2022 Deleuze eternity", "德勒兹的永恒——Aion与Chron
 
 ## 原文要点
 
-要点：Luzecky（2022）追踪德勒兹的Aion/Chronos区分：Chronos是计量的序列「时钟时间」；Aion是「时间的空形式」、纯粹时间面，趋于事物状态的多样性，是「时间的全称量词」，非超时间静止永恒。
+要点：Luzecky（2022）以德勒兹的区分表明，Aion 是「时间的空形式」、纯粹时间面的全称量词，而非流俗理解的超时间静止永恒；Chronos 则是计量的时钟序列。
 
 ## 我的判断
 

@@ -1,6 +1,6 @@
 ---
 id: 20260626-1144-lieberman-israeli-military-political-failures
-status: literature
+status: permanent
 created: 2026-06-26T11:44:00+0800
 source:
   type: article
@@ -13,6 +13,7 @@ links:
   - {id: 20260626-1138, reason: "借军力防御化→接利伯曼非决策链→合出丧失地面机动"}
   - {id: 20260626-1142, reason: "借哈马斯理性预期→接内塔尼亚胡资产论→合出格局不变前提"}
   - {id: 20260624-0076, reason: "借虚空焦虑安全化→接铁穹技术安抚→冲突于失去面对虚空的勇气"}
+  - {id: 20260703-0004, reason: "借占比不推意愿→接铁穹降伤亡不推决心→合出指标与意志分层"}
 voice_passed: true
 ---
 
@@ -20,7 +21,7 @@ voice_passed: true
 
 ## 原文要点
 
-要点：铁穹降低以色列伤亡，反削弱其升级与地面机动决心；内塔尼亚胡视哈马斯为「asset」以维持现状、回避让步；2016 利伯曼预防性攻击提议被否决。
+铁穹降低以色列伤亡，反而使不行动的代价可忍受、削弱升级与地面机动决心：拒止能力增强反促成威慑失灵。
 
 ## 我的判断
 
@@ -32,3 +33,4 @@ voice_passed: true
 - [[20260626-1138-lieberman-overextension-trap|过度延伸陷阱]] — 借军力防御化→接利伯曼非决策链→合出丧失地面机动
 - [[20260626-1142-lieberman-hamas-deterrable-organization|link]] — 借哈马斯理性预期→接内塔尼亚胡资产论→合出格局不变前提
 - [[20260624-0076-original-batch4-void-ontology-security|link]] — 借虚空焦虑安全化→接铁穹技术安抚→冲突于失去面对虚空的勇气
+- [[20260703-0004-hart2026-allies-strait-dependence|Hart et al. (2026) 美国 vs 盟友：南海海峡贸易依赖度的不对称格局]] — 借占比不推意愿→接铁穹降伤亡不推决心→合出指标与意志分层

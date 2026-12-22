@@ -17,7 +17,7 @@ voice_passed: true
 
 ## 原文要点
 
-要点：地图-图像是“wading into the posthuman dimension of art”的方式；操作图像供机器流通而非供人观看，Waheed以KH俯视拼贴将其转译为政治审美。
+要点：操作图像异于供人观看的再现，它供机器在代码体系中流通；Waheed以KH俯视拼贴把这种机器视角转译为政治审美，使地图—图像成为进入后人类维度之途。
 
 ## 我的判断
 
