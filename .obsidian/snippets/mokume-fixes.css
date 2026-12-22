@@ -1,0 +1,67 @@
+/* Mokume 个性化补丁 —— 在 设置 → 外观 → CSS 片段 中启用 mokume-fixes */
+
+/* 1) 字体：正文/标题用思源宋体，界面用苹方。
+      要换字体，只改下面两行的字体名即可。 */
+body.theme-dark,
+body.theme-light {
+  --font-text-theme: "思源宋体", "Source Han Serif SC", "Songti SC", serif !important;
+  --font-interface-theme: "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif !important;
+  --zd-display: "思源宋体", "Source Han Serif SC", "Songti SC", serif !important;
+}
+
+/* 2) macOS：恢复红绿灯左侧安全区，避免文件夹/侧栏按钮压住窗口按钮 */
+body.mod-macos:not(.is-fullscreen) .workspace-split.mod-left-split .workspace-tabs.mod-top-left-space > .workspace-tab-header-container {
+  padding-left: calc(var(--frame-left-space, 0px) + var(--zd-gap) / 2 + 8px) !important;
+}
+
+/* 3) 状态栏：为卡片底部让出空位，去掉悬浮小卡片底板，并隐藏“反向链接”与同步图标 */
+body .workspace-split.mod-root {
+  padding-bottom: 32px !important;
+}
+body .workspace-split.mod-right-split .workspace-tab-container {
+  padding-bottom: 35px !important;
+}
+body .status-bar {
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  color: var(--zd-desk-text) !important;
+  --icon-color: var(--zd-desk-text) !important;
+}
+body .status-bar-item.plugin-backlink,
+body .status-bar-item.plugin-sync,
+body .status-bar-item:has(.sync-status-icon) {
+  display: none !important;
+}
+
+/* 4) 笔记属性里的 tag / 别名（aliases）：由胶囊改为圆角矩形，包住斜体中文并允许换行 */
+body .multi-select-pill {
+  border-radius: 6px !important;
+  padding: 0.22em 0.55em !important;
+  height: auto !important;
+  line-height: 1.45 !important;
+  max-width: 100%;
+}
+body .multi-select-pill-content {
+  font-style: italic;
+  padding-inline: 1px;
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+}
+body .multi-select-pill-remove-button {
+  align-self: flex-start;
+  margin-top: 0.08em;
+}
+
+/* 5) 左侧文件栏选中项的阴影/胶囊样式，统一为与 tag 相同的扁平圆角矩形与色调 */
+body.theme-light .workspace-split.mod-left-split .nav-file-title.is-active,
+body.theme-light .workspace-split.mod-left-split .nav-folder-title.is-active,
+body.theme-dark .workspace-split.mod-left-split .nav-file-title.is-active,
+body.theme-dark .workspace-split.mod-left-split .nav-folder-title.is-active {
+  background: var(--tag-background) !important;
+  color: var(--tag-color) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  border: none !important;
+}
