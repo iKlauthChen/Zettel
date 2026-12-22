@@ -9,10 +9,9 @@ tags: [deterrence, credibility, land-maneuver, conversion-problem, coercion, asy
 aliases: ["陆地机动解决了累积威慑无法解决的可信性问题"]
 entities: [Elli Lieberman, James Fearon, Thomas Schelling, Israel, Hamas]
 links:
-  - {id: 20260626-1134, reason: ""}
-  - {id: 20260716-0001-Mercer1996-reputation-irreducible, reason: "本卡展开核心论题中'为什么陆地机动而非累积威慑解决可信性问题'的机制"}
-  - {id: 20260626-1138, reason: "过度延伸陷阱是陆地机动策略必须配套的约束条件"}
-  - {id: 20260624-0096, reason: "正文内联引用，原句见正文"}
+  - {id: 20260626-1134, reason: "借威慑失败论题→接本卡机动补可信性→合出失败后的修复路径"}
+  - {id: 20260626-1138, reason: "借过度延伸约束→接本卡机动的代价端→合出机动须设上限的条件"}
+  - {id: 20260624-0096, reason: "借信号—解读模型→接本卡Fearon选择效应→合出对信号模型的质疑"}
 voice_passed: true
 ---
 
@@ -20,20 +19,14 @@ voice_passed: true
 
 ## 原文要点
 
-> The credibility problem is the crux of the deterrence problem and... its resolution cannot be obtained through coercion or the use of cumulative deterrence, in the absence of a prior military victory. ... the Sinai campaign of 1956 made it happen and suggests the need to examine which one of the causal mechanisms that theoretically lead to the resolution of the credibility problem is more important: coercion or land maneuver.
-
-> Thomas Schelling makes a similar observation about the credibility of coercion before and after defeat in war. Schelling argued that credibility must be demonstrated. Coercion, according to him, occurs after the use of brute force and defeat (Schelling, 1966, pp. 1-34). War is thus logically within the scope of deterrence theory because it serves an important integral function to deterrence—it solves the credibility problem.
-
-> According to James Fearon, even if the defender's costly signals to resist with force might be credible during the crisis phase of the interaction, they are least likely to have an effect. In his analysis of the interaction between general and immediate deterrence, Fearon argues that a failure of general deterrence suggests that the challenger is highly motivated and is willing to assume the risks of the challenge even if the defender's threat is credible.
-
-> Land maneuver forces the terrorist organization out of its hiding places to confront the state's power. Identifying the terrorist organization's critical centers of gravity and attacking them with massive ground forces would overwhelm the organization and force it to lose many of an NSA's advantages, such as tactics of evasion and disappearance from the battlefield by embedding itself within the civilian population. By forcing the terrorist organization to fight a ground war, the state can impose its logic of the war on the contest and win it.
+要点：可信性问题无法经胁迫或累积威慑在无军事胜利时解决；西奈1956年战役“made it happen”，需比较胁迫与陆地机动何者为因。
 
 ## 我的判断
 
-Lieberman 借 Fearon 的“选择效应”反转累积威慑的递进假设：一般威慑既已失败，说明挑战者高度有动机，此时昂贵信号反而最不可能有效。陆地机动有两重机制：物质上迫使非国家行为体从隐匿中现身、失去不对称优势；主体间上以“示范”击败而非“告知”成本重建可信性。关键是他区分危机阶段的 costly signal 与战争结果的 decisive victory，与 [[20260624-0096-qin-strategic-uncertainty-card6-strategic-stability|战略不确定性卡组]] 同揭“信号—解读”模型的缺口；在事件本体论中，机动不是传递信号，而是创造新条件场域，参见 [[20260622-1620-父亲之名的法律作为秩序原则而非仅仅是规范体系|link]]。
+Lieberman借Fearon的选择效应反转累积威慑的递进假设：一般威慑既已失败，说明挑战者高度有动机，此时昂贵信号反而最不可能有效。陆地机动有两重机制：物质上迫使非国家行为体从隐匿中现身、失去不对称优势；主体间上以示范击败而非告知成本重建可信性。关键在于区分危机阶段的costly signal与战争结果的decisive victory，与战略不确定性卡组同揭信号—解读模型的缺口；在事件本体论中，机动不是传递信号，而是创造新条件场域。
 
 ## 相关卡片
 
-- [[20260626-1140-lieberman-lateral-comparison-pattern|link]] — PLO/真主党/埃及案例一致验证：机动→可信性→威慑稳定；累积威慑→消耗持续
-- [[20260624-0096-qin-strategic-uncertainty-card6-strategic-stability|战略不确定性卡组]] — 不确定性→威胁预期的因果链与 Lieberman 的 Fearon 引用共同对"信号-解读"模型构成质疑
-- [[20260716-0001-Mercer1996-reputation-irreducible|Mercer：声誉不可归因]] — 可信度的不可观察性与声誉的不可归因性共享认识论结构
+- [[20260626-1134-lieberman-core-thesis-deterrence-failure|累积威慑+拒止→消耗陷阱→威慑失败：Lieberman 核心论题]] — 借威慑失败论题→接本卡机动补可信性→合出失败后的修复路径
+- [[20260626-1138-lieberman-overextension-trap|过度延伸陷阱：威慑机动必须配套"何时停止"的脱离策略]] — 借过度延伸约束→接本卡机动的代价端→合出机动须设上限的条件
+- [[20260624-0096-qin-strategic-uncertainty-card6-strategic-stability|战略不确定性卡组]] — 借信号—解读模型→接本卡Fearon选择效应→合出对信号模型的质疑

@@ -3,7 +3,7 @@
 
 Usage:
   python3 _rebuild_index.py            # rebuild all
-  python3 _rebuild_index.py --tags     # tags + links only (fast)
+  python3 _rebuild_index.py --tags     # tags + links + register only (fast)
   python3 _rebuild_index.py --terms    # terms only
   python3 _rebuild_index.py --full     # rebuild all including embedding placeholders
 
@@ -111,6 +111,41 @@ def build_tags_and_links(card_files):
     print(f"  tags.json:      {len(tags)} tags → {n_cards_with_tags} cards")
     print(f"  links_graph.json: {len(links)} nodes, {n_edges} edges")
     return tags, links
+
+def build_register(card_files):
+    """Build register.json from each card's 索引词 section.
+
+    Two accepted forms:
+      ## 索引词
+      term ｜ term
+
+      **索引词**：term ｜ term   (legacy)
+
+    Luhmann's Schlagwortregister: a keyword register hands out a few entry
+    points per term (he capped them at four), and the link network does the
+    rest.  The exact spelling on the card is kept as the register key.
+    """
+    register = {}
+    pat_h = re.compile(r'^##\s*索引词\s*$\n+([^\n]+?)\s*$', re.M)
+    pat_b = re.compile(r'^\s*\*\*索引词\*\*\s*[：:]\s*(.+?)\s*$', re.M)
+    for cf in card_files:
+        text = cf.read_text(encoding='utf-8')
+        cid = get_card_id(text, cf.name)
+        body = get_body(text)
+        m = pat_h.search(body) or pat_b.search(body)
+        if not m:
+            continue
+        for term in re.split(r'[｜|]', m.group(1)):
+            term = term.strip().strip('*').strip()
+            if not term:
+                continue
+            lst = register.setdefault(term, [])
+            if cid not in lst:
+                lst.append(cid)
+    with open(f"{INDEX_DIR}/register.json", 'w') as f:
+        json.dump(register, f, ensure_ascii=False, indent=2)
+    print(f"  register.json:  {len(register)} entry terms → {sum(len(v) for v in register.values())} card pins")
+    return register
 
 def build_terms(card_files):
     """Rebuild term_inverted.json using jieba segmentation."""
@@ -338,11 +373,13 @@ if __name__ == "__main__":
 
     if mode in ("--full", "--all"):
         build_tags_and_links(card_files)
+        build_register(card_files)
         build_terms(card_files)
         build_entities(card_files)
         build_embeddings(card_files)
     elif mode == "--tags":
         build_tags_and_links(card_files)
+        build_register(card_files)
     elif mode == "--terms":
         build_terms(card_files)
     elif mode in ("--entities", "--ents"):

@@ -9,10 +9,10 @@ tags: [deterrence, Hamas, non-state-actors, religion, rationality, deterrability
 aliases: ["哈马斯是可威慑的：反对非国家行为体不可威慑的怀疑论"]
 entities: [Elli Lieberman, Hamas, Yahya Sinwar, Mohammed Deif, Ahmed Yasin, Khaled Mashal]
 links:
-  - {id: 20260626-1134, reason: "哈马斯的可威慑性论证支撑核心论题——失败根源在以色列战略，而非哈马斯的不可威慑性"}
-  - {id: 20260626-1140, reason: "纵向比较显示哈马斯的策略演变与中国还的真实意图，可威慑但需不同策略"}
-  - {id: 20260626-1146, reason: "哈马斯对以色列反应的错误预期具体展开"}
-  - {id: 20260626-1144, reason: "以色列的军事转型和政治算计如何强化了哈马斯的错误预期"}
+  - {id: 20260626-1134, reason: "借哈马斯可威慑论证，接核心论题：失败在以色列战略而非对手"}
+  - {id: 20260626-1140, reason: "借哈马斯策略演变，接四案例比较：可威慑但需区别对待策略"}
+  - {id: 20260626-1146, reason: "借哈马斯错误预期，接十月七日机制：预期空袭后停火，合出入侵误判"}
+  - {id: 20260626-1144, reason: "借以色列转型与算计，接错误预期：强化哈马斯误判，合出失败链条"}
 voice_passed: true
 ---
 
@@ -20,21 +20,15 @@ voice_passed: true
 
 ## 原文要点
 
-> Hamas' initial grand strategy in the first period, 1978-2006, was to maintain a balance of terror against Israel, using suicide bombings and later missiles, always being mindful of not crossing the brink. Self-preservation was important. Shaul Mishal and Avraham Sela argued that Hamas treaded carefully between its religious and political aspirations and was mindful of its need to survive.
-
-> After the end of the al-Aqsa Intifada, the political wing used back channels to ascertain the extent to which Israel would be willing to consider a long-term Hudna. Khaled Mashal and Ahmed Jabari toyed with a draft proposal for a long-term ceasefire with Israel... However, the balance of power between the political and military wings shifted in the second period to the military wing.
-
-> Michael Milshtein argues that Hamas was less concerned with governing and was guided by its Jihadist tendencies... These perspectives are more difficult to reconcile with a rational decision to attack.
-
-> Abu Marzouk admitted that had Hamas known what to expect, it would not have attacked. 'If it was expected that what happened would happen, there wouldn't have been October 7' (Rasgon, 2025).
+Abu Marzouk承认："If it was expected that what happened would happen, there wouldn't have been October 7"（Rasgon, 2025）。
 
 ## 我的判断
 
-Lieberman 不否认哈马斯消耗战，举三证：早期自我保存与 Hudna、2002 后弃自杀炸弹、Abu Marzouk 承认“知道结局就不会攻击”。十月7日攻击是基于错误预期（以色列照旧）的理性计算，非宗教狂热：预期空袭后停火，未料入侵。宗教意识形态与理性计算不矛盾——意识形态定长期目标，战术从理性；宗教动机非不可威慑，是[[20260624-0075-original-batch4-surplus-security|剩余安全模型]]“意识形态质询的完整性”幻觉。与[[20260624-0024-hu-lu-critical-geopolitics-card1-core|胡志丁&刘卫东的"执假为真"]]共振：错误信念被过去确证。
+Lieberman不否认哈马斯消耗战，但举三证：早期自我保存与长期停火（Hudna）试探，2002年后弃用自杀炸弹，以及Abu Marzouk承认“知道结局就不会攻击”。十月七日攻击是基于错误预期（以色列照旧）的理性计算，非宗教狂热：预期空袭后停火，未料入侵。宗教意识形态与理性计算不矛盾，意识形态定长期目标，战术由理性选择；宗教动机并非不可威慑，而是剩余安全模型中“意识形态质询的完整性”的幻觉。与胡志丁&刘卫东的“执假为真”共振：错误信念被过去确证。
 
 ## 相关卡片
 
-- [[20260626-1134-lieberman-core-thesis-deterrence-failure|累积威慑+拒止→消耗陷阱→威慑失败]] — 哈马斯的可威慑性论证支撑核心论题——失败根源在以色列战略，而非哈马斯的不可威慑性
-- [[20260626-1140-lieberman-lateral-comparison-pattern|以色列威慑成败的四案例纵向比较模式]] — 纵向比较显示哈马斯的策略演变与中国还的真实意图，可威慑但需不同策略
-- [[20260626-1146-lieberman-october-7-failure-mechanism|link]] — 哈马斯对以色列反应的错误预期具体展开
-- [[20260626-1144-lieberman-israeli-military-political-failures|link]] — 以色列的军事转型和政治算计如何强化了哈马斯的错误预期
+- [[20260626-1134-lieberman-core-thesis-deterrence-failure|累积威慑+拒止→消耗陷阱→威慑失败]] — 借哈马斯可威慑论证，接核心论题：失败在以色列战略而非对手
+- [[20260626-1140-lieberman-lateral-comparison-pattern|以色列威慑成败的四案例纵向比较模式]] — 借哈马斯策略演变，接四案例比较：可威慑但需区别对待策略
+- [[20260626-1146-lieberman-october-7-failure-mechanism|link]] — 借哈马斯错误预期，接十月七日机制：预期空袭后停火，合出入侵误判
+- [[20260626-1144-lieberman-israeli-military-political-failures|link]] — 借以色列转型与算计，接错误预期：强化哈马斯误判，合出失败链条
