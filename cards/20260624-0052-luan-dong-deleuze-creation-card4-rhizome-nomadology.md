@@ -2,7 +2,7 @@
 tags: [luan, 根茎, 领土, 德勒兹, 机械, 游牧, 社会, 欲望, vs, 解域]
 links:
   - {id: 20260622-0069, reason: "借其国家装置分析→接本卡对偶一端→核对战争机器的定义差异"}
-  - {id: 20260623-0018, reason: "借平滑/条纹空间→接本卡战争机械的平滑空间→对照三线的空间划分"}
+  - {id: 20260623-0018, reason: "借平滑/纹理空间→接本卡战争机械的平滑空间→对照三线的空间划分"}
   - {id: 20260624-0138, reason: "借安全语境的战争机器→接本卡对偶→检验剩余安全是否与逃逸线冲突"}
 aliases: ["根茎与游牧学——生成哲学的拓扑—政治维度"]
 id: 20260624-0052-luan-dong-deleuze-creation-card4-rhizome-nomadology
@@ -26,5 +26,5 @@ voice_passed: false
 ## 相关卡片
 
 - [[20260622-0069-reid-war-machine-ingest|Reid(2003) Deleuze's War Machine]] — 借其国家装置分析→接本卡对偶一端→核对战争机器的定义差异
-- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 借平滑/条纹空间→接本卡战争机械的平滑空间→对照三线的空间划分
+- [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 借平滑/纹理空间→接本卡战争机械的平滑空间→对照三线的空间划分
 - [[20260624-0138-war-machine-bridge-surplus-security|战争机器桥接卡——DG战争机器 vs 安全研究的战争机器]] — 借安全语境的战争机器→接本卡对偶→检验剩余安全是否与逃逸线冲突

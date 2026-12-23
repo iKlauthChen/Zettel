@@ -8,7 +8,7 @@ links:
   - {id: 20261030-0002, reason: "借「谁的威慑」→接越南判据→合出加入理由与被编入拒绝的张力"}
   - {id: 20260624-0003, reason: "借协议阶梯→接日菲进展→检验核心外准同盟是否绕过扩员"}
   - {id: 20260624-0004, reason: "借日澳增量→接核心内准同盟→与日菲澳菲路径对照扩员通道"}
-  - {id: 20260804-0005, reason: "借树块茎两极→接「过于树状」判断→合出准同盟收束的边界"}
+  - {id: 20260804-0005, reason: "借树根茎两极→接「过于树状」判断→合出准同盟收束的边界"}
 voice_passed: true
 aliases: ["Quad 核心成员的四项判据与 Quad-Plus 的侧翼地位"]
 ---
@@ -28,4 +28,4 @@ aliases: ["Quad 核心成员的四项判据与 Quad-Plus 的侧翼地位"]
 - [[20261030-0002-vietnam-whose-deterrence-assemblage-position|越南的判据是「谁的威慑」，不是「要不要威慑」]] — 借「谁的威慑」→接越南判据→合出加入理由与被编入拒绝的张力
 - [[20260624-0003-baldauff-heng-japan-dcas-card3-kpi-framework|五维KPI评估框架——系统评估防卫合作协议的转化潜力]] — 借协议阶梯→接日菲进展→检验核心外准同盟是否绕过扩员
 - [[20260624-0004-baldauff-heng-japan-dcas-card4-australia-case|日澳防务合作——从备忘录到RAA的增量路径]] — 借日澳增量→接核心内准同盟→与日菲澳菲路径对照扩员通道
-- [[20260804-0005-tree-rhizome-dichotomy-self-handling-critiques|树块茎二分的自我处理与外部批判]] — 借树块茎两极→接「过于树状」判断→合出准同盟收束的边界
+- [[20260804-0005-tree-rhizome-dichotomy-self-handling-critiques|树根茎二分的自我处理与外部批判]] — 借树根茎两极→接「过于树状」判断→合出准同盟收束的边界

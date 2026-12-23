@@ -27,7 +27,7 @@ aliases: ["两次起义:根茎与树状的经验检验,过程即结果"]
 ## 相关卡片
 
 - [[20260804-0004-spoke-wheel-tree-rhizome-three-states|轮辐-树-根茎三态]] — 接暴力=树状化主动路径，补轮辐被动回落，合成两路径
-- [[20260804-0005-tree-rhizome-dichotomy-self-handling-critiques|树块茎二分的自我处理与外部批判]] — 借树/根茎二分理论层，接本卡应用案例，合出正面检验
+- [[20260804-0005-tree-rhizome-dichotomy-self-handling-critiques|树根茎二分的自我处理与外部批判]] — 借树/根茎二分理论层，接本卡应用案例，合出正面检验
 - [[20260713-0005-formal-theorems-security-fissure|形式定理:安全与裂隙]] — 借清洗螺旋制度形态，接“革命后暴力留存”，合出同构
 - [[20260726-0001-qin-over-reterritorialization-collapse-virtual-actualization|秦的过度再辖域化与虚拟-现实化]] — 借虚拟≠可能体原典锚，接本卡差异创造，合出本体论基底
 - [[20260620-1518-人是如何欲望自己所受的压迫|人是如何欲望自己所受的压迫]] — 借欲望自己的压抑，接第二次起义受众化，合出微观例证

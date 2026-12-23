@@ -5,7 +5,7 @@ created: 2026-10-29T10:08:00+0800
 source: {type: article, ref: "Patton, Paul. 'Deleuze's Practical Philosophy.' Symposium: Canadian Journal of Continental Philosophy 10(1), Spring 2006: 285–303；后收入 Boundas 编, Gilles Deleuze: The Intensive Reduction (2009) 第13章", page: "287–289（PDF 页序 = 印刷页 − 284）；本机 PDF 为单篇抽印，OCR 有 as weil、Iinguistic、ernbarked 一类残字"}
 tags: [Patton, 德勒兹, 解域, 虚拟, 自由, 伦理, 装配]
 links:
-  - {id: 20260623-1610, reason: "借平滑/条纹的优先性 → 接本体论演示 → 看空间排序如何伦理化"}
+  - {id: 20260623-1610, reason: "借平滑/纹理的优先性 → 接本体论演示 → 看空间排序如何伦理化"}
   - {id: 20260623-1607, reason: "借公理式结合 → 接“革命性连接” → 显绝对解域的对立面"}
   - {id: 20260716-0007, reason: "借逃逸线三功能 → 补积极/消极判据 → 验四格是否退化"}
   - {id: 20260810-0001, reason: "借虚拟人民缺席 → 接虚拟储备 → 比二者同构与差异"}
@@ -25,7 +25,7 @@ aliases: ["装配本体论即伦理学：绝对解域是实在中的自由储备
 
 ## 相关卡片
 
-- [[20260623-1610-平滑空间与条纹化空间|平滑空间与条纹化空间]] — 借平滑/条纹的优先性 → 接本体论演示 → 看空间排序如何伦理化
+- [[20260623-1610-平滑空间与纹理化空间|平滑空间与纹理化空间]] — 借平滑/纹理的优先性 → 接本体论演示 → 看空间排序如何伦理化
 - [[20260623-1607-资本的公理系统|资本的公理系统]] — 借公理式结合 → 接“革命性连接” → 显绝对解域的对立面
 - [[20260716-0007-Thornton2020-line-of-flight|Thornton：逃逸线]] — 借逃逸线三功能 → 补积极/消极判据 → 验四格是否退化
 - [[20260810-0001-becoming-revolutionary-virtual-people-crack|Reyes：生成-革命]] — 借虚拟人民缺席 → 接虚拟储备 → 比二者同构与差异

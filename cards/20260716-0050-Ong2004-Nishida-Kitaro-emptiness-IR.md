@@ -5,7 +5,7 @@ created: 2026-07-17T04:20:00+0800
 source: {type: article, ref: "Ong, Graham Gerard. 'Building an IR Theory with \"Japanese Characteristics\": Nishida Kitaro and \"Emptiness\".' Millennium: Journal of International Studies 33.1 (2004): 35–58."}
 tags: [西田几多郎, 京都学派, 空, 日本, IR, 非西方]
 links:
-  - {id: 20260716-0017, reason: "借块茎层→对照\"空\"的关系性身份→合出非西方本体论同源"}
+  - {id: 20260716-0017, reason: "借根茎层→对照\"空\"的关系性身份→合出非西方本体论同源"}
   - {id: 20260716-0039, reason: "借多元世界层→接\"无场所\"本体论→合出被压制的非西方谱系"}
   - {id: 20260624-0001, reason: "借第三空间，接非帝国非正常国家路径，合出中间身份机制样本。"}
 voice_passed: true
@@ -24,6 +24,6 @@ aliases: ["Ong 2004 Nishida Kitaro emptiness IR", "日本特色的IR——西田
 
 ## 相关卡片
 
-- [[20260716-0017-Higaki2018-Japan-thousand-plateaus|Higaki的日本千高原]] — 借块茎层→对照"空"的关系性身份→合出非西方本体论同源
+- [[20260716-0017-Higaki2018-Japan-thousand-plateaus|Higaki的日本千高原]] — 借根茎层→对照"空"的关系性身份→合出非西方本体论同源
 - [[20260716-0039-Blaney-Tickner2017-worlding-decolonial|Blaney-Tickner的世界化]] — 借多元世界层→接"无场所"本体论→合出被压制的非西方谱系
 - [[20260624-0001-baldauff-heng-japan-dcas-card1-puzzle|日本防卫合作协议的激增——不在同盟之外找同盟，而用DCAs编织伙伴网络]] — 借第三空间，接非帝国非正常国家路径，合出中间身份机制样本。

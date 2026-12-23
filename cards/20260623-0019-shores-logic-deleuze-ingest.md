@@ -9,7 +9,7 @@ aliases: ["9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌"]
 id: 20260623-0019-shores-logic-deleuze-ingest
 status: permanent
 created: 2026-06-23T12:37:57+0800
-description: 9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌：dialetheism 核心论题、纯粹生成悖论、gluon 异质性组合、非排他性他性（alternance vs negation）、不共可能性与斯多葛时间分叉、直觉主义与无否定数学、虚假的权力与时间-晶体、概念创造的杜普雷一致性、疯狂生成与模拟像
+description: 9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌：dialetheism 核心论题、纯粹生成悖论、gluon 异质性组合、非排他性他性（alternance vs negation）、不共可能性与斯多葛时间分叉、直觉主义与无否定数学、虚假的权力与时间-晶体、概念创造的杜普雷容贯性、疯狂生成与模拟像
 voice_passed: false
 ---
 
