@@ -26,6 +26,6 @@ voice_passed: false
 ## 相关卡片
 
 - [[20260623-0015-bonta-protevi-geophilosophy-ingest-2|4 张原子卡]] — 借德勒兹虚拟映射，接奇怪吸引子，合出确定结构与不可预测路径
-- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]] — 借空间涌现性，接非线性与不可叠加性，合出复杂空间地理学的科学基础
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|流形是空间由内在邻域定义之转向]] — 借空间涌现性，接非线性与不可叠加性，合出复杂空间地理学的科学基础
 - [[20260622-0077-wu-quantum-turn-political-science|吴冠军 (2024)]] — 借微观不确定性路径，接宏观非线性，合出对线性决定论的互补批判
 - [[20260805-0004-fold-fractal-material-actualization|分形是褶子在物质层的当代现实化：同一操作，两个层次]] — 借分形仅作命名→接本卡自相似特征→冲突：命名不证明机制

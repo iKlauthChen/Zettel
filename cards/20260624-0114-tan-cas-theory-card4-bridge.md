@@ -30,6 +30,6 @@ voice_passed: false
 ## 相关卡片
 
 - [[20260623-0015-bonta-protevi-geophilosophy-ingest-2|4 张原子卡]] — 借德勒兹解域化对照CAS适应，接本卡转型议题，合出维持与革命互补
-- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]] — 借涌现空间观，接本卡非线性反馈，合出主体与空间的共同演化
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|流形是空间由内在邻域定义之转向]] — 借涌现空间观，接本卡非线性反馈，合出主体与空间的共同演化
 - [[20260624-0108-song-complexity-science-card5-bridge|song-complexity-science-card5-bridge]] — 借复杂性科学的系统框架，接本卡CAS七要素，合出系统层面的理论基础
 - [[20260623-2202-复杂空间的地理学|A geography of complex spaces: Bonta-Protevi translate Deleuzian spatial concepts (stratified/smooth, territorialized/deterritorialized) into the language of nested attractors, emergence, and self-organizing landscapes]] — 借突现结构约束组分→接行为环境互塑→合出上下行因果互构

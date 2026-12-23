@@ -26,4 +26,4 @@ voice_passed: false
 
 - [[20260721-0017-Ma-Mao-smart-port-seapower-four-mechanisms|马赟菲和毛维准论智慧港口作为海权支点：效率/数据/标准/关系四重战略价值]] — 借四重价值框架→接三层竞争分层→合成互补分析体系
 - [[20260721-0019-Hart-et-al-SCS-trade-chokepoints|Hart等CSIS报告：南海咽喉点贸易流量估算——马六甲与台湾海峡各占全球海运贸易21%]] — 借咽喉点流量估算→补三层竞争缺失的地理优先级→扩出港口筛选
-- [[20260622-0060-hu-bo-chen-grey-zone-strategy|link]] — 借灰色地带咽喉点脆弱性→接设备/数据层外延→合出技术域延伸
+- [[20260622-0060-hu-bo-chen-grey-zone-strategy|三灰标准界定战前渐进竞争]] — 借灰色地带咽喉点脆弱性→接设备/数据层外延→合出技术域延伸

@@ -30,5 +30,5 @@ voice_passed: true
 
 - [[20260626-1136-lieberman-credibility-land-maneuver|陆地机动解决了累积威慑无法解决的"可信性问题"]] — 借可信性机制接本卡纵向数据，合出陆地机动→可信性→稳定链条
 - [[20260626-1134-lieberman-core-thesis-deterrence-failure|累积威慑+拒止→消耗陷阱→威慑失败]] — 借消耗陷阱论，接四案例累积威慑结果，合出核心论题证据
-- [[20260626-1138-lieberman-overextension-trap|link]] — 借过度延伸陷阱，接PLO/1982案例，合出机动需脱离策略
+- [[20260626-1138-lieberman-overextension-trap|威慑机动须知道何时停止并脱离]] — 借过度延伸陷阱，接PLO/1982案例，合出机动需脱离策略
 - [[20260624-0159-zhang-wu-regionalization-paradox-2017-card1-foundation|区域化与安全化悖论]] — 借悖论机制，接拒止与过度延伸，冲突在行动与预期相反

@@ -31,6 +31,6 @@ Lieberman 对十月七日失败的重构指出，哈马斯并非低估以色列�
 
 - [[20260626-1134-lieberman-core-thesis-deterrence-failure|累积威慑+拒止→消耗陷阱→威慑失败]] — 借累积威慑→消耗陷阱链，接本卡十月七日案例，合出威慑失败验证
 - [[20260626-1142-lieberman-hamas-deterrable-organization|哈马斯是可威慑的]] — 借哈马斯误判以色列的反证，接本卡误判结构，冲突于哈马斯可威慑假设
-- [[20260626-1144-lieberman-israeli-military-political-failures|link]] — 借军事转型与政治算计，接本卡两路径缺失，合出根本原因解释
+- [[20260626-1144-lieberman-israeli-military-political-failures|拒止增强反使威慑失灵]] — 借军事转型与政治算计，接本卡两路径缺失，合出根本原因解释
 - [[20260624-0096-qin-strategic-uncertainty-card6-strategic-stability|战略不确定性卡组]] — 借战略不确定性框架，接本卡反事实进攻/防御威慑路径，合出对话点
-- [[20260623-1610-平滑空间与条纹化空间|link]] — 借平滑/条纹空间的面与线，接本卡技术防线被渗透，合出假象解释
+- [[20260623-1610-平滑空间与条纹化空间|平滑空间非天然救赎且总有缝隙]] — 借平滑/条纹空间的面与线，接本卡技术防线被渗透，合出假象解释

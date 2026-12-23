@@ -30,5 +30,5 @@ Lieberman不否认哈马斯消耗战，但举三证：早期自我保存与长�
 
 - [[20260626-1134-lieberman-core-thesis-deterrence-failure|累积威慑+拒止→消耗陷阱→威慑失败]] — 借哈马斯可威慑论证，接核心论题：失败在以色列战略而非对手
 - [[20260626-1140-lieberman-lateral-comparison-pattern|以色列威慑成败的四案例纵向比较模式]] — 借哈马斯策略演变，接四案例比较：可威慑但需区别对待策略
-- [[20260626-1146-lieberman-october-7-failure-mechanism|link]] — 借哈马斯错误预期，接十月七日机制：预期空袭后停火，合出入侵误判
-- [[20260626-1144-lieberman-israeli-military-political-failures|link]] — 借以色列转型与算计，接错误预期：强化哈马斯误判，合出失败链条
+- [[20260626-1146-lieberman-october-7-failure-mechanism|哈马斯预判旧威慑拖入消耗战]] — 借哈马斯错误预期，接十月七日机制：预期空袭后停火，合出入侵误判
+- [[20260626-1144-lieberman-israeli-military-political-failures|拒止增强反使威慑失灵]] — 借以色列转型与算计，接错误预期：强化哈马斯误判，合出失败链条

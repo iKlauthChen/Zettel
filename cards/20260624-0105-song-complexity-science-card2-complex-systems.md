@@ -27,6 +27,6 @@ voice_passed: false
 ## 相关卡片
 
 - [[20260623-0015-bonta-protevi-geophilosophy-ingest-2|4 张原子卡]] — 借吸引子映射层，接奇怪吸引子双性，合出稳定性悖论
-- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]] — 借空间系统涌现层，接多层次与非叠加性，合出层次解释边界
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|流形是空间由内在邻域定义之转向]] — 借空间系统涌现层，接多层次与非叠加性，合出层次解释边界
 - [[20260623-0019-shores-logic-deleuze-ingest|9 张原子卡，覆盖 Shores 德勒兹逻辑学全貌]] — 借 dialetheism 逻辑层，接既稳定又不稳定，合出矛盾并存的类比
 - [[20260624-0106-song-complexity-science-card3-complexity-science|复杂性科学——定义、研究对象与基本原理]] — 借初值微变致长期不规则→接奇怪吸引子机制→合出内生不可预测

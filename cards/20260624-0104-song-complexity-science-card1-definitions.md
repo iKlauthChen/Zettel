@@ -28,5 +28,5 @@ voice_passed: false
 
 - [[20260623-0015-bonta-protevi-geophilosophy-ingest-2|4 张原子卡]] — 借其复杂性奠基脉络，接本卡突现定义，合出突现的哲学谱系
 - [[20260622-0077-wu-quantum-turn-political-science|吴冠军 (2024)]] — 借量子政治学交叉，接本卡复杂性界定，检验政治学中的适用性
-- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]] — 借复杂空间系统基础，接本卡随机/复杂区分，合出空间中的突现分析
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|流形是空间由内在邻域定义之转向]] — 借复杂空间系统基础，接本卡随机/复杂区分，合出空间中的突现分析
 - [[20260624-0106-song-complexity-science-card3-complexity-science|复杂性科学——定义、研究对象与基本原理]] — 借内生不可预测→接外源随机界定→冲突：内生随机是否等同复杂性

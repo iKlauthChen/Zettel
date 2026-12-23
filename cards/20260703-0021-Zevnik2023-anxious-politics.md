@@ -26,6 +26,6 @@ aliases: ["Zevnik 2023 anxious politics statue removal"]
 ## 相关卡片
 
 - [[20260703-0017-Zevnik-Mandelbaum-ISQ2023-lacanian-IR|拉康在IR中的缺席与回归]] — 借特刊导言定位 → 接本卡概念展开 → 合出焦虑政治坐标
-- [[20260703-0019-Zevnik2018-symptom-fantasy-Guantanamo|link]] — 借症候断裂分析 → 接本卡焦虑时刻 → 合出模式与情感双层
+- [[20260703-0019-Zevnik2018-symptom-fantasy-Guantanamo|例外内在于秩序，克服例外是幻象]] — 借症候断裂分析 → 接本卡焦虑时刻 → 合出模式与情感双层
 - [[20260703-0020-Zevnik2016-face-politics|面孔政治]] — 借anxious gaze → 接本卡系统焦虑政治 → 合出凝视到框架升级
 - [[20260716-0032-Jacobsen-Norgaard2024-fantasies-explainable-AI|Jacobsen-Nørgaard 2024 fantasies explainable AI]] — 借幻象管理焦虑→接开放性再制度化风险→合出共处被可控叙事吸纳

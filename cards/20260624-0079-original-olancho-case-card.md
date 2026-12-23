@@ -27,6 +27,6 @@ voice_passed: false
 ## 相关卡片
 
 - [[20260624-0144-yang-complex-system-card2-four-subsystems|国际政治复合系统的四大要素系统]] — 借四要素嵌套结构→接本卡纠缠密度→合出复合系统空间描述
-- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]] — 借事件性命题→接缠结即事件交错→合出空间批判的事件化读法
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|流形是空间由内在邻域定义之转向]] — 借事件性命题→接缠结即事件交错→合出空间批判的事件化读法
 - [[20260624-0158-zhang-regionalization-securitization-card2-bridge|桥接卡：区域化与安全化悖论的谱系定位]] — 借安全化悖论→接“解除缠结”冲动→对照区域化是否同样破坏韧性
 - [[20260716-0033-Niang2022-space-geopolitical|20260716-0033-Niang2022-space-geopolitic]] — 借Niang空间地缘政治框架→接缠结密度评估→合出地缘韧性判据

@@ -31,6 +31,6 @@ voice_passed: true
 
 - [[20260626-1134-lieberman-core-thesis-deterrence-failure|累积威慑+拒止→消耗陷阱→威慑失败]] — 借累积因果链→接铁穹与政治算计→合出威慑失灵条件
 - [[20260626-1138-lieberman-overextension-trap|过度延伸陷阱]] — 借军力防御化→接利伯曼非决策链→合出丧失地面机动
-- [[20260626-1142-lieberman-hamas-deterrable-organization|link]] — 借哈马斯理性预期→接内塔尼亚胡资产论→合出格局不变前提
-- [[20260624-0076-original-batch4-void-ontology-security|link]] — 借虚空焦虑安全化→接铁穹技术安抚→冲突于失去面对虚空的勇气
+- [[20260626-1142-lieberman-hamas-deterrable-organization|哈马斯依错误预期计算故可威慑]] — 借哈马斯理性预期→接内塔尼亚胡资产论→合出格局不变前提
+- [[20260624-0076-original-batch4-void-ontology-security|虚空是正向的本体论支撑而非缺乏]] — 借虚空焦虑安全化→接铁穹技术安抚→冲突于失去面对虚空的勇气
 - [[20260703-0004-hart2026-allies-strait-dependence|Hart et al. (2026) 美国 vs 盟友：南海海峡贸易依赖度的不对称格局]] — 借占比不推意愿→接铁穹降伤亡不推决心→合出指标与意志分层

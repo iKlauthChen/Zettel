@@ -27,4 +27,4 @@ voice_passed: false
 
 - [[20260624-0044-liu-qu-manifold-evolution-card2-riemann|黎曼的 n 维流形：从哲学启发的描述性定义到空间统一]] — 借黎曼度量定义，接本卡测长一支，补全度量结构的源头
 - [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 借空间折叠框架，接本卡同基底多结构，合出德勒兹折叠的结构对应
-- [[20260623-0017-richter-politics-of-orientation-ingest|link]] — 借单子折叠，接本卡多结构即多折叠，合出同一基底的单子化解读
+- [[20260623-0017-richter-politics-of-orientation-ingest|以意义折叠德勒兹与卢曼系统论]] — 借单子折叠，接本卡多结构即多折叠，合出同一基底的单子化解读

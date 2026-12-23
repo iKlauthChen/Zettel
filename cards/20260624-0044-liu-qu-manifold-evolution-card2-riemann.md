@@ -27,6 +27,6 @@ voice_passed: false
 ## 相关卡片
 
 - [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 借其空间化进路，接本卡拓扑基底一步，对照多重性基底检验类比
-- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]] — 借变革脉络，接本卡拓扑/度量分离，合出空间观念的转折线
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|流形是空间由内在邻域定义之转向]] — 借变革脉络，接本卡拓扑/度量分离，合出空间观念的转折线
 - [[20260622-0063-luzecky-smith-deleuze-time-intro|Luzecky & Smith 编 Deleuze and Time 导论]] — 借多重性另一线索，接虚拟基底类比，查其与拓扑基底是否冲突
 - [[20261010-0027-copernican-riemann-哥白尼式革命与黎曼几何|哥白尼式革命需要黎曼式几何：从连续出发造就间断]] — 借几何奠基革命→接拓扑度量分立→合出空间观转折

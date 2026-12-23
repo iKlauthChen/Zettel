@@ -25,6 +25,6 @@ voice_passed: false
 
 ## 相关卡片
 
-- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]] — 借局部-全局拼接层，接本卡曲面到流形一步，合出空间构造对照
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|流形是空间由内在邻域定义之转向]] — 借局部-全局拼接层，接本卡曲面到流形一步，合出空间构造对照
 - [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 借Maps/Places轴，接本卡内蕴空间观，合出空间化实践起点
 - [[20260624-0044-liu-qu-manifold-evolution-card2-riemann|黎曼的 n 维流形：从哲学启发的描述性定义到空间统一]] — 借其递归构造n维流形并分离拓扑与度量，接高斯局部坐标协调之未决，合出向流形推进

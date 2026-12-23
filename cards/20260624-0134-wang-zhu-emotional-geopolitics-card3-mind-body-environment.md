@@ -25,5 +25,5 @@ voice_passed: false
 ## 相关卡片
 
 - [[20260623-0018-saldanha-space-after-deleuze-ingest|20 张原子卡，覆盖 Saldanha 德勒兹空间化四大进路]] — 借其情动空间化进路→接本卡情动氛围→合出情感空间流动机制
-- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]] — 借空间具身维度→接本卡身体层邂逅与具身认知→合出身体-空间的地方意义生成
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|流形是空间由内在邻域定义之转向]] — 借空间具身维度→接本卡身体层邂逅与具身认知→合出身体-空间的地方意义生成
 - [[20260622-0080-zhang-security-sense-neglected-dimension|张清敏 (2024)]] — 借安全感心理-环境交互→接本卡威胁感知映射→冲突点：安全感能否还原为唤醒与合意度

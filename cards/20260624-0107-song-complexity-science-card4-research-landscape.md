@@ -26,5 +26,5 @@ voice_passed: false
 ## 相关卡片
 
 - [[20260623-0015-bonta-protevi-geophilosophy-ingest-2|4 张原子卡]] — 借其哲学基础→接本卡学派分类→为学派选择提供本体论依据
-- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|link]] — 借复杂空间地理学→接综合集成研讨厅→检验其空间问题适用边界
+- [[20260624-0048-liu-qu-manifold-evolution-card6-bridge|流形是空间由内在邻域定义之转向]] — 借复杂空间地理学→接综合集成研讨厅→检验其空间问题适用边界
 - [[20260624-0106-song-complexity-science-card3-complexity-science|复杂性科学——定义、研究对象与基本原理]] — 借内生随机限制长期预测→接方法移植批判→合出预测边界

@@ -27,5 +27,5 @@ Bilgic（2025）的贡献不在扩展OSS的应用范围，而在指出其结构�
 
 - [[20260713-0002-Vulovic-Ejdus2024-objet-a-ontological-security|Vulović-Ejdus对象a与OSS]] — 借其拉康式OSS基底→对照本卡权力盲区批评→定位缺权力分析。
 - [[20260926-0021-gellwitzki-positions-security-insecurity-regression-is-insecurity|Kleinian OSS的两个位置]] — 借其二元位置/情感→接酷儿补他者化机制→补权力维度。
-- [[20260714-0003-Adisonmez-Oztig2025-jouissance-Turkey|link]] — 借其土耳其享乐分析→接政治恐同案例→合出替代性安全幻象。
+- [[20260714-0003-Adisonmez-Oztig2025-jouissance-Turkey|外交失向非政策错误而是享乐替代]] — 借其土耳其享乐分析→接政治恐同案例→合出替代性安全幻象。
 - [[20260713-0008-theft-of-enjoyment-security|theft of enjoyment in security discourse]] — 借误归因他者窃取→接谁被置反常担牺牲→合出牺牲选择机制

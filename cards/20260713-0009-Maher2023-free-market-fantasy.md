@@ -27,5 +27,5 @@ aliases: ["Maher 2023 free market fantasy", "自由市场作为幻象——新�
 
 - [[20260703-0017-Zevnik-Mandelbaum-ISQ2023-lacanian-IR|拉康在IR中的缺席与回归]] — 借特刊导言定位 → 接本卡论题展开 → 合出幻象范式谱系
 - [[20260703-0018-Zevnik-Mandelbaum-ISQ2023-emancipation|穿越幻象]] — 借伦理结论 → 接判断中穿越幻象一步 → 合出承认虚空的落点
-- [[20260703-0019-Zevnik2018-symptom-fantasy-Guantanamo|link]] — 借症候分析 → 接形式断裂识别 → 合出市场与安全两案例对照
+- [[20260703-0019-Zevnik2018-symptom-fantasy-Guantanamo|例外内在于秩序，克服例外是幻象]] — 借症候分析 → 接形式断裂识别 → 合出市场与安全两案例对照
 - [[20260714-0001-wu-structural-overflow-marxism|吴冠军结构性溢出]] — 借结构性溢出 → 接内置失败机制 → 合出同一形式结构的变体

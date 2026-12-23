@@ -26,4 +26,4 @@ voice_passed: false
 
 - [[20260624-0038-liu-ge-extended-immediate-deterrence-card6-bridge|liu-ge-extended-immediate-deterrence-car]] — 借其信号维度→接海上克制含义→检验台海双重读法
 - [[20260622-0060-hu-bo-chen-grey-zone-strategy|胡波 (2024) + 陈相秒 (2024)]] — 借其升级逻辑→接海上模糊强制信号→合出海警民兵升级路径
-- [[20260624-0028-hulme-gartzke-tyranny-distance-card3-empirical-validation|link]] — 借距离削弱力量→接海域或补偿信号可信→合出远距离海军信号的双重效应
+- [[20260624-0028-hulme-gartzke-tyranny-distance-card3-empirical-validation|距离预测军事结果，能力只关讨价]] — 借距离削弱力量→接海域或补偿信号可信→合出远距离海军信号的双重效应

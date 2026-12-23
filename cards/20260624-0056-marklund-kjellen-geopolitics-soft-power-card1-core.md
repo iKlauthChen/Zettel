@@ -25,6 +25,6 @@ Kjellén式重读的立场是：软权力与硬地缘政治之间不应截然分
 
 ## 相关卡片
 
-- [[20260624-0024-hu-lu-critical-geopolitics-card1-core|link]] — 借其经典理论重读→接本卡「工具性统一」→合出软硬同一解释
+- [[20260624-0024-hu-lu-critical-geopolitics-card1-core|经典地缘理论是情境化的话语权力]] — 借其经典理论重读→接本卡「工具性统一」→合出软硬同一解释
 - [[20260624-0132-wang-zhu-emotional-geopolitics-card1-turn|地缘政治的"情感转向"——反理性、个体化、日常生活化]] — 借情感反霸权→接软权力工具论→冲突：草根对抗国家扩展
 - [[20260624-0057-marklund-kjellen-geopolitics-soft-power-card2-bridge|桥接卡：Kjellén地缘政治学的当代回响]] — 借其反二分论证层，接本卡文化输出填充国土一步，合成软硬工具统一。

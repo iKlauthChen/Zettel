@@ -24,6 +24,6 @@ aliases: ["Gellwitzki-Houde 2023 German EU myth", "德国欧洲神话与无意�
 
 ## 相关卡片
 
-- [[20260926-0021-gellwitzki-positions-security-insecurity-regression-is-insecurity|link]] — 借2024框架，接本卡集体层实证，合成前后对并检验理论化
+- [[20260926-0021-gellwitzki-positions-security-insecurity-regression-is-insecurity|退行本身就是不安全而非中间空间]] — 借2024框架，接本卡集体层实证，合成前后对并检验理论化
 - [[20260713-0003-Mitzen2006-ontological-security-routines|Mitzen的OSS起源]] — 借Mitzen例行化层，接本卡内摄叙事，比出防御机制的差异
 - [[20260624-0071-original-batch2-ontological-security|本体安全理论的三条进路]] — 借为自我叙事牺牲利益→接欧洲性内摄→合出非权衡决策

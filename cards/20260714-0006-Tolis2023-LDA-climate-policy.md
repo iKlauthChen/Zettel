@@ -25,5 +25,5 @@ Tolis的贡献在于把四大话语从理论解释转为可操作的概念思维
 ## 相关卡片
 
 - [[20260703-0017-Zevnik-Mandelbaum-ISQ2023-lacanian-IR|拉康特刊导言]] — 借特刊定位→接LDA操作化→合出唯一方法论贡献
-- [[20260703-0019-Zevnik2018-symptom-fantasy-Guantanamo|link]] — 借症候分析的形式断裂→接LDA的断裂追踪→合出诊断/干预互补
+- [[20260703-0019-Zevnik2018-symptom-fantasy-Guantanamo|例外内在于秩序，克服例外是幻象]] — 借症候分析的形式断裂→接LDA的断裂追踪→合出诊断/干预互补
 - [[20260623-0021-zevnik-lacan-deleuze-world-politics-ingest|5 张原子卡，覆盖 Zevnik 拉康-德勒兹折叠重构政治主体全貌]] — 借打破思想极限→接插入节点非变革→冲突：可插入是否即突破

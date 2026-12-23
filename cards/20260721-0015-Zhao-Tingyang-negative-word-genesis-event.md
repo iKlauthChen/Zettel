@@ -26,6 +26,6 @@ voice_passed: false
 ## 相关卡片
 
 - [[20260721-0014-Zhao-Tingyang-verb-ontology-vs-noun-metaphysics|赵汀阳论动词作为存在论基础：形而上学是名词性的，存在论是动词性的]] — 借动词本体层→接否定词作为原初行动→合出动词即本源
-- [[20260706-0001-continental-philosophy-complex-science-AI-bridge-prospects|link]] — 借裂隙本体论→接可能性空间的开启机制→合出语言化裂隙
-- [[20260620-1544-德勒兹的两种时间模式|link]] — 借Aion不可闭合因果→接「未-来」建构→合出未来性时间
+- [[20260706-0001-continental-philosophy-complex-science-AI-bridge-prospects|AI研究自足桥接应围绕涌现对话]] — 借裂隙本体论→接可能性空间的开启机制→合出语言化裂隙
+- [[20260620-1544-德勒兹的两种时间模式|艾翁的空洞直线使柯罗诺斯成为可能]] — 借Aion不可闭合因果→接「未-来」建构→合出未来性时间
 - [[20260721-0016-Zhao-Tingyang-negative-word-causality-reflection|否定词与因果概念的升级]] — 借因果升级链→接局部到普遍递归→补否定词的因果环节
